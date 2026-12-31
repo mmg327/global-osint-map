@@ -1,15 +1,525 @@
 {
-  "generated_utc": "2026-12-31T12:33:24Z",
+  "generated_utc": "2026-12-31T20:17:35Z",
   "count": 80,
   "items": [
+    {
+      "id": "rss-4fae2ca30fdd",
+      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC World",
+      "feed": "BBC World RSS",
+      "timestamp_utc": "2026-12-31T20:15:31Z",
+      "category": "diplomatic",
+      "location_name": "Ukraine (National)",
+      "coordinates": [
+        31.1656,
+        48.3794
+      ],
+      "theater": "ukraine"
+    },
+    {
+      "id": "rss-7b4dae5ae697",
+      "title": "Closer to Cuba than Walmart: Tiny Key West confronts military risk",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSGVIbzlWOXQ2SGYyN1NkOV9BWUtUMFk4UEx4dHlkaXI0clNhMFh0a1lQUS1BZ2JrZk84WGVyLUdMcDh3Z3NKUDExdHBxeFFYcHpTdnpzTllTTjloUXU2eWNpQ2M1VjdPQUxtSEJGaW1ndlF3N2tsbXE4Wmt6ZjhaOTA5QXRJSkJ0cGN5MElFSm0?oc=5",
+      "source": "USA Today",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T19:58:00Z",
+      "category": "posture",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "gdelt-23e0d9033b90",
+      "title": "Houthi Missile Attack on Taiz Kills Two Civilians , Injures 60 Others",
+      "url": "https://alsahwayemen.net/p-101581",
+      "source": "alsahwayemen.net",
+      "feed": "GDELT Doc API",
+      "timestamp_utc": "2026-12-31T19:45:00Z",
+      "category": "strike",
+      "location_name": "Sana'a / Al Hudaydah, Yemen",
+      "coordinates": [
+        44.191,
+        15.3694
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "gdelt-4ae1b97fc32b",
+      "title": "Home security footage captures US strike on Cuba",
+      "url": "https://www.clickorlando.com/news/world/2026/12/31/home-security-footage-captures-us-strike-on-cuba/",
+      "source": "clickorlando.com",
+      "feed": "GDELT Doc API",
+      "timestamp_utc": "2026-12-31T19:45:00Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "gdelt-bfb7e9ce4e1f",
+      "title": "Russia and Ukraine begin two - day ceasefire and swap hundreds more prisoners",
+      "url": "https://www.malverngazette.co.uk/news/national/26856861.russia-ukraine-begin-two-day-ceasefire-swap-hundreds-prisoners/",
+      "source": "malverngazette.co.uk",
+      "feed": "GDELT Doc API",
+      "timestamp_utc": "2026-12-31T19:45:00Z",
+      "category": "diplomatic",
+      "location_name": "Ukraine (National)",
+      "coordinates": [
+        31.1656,
+        48.3794
+      ],
+      "theater": "ukraine"
+    },
+    {
+      "id": "rss-47b7fdee36e4",
+      "title": "Could the war in Sudan spread beyond its borders?",
+      "url": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
+      "source": "Al Jazeera",
+      "feed": "Al Jazeera RSS",
+      "timestamp_utc": "2026-12-31T19:24:50Z",
+      "category": "posture",
+      "location_name": "Khartoum / Omdurman, Sudan",
+      "coordinates": [
+        32.5599,
+        15.5007
+      ],
+      "theater": "africa"
+    },
+    {
+      "id": "rss-3a5c6f04661c",
+      "title": "Armed Military Vehicles and Soldiers Posted in Cuba's Capital Days After US Attack",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWNGMDFUczEzdWlsSjY1M2lOZHlxZDNNTjNXNWFpUGtzVlpXYkcwdklIZzYwcHBjOUQ5MEQ1OXVkN1lDVjZGZGJKUzl3cjUyeUhnNlYta1ZVcHNEaEY4ZVVmczlmNFFSSDhEblNkNTJ3ZGpuWVJvUGM5ZlRoWXVlSFZCdmQ2TUd6cGxFMXB4X0VSSHVZMkU2SFNWM0xnRWFfYm40WU1nZDNiN0VFNk1fb2RqNjVYRHJBY0hvcGlOTWxuQWhG?oc=5",
+      "source": "U.S. News & World Report",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T19:23:11Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-45303262ab32",
+      "title": "Ukraine reclaimed more than 460 square miles in 2026, military says",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPM0tHXy03RWVYMVFPamxhX1QzYmczaDVRTkJmRkJQNUdCaHQwQUZCQmpJdkhKQS1GanJZLXFuUGN4dGFPNWl6dXJ5aFhCVldzTHNsbUpSSUgxZE50T1dRc09xV2FvekIzME1CamRLQXVTLWNYc1Jrcm9rU3BaaldaN0xJeGtFb2VXZHhZQjdrQmRMMTNocnRzOEszYUNKdHVJYnp3dXNUdGZHRXPSAbABQVVfeXFMTU1RM0I3c19QS1AxZVJXdUdhdG1wUjV3SXNSeV84bVNEYzg2Ri05SHBFclowamh6SGo2akNZUEVTbTVaREprZmpRdUVKY2JPdXN5YzloYkFVQnMxQjZCNmNVOUVfanFaTE1ZVWVZdWktOXJ5a19RQ1JQOFhyWS1WUUh5SDBIUlFXRVV5SjhnbUlKUGhvTm1WMGFlLVQ0TWs5aE1jX3k4dU9lYWc0Z01fMDQ?oc=5",
+      "source": "upi",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T19:07:06Z",
+      "category": "posture",
+      "location_name": "Ukraine (National)",
+      "coordinates": [
+        31.1656,
+        48.3794
+      ],
+      "theater": "ukraine"
+    },
+    {
+      "id": "rss-615c6626a072",
+      "title": "US strikes on Cuba spotlight Russia’s intelligence, military presence - VOA",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOXQyaXMxdGNOVUVNRGhobzAxYVN6c3BpdUNIaDRmc0YtenUzMHJvUXZzeDZKS2pRcWdNbFFmV25ZXzMwT0l0cV9BeWR4VTZleTVVV1VyWGhKZUYtSVhQNG9RSVR5VW9SUkFnd2pQaU12azFlS0ZuOXkyd3BlZEFFLUFZNGJEVS1hUnQxN3U1V21EZjlCSTc0Y25HaTFmOEk3eGR4eG5wU3lNcEnSAa4BQVVfeXFMUDYxcUgxNzZyYXFCUkNoVXAxTDZ0V2NwRjFpVFF0OHJyRWx2d3h2Tm5ENmNHeHpVNnFkWldvLXVLbUJaTkltRWpOQXFRVUtlOUV6VFJvVnYzanA0OUR1bmt5Q2dsYUlHVi1TelpITXVyV0dWQWxncEpNTzFmM3JkSEJaQThGenh1SmVEa0o2dkdfMDNrc1IxaEswOWg0WUdXZVU1QjdaR2xKM1hYM1pR?oc=5",
+      "source": "VOA - Voice of America English News",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T18:59:48Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-60dbc540c06c",
+      "title": "Trump Threatens Military Action in Mexico as Sheinbaum Rebukes Cuba Strikes",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa3NrZ3E4ZmJkVnpyU0U3Skl6TURsUE1idVlvZ19XUFlaYmxzb2k5M25OZTNMOEJ3NzVDeDFUWE9qbjdxcHpfN00wY0RtTG9fazlxSjhEYnp4b3d0aWlPLXlsZ0hkdlJfYXpienJnUVpZbnR0R2hKRWN6c253V1ViVEloMURRS1MzcjhNQlh0TU1JV0JIUGwybGFmcklnRHpIdEZHX2lWdHZtQQ?oc=5",
+      "source": "Truthout",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T18:51:21Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-6c1f76b6fa4d",
+      "title": "NBC 6. . The Cuban regime deploys armored vehicles on the streets of Havana. Images obtained by NBC 6 show military personnel in neighborhoods across the Cuban capital. This comes amid heightened tensions between the United States and Cuba following the attack on the island.\n\n#Cuba #EEUU #Havana",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNdlpDRUUyZ2tScXFBMzlzRW55STdrcHQ5ckNUc0VyTzFTXzFRbjdFYnRPeVhEUEg4T0h0MnhfMlh1M2hlRDVUQnhURTBmQ1kzZnZPbTdIY3NzTUhUSVlac1RKYlpKYl9yX1lqV1FYdkFzSTR3LWExTkpxZlRfSWY4SDBSM1hyczZVUDlPUFBmeHBrVXJRcWlBd05FeEdLNTBQNllnQm9wMV9LWnVnSjJ1ekx6WXJnLUxMU3NDaUxNY1NkUVdCV1NaQ3JfdGh5MDh3QW12RjNJckc3N2pfTEpjSg?oc=5",
+      "source": "Facebook",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T18:44:36Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-683b5669f02a",
+      "title": "A drone Trump presented as a threat has a familiar design to Cuban engineers",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1d3VWZZY1p3dzZPTmt4VnJZOTZEZ1dfcmxNZVZZMlptY3RBLWt5aVlrQk5lU2hlVHU1dXBKWXFfMGFtVndxT0h5WVUzNkRmcU0tYUZfRmhSYmxFSFZZZzgxbDg0NUZUeUh4RzdhZmItaFhlenJYRjZXSzlOTGdTUnlITm9pdlFIYkRfZzdEdFRKZlB2RVlHOWpHa2JDcGFLbXFDcGROakdET0JLcmJGRzlXdVFaTXhFS3c?oc=5",
+      "source": "NBC News",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T18:42:16Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-e71aae6062d9",
+      "title": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlA5cTFMNlkwcXdxZ1BIRnB5aEI1N3RYWWtBcmFxaGhWekczaTAzTjk1UTZLQjNXRWlhaVhMQml0dXFzUGY1VzlvN1RIY0tYWERkclloYlltaG1XUE05aHc2Y21HaXRLcFNiYzRnRWtoYUlqeW0tSnlwYkt0MmpVajBZZTVvQlJGZHBXMUxUZ09oWWY3STQ3OE9XWDQxTnRYS2xjbU5B?oc=5",
+      "source": "NBC News",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T18:35:02Z",
+      "category": "posture",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-a34186dc1c4a",
+      "title": "Cuba deploys military vehicle in Havana after US strike",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPQzdBS1k4Vndmd1MwQUsxVnlZT1dHSXZUUF9uUHVVYVpwd2pjSk5CZTlEazcyekxrcnJpVHVBVnVPM1R2VDl5QWdTdTVzVjRKY252amNXRE12bHg4U2pvNTUycnpPYk91VDF5M1otcXNqaEF0ZHduTnE2RTNkQXZ0WFM4WUt2MEhRM1BxYVZJdXRsbXRLVmFmbUxVTDJERW4zc3lpUUVSWdIBrAFBVV95cUxOa3JqRnFnRmhGa1AzSTRraUQ1RTlGYVNKQVhkVnZ6X3JOTHhMOW5iaC1NUXRJV19QRm1vUUEzX2JMdW5iTDJhR2xhd2p5eEVYNERPcVAyb1dEMjZ4Skw2RlZJbUcxWUhjSGQySV8zd0VyVkFMVjVSNkhlLXp5NlFCTURfOTU0cWc0Z3lYd2VfdENIQ2lVellpY0FDbS1rRkxrQ3Y3WGRhQTI4VFFH?oc=5",
+      "source": "Al Jazeera",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T18:32:09Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-564a12e2f1c0",
+      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
+      "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
+      "source": "The Guardian",
+      "feed": "The Guardian RSS",
+      "timestamp_utc": "2026-12-31T18:24:38Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-538d2fb6ed68",
+      "title": "Trump weighing resumption of major military strikes on Iran: Report",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbC12dEdlLUxDdTNhLUhUWGdTNUdLTENHMXpOSXdvVmpwWmtvWlhnUWdFOXB4QzFiSzJSRFAxaS1VMlltLXRGLTI2aklLTnpYSnhOU0pESlVvcjhBSWl4ZmFydDVwSnczSzc1bmNQeHk3ZkpNOWRGQ0NNRXRxenBmX0htNHB5bFRrQmF2TC1OT2l4VUdhdm9LS1VKUHhBY0tlaFpHbNIBqgFBVV95cUxPLWRJbzJCTFpTYVo5QWF2c1piNzN3cGhkTzRnalNsaldicklGWTlxdE1FUU1SQmN5TTNYblItYzVyR1lXRHNMQml4dDl3Q3FqUXZDMVMzS21pZVA1Q2JtYVZjOFBOVzFvQm9mUHd3RHlYQXZFX1kzaTR5LXNhUHk3azQtQldIZ0NsWnRQR0VzSmxxYjZGMEczdXlveF85bHRtY1pTRDhycWdadw?oc=5",
+      "source": "KRQE",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T18:13:54Z",
+      "category": "strike",
+      "location_name": "Tehran, Iran",
+      "coordinates": [
+        51.389,
+        35.6892
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-795f14b141c7",
+      "title": "Pressure piles on Lebanon’s army to confront Hezbollah, keep civil peace",
+      "url": "https://www.aljazeera.com/news/2026/12/31/pressure-piles-on-lebanons-army-to-confront-hezbollah-keep-civil-peace?traffic_source=rss",
+      "source": "Al Jazeera",
+      "feed": "Al Jazeera RSS",
+      "timestamp_utc": "2026-12-31T18:13:52Z",
+      "category": "posture",
+      "location_name": "Beirut / Southern Lebanon",
+      "coordinates": [
+        35.5018,
+        33.8938
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-ba9235e19f75",
+      "title": "Cuba stages rare military presence across Havana following US strikes",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8tRGpEYUpSRlFLeTZhN2VqWnNTVWpXR2ZRVmw1ZE9LUG1TTFpmWFJEaWZSLWJEOWZCNFg4R1J1TXRRTU1oQU5tSHh3dFd2Ym5TRzhGWU51SEE?oc=5",
+      "source": "TRT World",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T18:05:59Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-3f35cb208c47",
+      "title": "Could a 1962 Cuba resolution justify Trump’s military strikes? | THE GAVEL",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUUZnSERVN1RITHhBYlREYkVHWXJHRWpFdy16cC12enJlUy1mUnFMN3MwQ0tYbmVoZmVSYzVCQkVXTVJqQmY4cTgxeEltUXR1RWhUaHl3TTdIeW5oem16OHYxWkg5MFhyZ2hlb2R6MXFYOTQwVk9OSGhDb182UGNPdF9VbHdpYlZESnludFU1VGNhZW9CSjJJR0ZPM2VUbjB4dzQ3S0dQRm85T2psaGRuWW9GTmhoZ9IBuwFBVV95cUxNSlZFd3NldWZvS0N6VjE2MFhkUXBKTjB3eWxQWFRJYVoyNGRPTTUwQ0xBdlFoVUw4aWhPSHdMcDZLVVVHbnpjSFVhb3ZrbVU1RkgwOHBYOVA4aXN6YlRIZVVySXg5LXVPZHh4Si1kTkZreU13eXlYMkplU3otaXZ0QnpOc1ZXdmVkUGk4ZU1XbmNUanpxcjBYYVJfV1V3TVg2S1lzYl9SZTZaaS00ZXZmai0ybVFGYmxZeXJR?oc=5",
+      "source": "The Hill",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T18:00:00Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-5454f11f16f8",
+      "title": "Sen.-elect Troy Jackson questions Trump’s military action in Cuba",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQzByTW1lSHg3R2dsWW4ybEg2YWV2UmlmaFVVREJVT2NsMHFvdWVSYjd5SVRmS05HUVpuN1BoU2pUZXhFNFpUYkpscnJ0X0w1Y2J3MEl4X1djMzRaNC1VOWNqVzBrSFJXN01kTFRvblhlbzJBS3R4QkpDSEp6T2xqekVGNWptRHNKcTZIV09lV2I4NF9UVnY00gGrAUFVX3lxTE1QYVdnVjFwdFVvWDRJRGc0QzZYdmQwclNnVFJYb2J1aW5HRWdjMHpPV19QWlFNM0RyTDZEV1htbk1Bd0lxMk04cmVTaG5vTEFJS1hVdVB2aXJDSW1keUtNNEg1OVVWUmRYNGxBYm1xWW1lX2ttMkt5UmJScXpEMUZzM1EwYXlyVUNtODJLSUhJQ0RZX1RBZV8tVW5ObEs1ZE84djljT0dfdm43VQ?oc=5",
+      "source": "WABI",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T17:57:00Z",
+      "category": "posture",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
     {
       "id": "rss-3a0d78e70652",
       "title": "UN experts deplore United States’ military strikes against Cuba, demand immediate end to use of force",
       "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYk1GcGhETnZvYVFkN0xZdmpLOFFEd0FJcGxkbDRXT084QXp3V2ZnSDRITmc0Q2F3Nks3Q3lfSmxmOWhvMld1V3Y3b2VMTE9tQkN0Sy1qTjV5bG1HdEt2ekJvQXVrcktTUDZacUVSMS1UQ1Q4SkpoRlowSEYzcTJuVHRFTFhKNUpWQlBLZTNDZlJNTlFCYXk2NU0zdnBnUUhYZWl3Y0k3Ymh1eW9mRENHYVlUa1BMUENrZmdRMDVBbWpZX3FwdWdGRHVpdTBqZEJ5bVVsWUs3Zw?oc=5",
       "source": "Genocide Watch",
       "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-31T12:27:52Z",
+      "timestamp_utc": "2026-12-31T17:37:52Z",
       "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-f85b56608b31",
+      "title": "Al Jazeera staff honour colleague killed in Sudan drone strike",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQM3ZoYlpVVXJ2YzF5NzZ1MlBTS2dta2ptWFFuTHNJN3hxazE5WmFsY05qZm1PZ0Y0TW1JRlQyYlpGSzRwaDIxdTdZbXZtQjh2RmlNb0JEbVhZTzJaN01waDNNZHlOWFoySjVRMlExdGpfZUhTc0RiYlBaekU4ZUl1NDFVd1I3V0xJak1MbXBGYWx0WnczcFgtNTBiVXg1dzY4N2EwTDJEbEpRcU1OS1HSAbMBQVVfeXFMT3Y0QzZ5Xy1fLU9HUmhzUDI1Q1FVTXpDTzVxS0cwckFNaWNLcFlQLUZzWmpuM1pla1BGMFppRndsOFdWcDdPQzRBSlJaVV8xNEcxS3dqOFZ5cFJuWV9iX3c5N0pQSXhJdzZjVG1JeWdfLTZNVnRiazJERHY1N2oyazhCTkpjeXpXVVRWc0V3RVBOTDAzbHJMRGF4VUlnakRvc1RFNXFOb2lOdFBESkxaLTNkeGM?oc=5",
+      "source": "Al Jazeera",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T16:22:16Z",
+      "category": "strike",
+      "location_name": "Khartoum / Omdurman, Sudan",
+      "coordinates": [
+        32.5599,
+        15.5007
+      ],
+      "theater": "africa"
+    },
+    {
+      "id": "rss-66d4e488906c",
+      "title": "Iran declares it's 'ready for war' as Trump reportedly weighs renewed military strikes",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNEttWnV6WTZ6aGhKbkNtQ1BqUkdZSEk3SFFDdEFhc3FXTFdTRnRNSlpUTV9GN1pGbmZ2WmVFNm9nT3VHRWZ1R1ZnRjZycGNDRG9JUGV3Y2p1am1qT2ZrVGZtZjJwZnRwS2JZb29qMXd0enJDd0U2REJ1dThzQ3F1SUV0Y0RfcEphOHBOOUQtRkNWTXp3SEViSzc2ZzZzckRGdk9CZ2Zoekxjd9IBrwFBVV95cUxOVDlOVmNycDhZTWlaTE9WTkxPUnY1YWVRdHlrV09pR2J3QnZ4Tkc0ZU1CaFZ1OGtlbkZnNGExYjl4UUtzNW1ycUE2MEE4aWZtN2FiTHdRSmJNVTdEVF9mQjNKRFQ5MW1aWnE2QlI1azE0UXBObllRbkhfVGRKa3NqYnpIa3pDSjdON1YwOHNXZDFUNkY0ZjFJZHZLYUsyb2puVjcyVG9NRUloTFU0ZkFJ?oc=5",
+      "source": "Fox News",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T16:00:50Z",
+      "category": "strike",
+      "location_name": "Tehran, Iran",
+      "coordinates": [
+        51.389,
+        35.6892
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-8b0d6d35c53d",
+      "title": "Black faith leaders condemn Trump’s military strike on Cuba",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdjB6dFZtUFhFWXNNZ0Y2Vm9PQXJ2dDJ0TUQ0SWtKWkszSkZtZ04tZzk1LTdydkRJLVRPeklDX3hVdjFpcEFVMlVjTk5SUzMySVprVktHTk9OdmhFVDh2S0x4U2xNRmFqS29DUVZkcmNuakY2WUtLWmNHSWIzNHpidTZ5a0xXT0JYN09EYU1HQ2wtNEgwNzIxcmZMRnJLdw?oc=5",
+      "source": "The Bay State Banner",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T16:00:09Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-b75f3c2ed147",
+      "title": "The China-Cuba drone connection",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcXRiMkU4MXJwSTJuRWpzY2NJbEsyNzBxSU1FX3NUcDRHdXRoUzNFV1Y2bnREODVwTU1kLWxrRVVUd0J3NGFQSUtIb0ZWanJZWm5MYWF5R0RtNWZKM0NuWm42UmJteXZQYnRteTFfRUwyZ3dSZktfMENtLWt2d3lPeHlrTQ?oc=5",
+      "source": "Washington Times",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T15:56:15Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-0c357500a281",
+      "title": "Palestinian-American detained by Israel on hunger strike, says family",
+      "url": "https://www.aljazeera.com/news/2026/12/31/palestinian-american-detained-by-israel-on-hunger-strike-says-family?traffic_source=rss",
+      "source": "Al Jazeera",
+      "feed": "Al Jazeera RSS",
+      "timestamp_utc": "2026-12-31T15:44:30Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-ca76457c0707",
+      "title": "Armed military vehicles, soldiers, posted in Cuba's capital, Reuters witnesses say",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRmlmcmY5eEoxd19qWG85V0laMDBDS0Fjd1kyNEN5T3lsUl9vWlNleEFfeHpzRnVTTFgwWTUteHhvcy1Qa243M2xWcncwVmU0ZEVCVDhKRVVwWnhRbkVpMEVIVlRqYXh4NU1GVjN6dmVaMmRVdXRmVlRidnFZQS1NaEtmdzc5VHlfcS14R19fS1FzRl9fbkhtMWUxU19Yc2hIUnhBRjI0SXFnaTNfVV9KOWV4azQ0Zmx1U0czVg?oc=5",
+      "source": "Reuters",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T15:21:36Z",
+      "category": "posture",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-867cd9ee143c",
+      "title": "Lowcountry organizers protest strikes on Cuba, advocate for end to US military intervention",
+      "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQT3lNOWd6bkNaNkExOTVvWHVlQURYVzd4LVM5YnhkZ1ZPeml1ZURHbUlqNjNrWmpXeHBLVkEzRjhhV0l5ZVhrN0h1ejBVWEp4QlYyQjlEVVF3c2V3RnJkVXJCWFVSSnFCeVN4MTR5Mzg4RHdSejRDUE1GMFpWOElRNkg3NTRuazhaSndQdmRxOUZHSnZRM0Jwc0s2WGJoWk5NUHc3NU00VUwxMHJKXzBxUHJuYjdEcW0yb3lIWVlPNVI1ckNwTmloQUxraHNwZHJ0c3lLTnloSmctRGU2Wkw0ZjhUU0lsSnVKb1huWGZHQXdBTUhIRGpJVTB2YUJuLTV1eklTUG9lRQ?oc=5",
+      "source": "Post and Courier",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T15:11:00Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-1b7aa96771ae",
+      "title": "US strikes Cuba: Reactions divided in Wisconsin over military action",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcUU2ckwyZDJINGJwcWtoWnBldWRFV2VuMGp4MEpSMGMtbjNZcVZaT2dXM1VGNmtfeXZRWVRDOXlWRFg2d194MFp4S2Jlb0NsLS0xbWlST3BUN3hTd2s3TGUwS2tqaWhhODlycFJXUHI3cEFwM3M0bnNkSFQxbWJHWDJualFEaWctUGMxeFh6em9RRE5RUEN0RdIBngFBVV95cUxQLVBKYXlHNjFRLVB3YWZ3dkJscTktZm5tT2VjQWhQc1pQQjdIVEQyX0lBdGFxQThzU2JWeGtHQ0FNc3hKTjhPeDloVlFKX0lXMmtBdm5UeHZLTVBpSnJDMHRRZGJ6ZGhFRGtZNDdEWGlBcmJPVGpLekEwOUJJemVIS0ZxVS1nTzRyWUFNZDhFVG5YbDRiOUxXanhnQzlKUQ?oc=5",
+      "source": "FOX6 News Milwaukee",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T14:54:10Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-69d8a46b1168",
+      "title": "US urges Americans in Cuba to shelter in place after military strikes",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVladmo4R2lndXhMTmpjbHJTOWVKTVhiNUFYbDZsNUhBMHM2NHBnck9mdG1vNnVyR3pPb21hMjV0MXZFaVhmNS1zLXo2a1dtaGlSWmJWcEJFMTVZTkFpOGxCODFYaFZSNWdLNkg0VDk0SDNhNVBudkkyLUw1d3ZQZjA0dkRXNndJNEhjVkpLUy1Yc2NjOVFtM0IyU3M2MVp1blZZTmU4ZVplTDVjOUJxaTJRVHc1Y1poMUw4V9IBxAFBVV95cUxNSDBuR1ZEUXRMZ0xQdXZyd0JjTUZKR1k0OWpFbVBtT0pUX3VMZVNXSUJXei1JQk5aSWQ2YWpUc0lwRF9QelhNcXYxaFJTXzUzLXJIS3gzR0xVU2liOUF4ajNBVkRDLWZoM0Y0TUo0ajNVdXRjY2R5UVBsem1TVnJWaDJSeFF0UHVmTjFVTEJGUWtkdFZoVXVBcDhLNjVSN0pVLVI0cnJiMFBqaDlIT2FPTGM1ZEFtSGJXcGNKeU9BUjZGUDNj?oc=5",
+      "source": "NBC 6 South Florida",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T13:59:18Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-abd07c82518d",
+      "title": "Trump weighs Iran strikes after military action in Cuba - FOX 9 Minneapolis-St. Paul",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6SDNtamdMSTBHcnM3UC1WcWRoQm1uVEJCMVhwWEV5enduMUdJUnNwVl9DRUlxMFJUZ1FWV3pENFhNTmNPalJfdjk3eWxvMnVsRXhmMVd0YXlYVknSAWBBVV95cUxPdkZlRFdBeGJLck5ZLVJINkt2cEJBT25YSkJDbVBpSWg3MElpZTFYYXFLTHVSSU5hME9QeUlBUHE3MUs0Smtfc2x4NkhXLUdmNVY4dWZjYnA2TnBBR2FxN24?oc=5",
+      "source": "FOX 9 Minneapolis-St. Paul",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T13:59:13Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-66aeb1d37926",
+      "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss",
+      "source": "Al Jazeera",
+      "feed": "Al Jazeera RSS",
+      "timestamp_utc": "2026-12-31T13:48:53Z",
+      "category": "strike",
+      "location_name": "Baghdad / Iraq",
+      "coordinates": [
+        44.3661,
+        33.3152
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-a2f7701ce8e0",
+      "title": "Dozens killed after avalanche buries village in Kashmir",
+      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss",
+      "source": "Al Jazeera",
+      "feed": "Al Jazeera RSS",
+      "timestamp_utc": "2026-12-31T13:28:38Z",
+      "category": "strike",
+      "location_name": "Kashmir / Line of Control",
+      "coordinates": [
+        74.7973,
+        34.0837
+      ],
+      "theater": "asia"
+    },
+    {
+      "id": "rss-b67b1c7a9fcb",
+      "title": "Palestinian-American goes on hunger strike in Israeli detention",
+      "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
+      "source": "The Guardian",
+      "feed": "The Guardian RSS",
+      "timestamp_utc": "2026-12-31T13:24:24Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-d8349294bbad",
+      "title": "Inside the military-run business empire that dominates Cuba's economy",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb2dHYWRQZXNNMDFjdkIzTHlsSGI0bjE3X0dhSUhmSEpRV3VhVVFrdmpkVDRDNnN2ZWZFWDdPOU5GWVJSNE9pdzR1V2F2MHJHSFhYOGhCaGhkWV9sMnRaRXVmRFVzUmRtNkpwWFZ6VzYzdnZjRXBjNFhSbUpxOUlBbUEtOFFNc0RTQm5QbjF1V0o1RVgwSWJ3TC1MN3NTNVR6a0hDdzFaWlZzdEhoa2ZueExHS2NhRXhSQnl1QjhB?oc=5",
+      "source": "Euronews.com",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T12:45:44Z",
+      "category": "posture",
       "location_name": "Havana, Cuba",
       "coordinates": [
         -82.3666,
@@ -31,6 +541,21 @@
         15.5007
       ],
       "theater": "africa"
+    },
+    {
+      "id": "rss-5b68d017d148",
+      "title": "Could Trump's military strikes on Cuba lead to a renewed US offensive in Iran?",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWG1FeUM3NFliU3VKQ2pRbWZRaXItOWtYWDZmd0dZajhGOGU2bXhCS0pBMjZPQnJUaHM2X05zdTM2R3VSLV9uVGM2cHVUemxfR1NzcGRUcmtEZHVYS3lRUGZHM1hMOUdQakE?oc=5",
+      "source": "The Jerusalem Post",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T12:04:23Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
     },
     {
       "id": "rss-0117a46aaeae",
@@ -55,6 +580,21 @@
       "feed": "Google News RSS",
       "timestamp_utc": "2026-12-31T11:50:39Z",
       "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-58816ce1dcce",
+      "title": "Cuba’s aging, Soviet-era arsenal faces the military might of the United States",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbnRwUFVsRHUzTTExVnAzMUEtV1FybkFCZ3ZScVQ1UFluMm5QREJvcTBLU01jQzNqVG1vYWQ1R2RjdDNpR05fTjhFSnFaQXJnZEVRem9ad2p0eTJDSzlNeEZBT0RfNG1DOHBrVWFvTHVwR0VJQVF2eUVtXzRhcnQ3dHhiODN3Q29GS1liUUJkb2RDcFFPTW1LQUFQOTY4ckxlRU1WazJqMGFxczNrQVpoZjdyQi1Jc3NMM0dTMmFlUjBNLXdQNTY5ZFVHeThVd9IB4gFBVV95cUxPT1hMVFFPOWtVVC0wTUJ0SzNxVWJ2VEhFNE9vMUdrRFNTd2lhaTB5a0VDaWt3Z284eUJsS2ZaSGVyNjJNdmNZbG81RzRmU1owb2EtdWlaQkhwajNlNkpxeXg3QXJEU2o2R1BOMWlTNDFjckFBcUxwaGVta3FlZXhXbGZKSzVCV0NNdTc1b1RaNmY5dU9jb3V5a1Y1YnItS195YkN4TWp6WlRjajZDNTN2UjJidXZnQk5ZdE1QZTBuWWJfMGJLTHZQNmI2SXBuYTRWLVJrTFNoSXhUR2dQQ2ZwNS1B?oc=5",
+      "source": "EL PAÍS English",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T11:47:39Z",
+      "category": "posture",
       "location_name": "Havana, Cuba",
       "coordinates": [
         -82.3666,
@@ -123,12 +663,12 @@
       "theater": "africa"
     },
     {
-      "id": "rss-13ada2e3ef39",
-      "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
-      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
-      "source": "Al Jazeera",
-      "feed": "Al Jazeera RSS",
-      "timestamp_utc": "2026-12-31T10:37:01Z",
+      "id": "rss-225c474091b2",
+      "title": "Al Jazeera cameraman Al-Tayeb Hassan killed in drone strike on hotel in Sudan",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02MlBNZjNodExWT1pyRXN3bzI3dXJlMlNvME5USVdHTDRqNTNSUHZDcjB5U2pJYWZ5WVBSRzU1VkhJQm5ObEpNOW9hSWZlWUp5NjZNVEpobzJhT0k?oc=5",
+      "source": "BBC",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T10:52:37Z",
       "category": "strike",
       "location_name": "Khartoum / Omdurman, Sudan",
       "coordinates": [
@@ -138,12 +678,12 @@
       "theater": "africa"
     },
     {
-      "id": "rss-225c474091b2",
-      "title": "Al Jazeera cameraman Al-Tayeb Hassan killed in drone strike on hotel in Sudan",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02MlBNZjNodExWT1pyRXN3bzI3dXJlMlNvME5USVdHTDRqNTNSUHZDcjB5U2pJYWZ5WVBSRzU1VkhJQm5ObEpNOW9hSWZlWUp5NjZNVEpobzJhT0k?oc=5",
-      "source": "BBC",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-31T10:21:51Z",
+      "id": "rss-13ada2e3ef39",
+      "title": "Al Jazeera journalist killed in Sudan: Remembering 25 fallen colleagues",
+      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-journalist-killed-in-sudan-remembering-25-fallen-colleagues?traffic_source=rss",
+      "source": "Al Jazeera",
+      "feed": "Al Jazeera RSS",
+      "timestamp_utc": "2026-12-31T10:37:01Z",
       "category": "strike",
       "location_name": "Khartoum / Omdurman, Sudan",
       "coordinates": [
@@ -183,6 +723,21 @@
       "theater": "americas"
     },
     {
+      "id": "rss-1d230292b117",
+      "title": "CIA contradicts Trump’s claims over Cuba drone threat",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSmZ6YkdxNEVOOUN2T2VySmpFTzhBUzFfWm5QS19hN3FYMUs1bmZIU2stQWhlSDdsR3BldUgtRnl5Z3VTQUNIcUlwajh6SW03WlI4OFNPUFZIcUlqNE5pTG50cS1yMGhmOThiRXplRmJ4X0tsdzZWenppUlFUY25EMXljVnZPVXJtYVNRLVk4T09xS0tBamVUTmhjLXFsczFCUm0welJpcnpiaEE?oc=5",
+      "source": "The Telegraph",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2026-12-31T09:52:00Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
       "id": "rss-b56885d23c8d",
       "title": "Palestinians hope 2027 finally brings peace after years of Israel’s war",
       "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/palestinians-hope-2027-finally-brings-peace-after-years-of-israels-war?traffic_source=rss",
@@ -196,21 +751,6 @@
         32.0853
       ],
       "theater": "mideast"
-    },
-    {
-      "id": "rss-60dbc540c06c",
-      "title": "Trump Threatens Military Action in Mexico as Sheinbaum Rebukes Cuba Strikes",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNa3NrZ3E4ZmJkVnpyU0U3Skl6TURsUE1idVlvZ19XUFlaYmxzb2k5M25OZTNMOEJ3NzVDeDFUWE9qbjdxcHpfN00wY0RtTG9fazlxSjhEYnp4b3d0aWlPLXlsZ0hkdlJfYXpienJnUVpZbnR0R2hKRWN6c253V1ViVEloMURRS1MzcjhNQlh0TU1JV0JIUGwybGFmcklnRHpIdEZHX2lWdHZtQQ?oc=5",
-      "source": "Truthout",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-31T09:49:16Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
     },
     {
       "id": "rss-46c67d63325f",
@@ -305,7 +845,7 @@
     {
       "id": "rss-2616fc4d09d3",
       "title": "Portland joins nationwide protests against U.S. military strike on Cuba",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3lWc0FnNll4YjJxMFQzNHpWWll0NW55QmhuNmFOU2lfb3Z5WFRrMnBreGllYzdickd1LWxoNXlENlhHbWJJMW5Bc3VkWmtXV2pEUnBZaEQ2ZDBCaDlwMVVONmdZb0VFYWlTRV95Q3hTWGt6Q09EVm9nbVRzZlFSVXpuak9DVGVhdEtMWWxfcE5mSHo5WkVEOHVKdFBSejJRWGR2bmVDb1E?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTERMWjFGWWoySzlhNFVwNUk4VDlvZm1XMFU4QUVqVzByWFM3VDdmT2xoSmRPc2JPeFlHWmhNTmRmbmtXcS1EbHRFUWJFWDFRQ3RWUUtuNk42NThaNWxqNjN5ZUpkX1I0UVo4X0NWbGhmQzVEMHVQN1BpdFBZb0VxTE5yaGRkRXZaVkQyd0s2Y21PcG1LdHZNMTlaZ2Q4Y0tH0gG0AUFVX3lxTE1jZFdqUzB5Q1NSQ2lGcENNZ1ZFbHB6X2VmU3JKUTJXMVVrRjFPdkV1eTF4RVFPcVpUYmVSQV9EUFRRRlU4VFZIaEdoOUZ1VlFTQ0VrRzF3TEgyelNqeEhERDhZT2EzVFZVTWpqUXRSWVJ1T0RMTmU2eFk1dE9TanlPUGpyTTdYbGN2a1NFUENVRW9SUWRnQXQ0eW4yeXhFdERzMkZ4eEVQQUVXR045MERWRldBaA?oc=5",
       "source": "KPTV",
       "feed": "Google News RSS",
       "timestamp_utc": "2026-12-31T06:55:00Z",
@@ -661,546 +1201,6 @@
         32.0853
       ],
       "theater": "mideast"
-    },
-    {
-      "id": "rss-cbf0fffdcced",
-      "title": "Israeli drone strikes Syrian passenger bus in north Lebanon",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/aje-onl-nf_israeli-drone-strikes-syrian-bus-in-north-lebanon-301226?traffic_source=rss",
-      "source": "Al Jazeera",
-      "feed": "Al Jazeera RSS",
-      "timestamp_utc": "2026-12-31T00:45:45Z",
-      "category": "strike",
-      "location_name": "Tel Aviv / Central Israel",
-      "coordinates": [
-        34.7818,
-        32.0853
-      ],
-      "theater": "mideast"
-    },
-    {
-      "id": "rss-ecdd23db6106",
-      "title": "NC Congressman-Elect Richard Ojeda criticizes Trump Administration's Cuba airstrikes as drone concerns grow",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQUTVJMlZfczA0VS1OM0J6TV9VVlRhMm9JS0lfNmxObTlPQ3dON3RuRUVjM2hkb3o1OEhuQUlud3h5eUNqQzBNUWo2MExIcnR6b0xiTWZQNTFBZ1dpcHdsYjg1M2F2a2IwdlBCVXk1TnRvajZFa0pqd1hBc1hCeExTQWlRWXhfYVN0Vl92Vm9ZRS1HS3BoRnFGeDRUS2dyMDVSRTFmSmRwbUZfRXpuMVg0M3dIcjdZcjd3T1loUDNscWpOaUluNHcySzBFRkN0SVY3SWfSAdcBQVVfeXFMTUFlYTE4emVVR2JCckRNdTJUeWVyZmlOTmY5N09FeFVMZVdtZlJHMVBCMFNBQTR0OFlJenRVTjEtdGc0M3QzNTVJa2tjeXRWdHhOc1gyN1gzSmRSa1ZuMHlQMm8xWHRzYkVtcmVxS080RUptU2NsQ0FHRExfMXVwVmtXV3ppVjZNSER1Nmw4bVBwQ0NjREZ4MkhDN0FNQ081aktoc0hIUnVUY2pXbzFBcUE2TFRaOUFGbVlESTJHa2QyLUFfeEo4VDBCcmZ1RHc3eVozNFYxM00?oc=5",
-      "source": "ABC11 News",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-31T00:42:04Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-67310887afb6",
-      "title": "Al Jazeera cameraman Eltayib Hassan killed in drone attack in Sudan",
-      "url": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan?traffic_source=rss",
-      "source": "Al Jazeera",
-      "feed": "Al Jazeera RSS",
-      "timestamp_utc": "2026-12-31T00:40:46Z",
-      "category": "strike",
-      "location_name": "Khartoum / Omdurman, Sudan",
-      "coordinates": [
-        32.5599,
-        15.5007
-      ],
-      "theater": "africa"
-    },
-    {
-      "id": "rss-c6bb2e5a77b3",
-      "title": "Why does Gadarif matter in Sudan’s war?",
-      "url": "https://www.aljazeera.com/news/2026/12/31/why-does-gadarif-matter-in-sudans-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "feed": "Al Jazeera RSS",
-      "timestamp_utc": "2026-12-31T00:06:23Z",
-      "category": "posture",
-      "location_name": "Khartoum / Omdurman, Sudan",
-      "coordinates": [
-        32.5599,
-        15.5007
-      ],
-      "theater": "africa"
-    },
-    {
-      "id": "rss-9c9ebd497f15",
-      "title": "Iran war live: More tankers catch fire after hitting Strait of Hormuz mines",
-      "url": "https://www.aljazeera.com/news/liveblog/2026/12/31/iran-war-live-more-tankers-catch-fire-after-hitting-strait-of-hormuz-mines?traffic_source=rss",
-      "source": "Al Jazeera",
-      "feed": "Al Jazeera RSS",
-      "timestamp_utc": "2026-12-31T00:00:00Z",
-      "category": "naval",
-      "location_name": "Tehran, Iran",
-      "coordinates": [
-        51.389,
-        35.6892
-      ],
-      "theater": "mideast"
-    },
-    {
-      "id": "rss-ca2020247822",
-      "title": "Some cargo, charter flights return to Havana after US military strikes",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQV3RLNGd2cmJVYjVVSTVqemxDWjVNSV94Y1lLY296Q1E0OGxWelZVTFdWN3JFdkwwTkhCb3owOFFVR3Q3UkFFTG9pSU1EZlNNWUdHRHVJbjBYajNfTFJjcnc4RFdHUW02SkdUeUVSRVZPbVhIR1d3VlFHNHBiQlJwVTRYU0pKZHVvUEVCUWU1MmoxcFpKcjdkdHV1T1djNTg5UURMMm5LQURNMzZoVUZ5dTRTaXk0N0ZubnJQVkFNazlKRnAxT3ExeU0xWmlSUmtLZEswTURR?oc=5",
-      "source": "Reuters",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T23:57:08Z",
-      "category": "airspace",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-9b802a6a8583",
-      "title": "Will the airstrike on Cuba impact gas prices?",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPT1J0S18tbnRFQU5hVnd0cmJyM2o1eUZLNG5LbGliMzVnUEJoZWZuaUwyOW9HX2pOYm9TVWEzaUZ6T3ZWMEFkdUpORk9HakY3R3Z3aHFIWEpYQnBlbzc5RFhJNi1FTl9nWTdQZWxybGFYT3czNGt1WmdNTVh2SGpBMkIwenlRUWFDaHZJaQ?oc=5",
-      "source": "Denver7",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T23:28:26Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-64f2ed5abc67",
-      "title": "Ukraine hit by huge missile and drone attack shortly before start of ceasefire",
-      "url": "https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire",
-      "source": "The Guardian",
-      "feed": "The Guardian RSS",
-      "timestamp_utc": "2026-12-30T23:18:16Z",
-      "category": "strike",
-      "location_name": "Ukraine (National)",
-      "coordinates": [
-        31.1656,
-        48.3794
-      ],
-      "theater": "ukraine"
-    },
-    {
-      "id": "rss-f7b7e3503b83",
-      "title": "Balint sounds the alarm after US military strikes on Cuba",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObkhlYXJnQzdtZmNnN2U1MWF3NkVMbHhYSXI2eGVLM2dVd2RKeFI5bDN6OFA5a2ZNOWhnWDZVbTFFMFNJdURWYXBlYkZnNjRhdjlvY0F1MFJYQmlVLTRwSHc1ZkF3dklpajdHSFRsclROaC1fOWFZN0Z3cTgxSGtIY2RreUhiRHpvUU1B0gGfAUFVX3lxTE1UaVJvd0x0SWtteXhFUnZKbVNzV3Y1eHQ5NmVSR3NHVDBuZThYQlREb0ZqdjVaZ0xoUW96SVE4QnlDc3BSWE11a0JUSEV0bk9adXVXcUk4a0JhWEs1cHR2SnZ5WEtVb3p5OEZOTU8wYmV0QWFQbnVWakpKYzNkSDRwdG1vVVR0dkVCT2h5M1oxM19iY2JJc1R1WUxzRk9JWQ?oc=5",
-      "source": "WCAX",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T23:10:00Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-09279c58b086",
-      "title": "Kim Jong Un says U.S. actions in Cuba justify North Korea’s military expansion",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNOHVFMkZlMFEtb2Zod3AwamdBUms0THZUM0h4MHBtUWdJcEpzdXY1VnZmNUJpa2NMMldmYUQ3X1BUM2o1TEp3aUlaWXBlaGFXY2oyOTAyWnl2Q05kdVJEZGxoYWh0THFFdHJsNmpBNVZaYjQxdThCcnlUQlFRZkxNYVg1QVJRN3ROS0EwUTdLODU4V0lvQVdxMThhRWs5MFloNHlCS05jNFpmNm03cVd0emhhaG8wUVM3TE54ZUhR?oc=5",
-      "source": "The Washington Post",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T23:00:00Z",
-      "category": "posture",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-0e88abd21295",
-      "title": "How are Cubans reacting to the US attack on Havana?",
-      "url": "https://www.aljazeera.com/news-analysis/2026/12/30/how-are-cubans-reacting-to-the-us-attack-on-havana?traffic_source=rss",
-      "source": "Al Jazeera",
-      "feed": "Al Jazeera RSS",
-      "timestamp_utc": "2026-12-30T22:42:02Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-763440b4c922",
-      "title": "Exclusive: Recent CIA assessment about Cuban drone capability calls into question Trump’s justification for strikes",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1hQWFua0J6M19IZTZ6UklpU0ozQkthWjNQRUJQM3N6UGFBenl0LVl5VkVZWTN4ZVFWTTByWERkZnNuQjM1QVIwWXFCSXNSN0Z2SERJMXpBUmNtY3A1QTJWbGt3TzNfVlZHcEZFbFpSVVh6NzdGV2M4SmNaSFQ?oc=5",
-      "source": "CNN",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T22:23:01Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-a9472f2fb7b3",
-      "title": "Sudan presents UN with evidence of drone attacks from Ethiopia",
-      "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/30-12-clip-sudan-accuses-ethiopia-rsf-attacks?traffic_source=rss",
-      "source": "Al Jazeera",
-      "feed": "Al Jazeera RSS",
-      "timestamp_utc": "2026-12-30T21:48:32Z",
-      "category": "strike",
-      "location_name": "Khartoum / Omdurman, Sudan",
-      "coordinates": [
-        32.5599,
-        15.5007
-      ],
-      "theater": "africa"
-    },
-    {
-      "id": "rss-ca97167e8178",
-      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
-      "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "feed": "BBC World RSS",
-      "timestamp_utc": "2026-12-30T21:03:27Z",
-      "category": "diplomatic",
-      "location_name": "Ukraine (National)",
-      "coordinates": [
-        31.1656,
-        48.3794
-      ],
-      "theater": "ukraine"
-    },
-    {
-      "id": "rss-9aa6d8f76dbe",
-      "title": "Shield of the Americas leaders back US strikes on Cuba's drone and missile program",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQTjBaS1hObXZQcnlkUUdfelhqVUJ0dTBqQkNVUWJ2SHFvYmtBVjQ5VzFGa2s0bWpxV2VfNUZHbm5vVXNwS1RzMGpCTi1nLWl3Q3RVaG5TTExXSVZyZnFjZ1poVWxod2g1UlNZTWRQMFgyb3NITW1jdDgyU1V2NmRFWm9abjIwQ055TlpRU2dEbnFwRXhNSFJhZ29feFMxX21uQWJXY194SnhSY2hUUkgzbENDdEtJaFRYdGp6MmpyUjJhZw?oc=5",
-      "source": "Türkiye Today",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T21:03:12Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-e133ae2f5923",
-      "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
-      "url": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
-      "source": "Al Jazeera",
-      "feed": "Al Jazeera RSS",
-      "timestamp_utc": "2026-12-30T21:00:10Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-e266d9ec4d53",
-      "title": "Trump formally notifies Congress of U.S. military strikes in Cuba",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNalE1SWVYS2g0MDhMSUNuWkQxXzUyMlVfWTZmd2V6VXlKLW0xSV9LUWlaSjh0ay1SczZWcjhRbEZhQi12YUZNUVd0WlJyNktBcjBnRHpUajdtbHc2NXlTdU5ZZVlrVkVfZ3Z3bjg4MmQtS3lNeHdTRm8ySDBxeEV1TXUyeTZTalQ1WDVldnk2bDNfdWt3Q3Yzdk4xbnNQVlZzbllnOENISUlVaXdpSF92U2g5azUwcFnSAb8BQVVfeXFMTnh1OWNjYXdtZkJlbEpnRWVlT0w4R1FtZUNVeW54NWZsWElqcWpLaGxNYTlRa0RzaHNBTnVGSFkyMExYYnpwWllsUnRBQXZyeG9GTzhnbDhmT2M3UzdFX1FaTEFCZmd1Yzl5YVJxTWFSaWhZWjRRS1RMME13MEFYaTd2VEFfQ2pINjF0OUd4XzhQNUstQ292ZHJ0OVdlYlhBNWRtREJXMEJPakduNkowMkVtVmtrcHhsaTA3WGZ4MjA?oc=5",
-      "source": "NBC4 Washington",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T20:57:40Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-93379eb883b1",
-      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
-      "url": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
-      "source": "Al Jazeera",
-      "feed": "Al Jazeera RSS",
-      "timestamp_utc": "2026-12-30T20:40:36Z",
-      "category": "strike",
-      "location_name": "Tel Aviv / Central Israel",
-      "coordinates": [
-        34.7818,
-        32.0853
-      ],
-      "theater": "mideast"
-    },
-    {
-      "id": "rss-9f40cff48326",
-      "title": "Netanyahu denies warning Trump about Cuba’s drone program, claims Israel didn’t know of threat",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOeWY2dVNfMlhPazBuWnd4YjdsaWZKalFGeE5Uck5NSk83T1R4ZEhlNlp0TkNHbEsxOEJYT0ZVNUVtNUdJYlNoZkJRTWFJLXdTN0c0WDJxYk44dVgzMWVUdXhheGRSQW9aZjI0X3gzNS1oVVljdU53bnFXYUNQbnVDandwMVdKMEVQOVBGMW9DRHVvVmwyWDg4ZU5TaHZiQ05RTnRyUy1mRnN6WnBPdlY4RGg3LXFxZml0UFh3dzc5YWZkWHhlZDd2WWpSYWdldw?oc=5",
-      "source": "New York Post",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T20:00:00Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-785cd130b84a",
-      "title": "Trump’s Cuba strike threatens to stretch an already strained military even thinner - ABC News",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNVnhJeWRvYkpnMnZVMjJ0WDBJbzduMHFPUUQ5VUNWeE1SbzkxdWxxS3VEcldUR0h3LUl0TkF3dW9IcWw0M3FINXZlclNXRU1yQnJYRnZ1TzRvTk1xM25hLUhCMkpKWElmVDNGWXBWNkZQQ3hmZVVIRzR2QXBIMngyblE1VzFlQnBlRHMySVJkTTlFNWQ5MVRUWHh4cXoyQXNtSmJsS0U5dWo2MmRKT3Rz0gG0AUFVX3lxTE5HNlEteHIxMjZkMW1yNmNESTF4VHc2SzFRQWxoWjMzY1RfQ3lSclFqNHY3OFFzYUoxSGdMSVVEN05CUjctbDR3M1VEMmpSYXdFV3dQNzZxcXZ3Qmw3ZEt3Z3BwMjVmYUk0YjlOZ2JvbXpHR2w5Z1dwT0s3aDJ3RE5Ra1BqdWtwOFV5YmtHSl9sQ1lGWVJwMVRFM0d2X0NwTm1QMklBSXRMWFBleXFTLWpIc2ZXQQ?oc=5",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T19:17:15Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-565dc80999ff",
-      "title": "Ukraine’s Drone Forces Chief Has a “Borshch Recipe” for Fighting Russia in 2027",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNTWxFdFl3V1hXZ3plQkQweUIyQ2ZldF9USXJsNEpDQVVyX1pLemFiaGgzVVRKMzNiM3lOMFI5amtqdFJDRHg3WXU3QkFTdnhFT3ZTZ1U2TU4xN3N6c3BUY01GRlZXM3ZacGIwNldSNEo1V05TYlFReXFBaEFoVlRRMy11dU1WdUVEcDA4cEFPYm9zZTRiVXZVR2pEQTBSUjFPS0k5N0hrNEN6ZU9EOTd2WlV5bmlPeTBHWFpvZ0pvQlM?oc=5",
-      "source": "UNITED24 Media",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T18:59:10Z",
-      "category": "strike",
-      "location_name": "Ukraine (National)",
-      "coordinates": [
-        31.1656,
-        48.3794
-      ],
-      "theater": "ukraine"
-    },
-    {
-      "id": "rss-e8a58ee41fd9",
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "url": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "source": "BBC World",
-      "feed": "BBC World RSS",
-      "timestamp_utc": "2026-12-30T18:49:24Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-175df64def59",
-      "title": "Badenoch and Farage criticised for silence over US attack on Cuba",
-      "url": "https://www.theguardian.com/politics/2026/dec/30/badenoch-farage-criticised-for-silence-us-attack-on-cuba",
-      "source": "The Guardian",
-      "feed": "The Guardian RSS",
-      "timestamp_utc": "2026-12-30T18:30:32Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-48d7568afb5a",
-      "title": "Waltz homes in on Cuba’s drone supply",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQVlJZeXlKdG9pQUJrZlpuRkhzRS1peE5XYTctd01BWHEwcS04VDZkRVhqc2ZVOFdXOGVwdHp2bW9reDFDeDFvSkl4MHN1QVJkS2wwQ044RC1PcU5BWWFzRGtFRWRBQW02OEt5OTBpQkpZTEp1RUxrTVJrSFJYVnAwdk5DS0MzekhEY2JFWNIBlgFBVV95cUxNNlZUSFhDQmR0TmpXd05YQlJzc3JPWlRGMXlFR1pkRjJSYjhVYlgwSDhTY1RuWWlzRXVwZ0ZObkd6M3hPaWZBZTJHUURCd3ZtT29qNVhOS0NYbjRucWk2Y2lxaThjQkU2SFVvOGtDOFQ1Z2U0NWlWTUQyaEpzUlRRcjlpajVCbWIyVXNkdElra1FGUUNMMEE?oc=5",
-      "source": "The Hill",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T18:20:00Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-c20df65c340c",
-      "title": "INSIDE TRUMP’S DECEPTIVE WAR ON IRAN",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkE2SUc2VDNoUmRNRUJKbDVuOUxSNV9fQmZVMXRmNWdWMU14TzhPazNDb09GdUhrZFBIXzFiZjJFT2Q0d2ZheFZfUDVRQnpCb3ExQ0VHVFFSbVg0TjJVY2R3dF91eDBDRWdFZFNlWWxoOGwxNVlaUkpQaGZfTmFTZERyNGZ5VXVicVFFTEdVajI4X3VkcFpCU3FYamozNjE1cE9OLVRBek0?oc=5",
-      "source": "The Washington Post",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T18:00:00Z",
-      "category": "posture",
-      "location_name": "Tehran, Iran",
-      "coordinates": [
-        51.389,
-        35.6892
-      ],
-      "theater": "mideast"
-    },
-    {
-      "id": "rss-8b4bb15d80e6",
-      "title": "Cuba’s Drone Program: What We Know About the Threat Cited by the US",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9HbWVqUWw5VWMwNzZRaGhlbk1hbnAzMDdmRlo4ZktnNGdjOEdUUGlBY1lkVEtoM1ktMzBUWjUxMzN4dnFXTkVWZmR4R01jbmNVWnJWSmZwd2hkaUNkSWFhWVVCRUN3M1JSa3ZwdVRUMm03VjN2OU92ZHZrOA?oc=5",
-      "source": "Dronelife",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T17:29:32Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-555d5cda4ebe",
-      "title": "Cuba vows never to 'kneel' before US in wake of airstrike",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9OMmxJYTJmOWdtNDljRDBRVlBkbkh1X3VMX1JTT0VrMjkyckhHbVZXUG5zbWV1dEN0eUpILXREbW1DeHJkb0NCZ0s2M18wNC1ZSXF1MTRmazI5Q1l6MjlHSHkwMW14MjcyNUtwaGJzYw?oc=5",
-      "source": "AFP.com",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T17:25:05Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-dad3d07deb08",
-      "title": "Cuban president says US claims of drone threat ‘completely ridiculous’",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOa00xX0daMngxM1RMVEVhNE15T0JvV05YZmtFeXJmdVJhb2U0VW9WcXM0eHp0VEF5MEVpQnZJWjlreV9Dcm12eUhIY0xYeHV6Z3RWYTl0ck5ITXh3WHZvaG5BOWZSYkU3aWVWdjRraHNDRWdZY2dSUlVSWGRLdDFTSWRCakhSSDktM1pJVERTQ3BOOENYc0N4UmVUcmJaM1dIRzI4cmJEMjdkNG05el840gG0AUFVX3lxTE5aMGtBZ3lpNzY2Mkc5d3ZRUndrYXNnblllSUp4QnQ0ZXl3OS16eFF5YlVFYW9EU21HS0lDYllyaUxFbGZ3VHNmQXBSZ2JObHhPM0pWbXpneVE1ZkZDdXlOZk40VHlHVTFaVEk1RXNVSkNyWjhJRUwwMWR6X3RydGxMVm53QnNEcnVDRDJjMklPS0dZd2dMTTZmOTR4V013a2JmbF84eUFGT3FNNnlBUldzaDVLQw?oc=5",
-      "source": "Al Jazeera",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T17:04:55Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-be9f294e3e60",
-      "title": "What is GAESA? The shadowy conglomerate funding Cuba's military faces pressure from U.S. sanctions",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4Q29HUDdRWjA1NVVQOVQtNDZ3NkxHOEgtaHJSNnpDcXhoMHJPY01sUWhHMzV1V2lVVmpWWkZYbXREdG1YN2Q0bHJiV2JxOGEwOFdIdTN4ODBVTklvVjkxM25Zaw?oc=5",
-      "source": "WBUR",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T16:51:42Z",
-      "category": "posture",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-33b8003caac7",
-      "title": "Was the U.S. Strike on Cuba Legal? Here’s What Experts Say",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR3Q2RmRtWkVPZExmTzJWTGlxQ1FNN2o0MXFuT3hkX0JOdGs2dnJfeV96aVBzWXk5Z01EZ0FUYnJTYWRyQmZmZ1BxVVI4TElhdFhHS1FRN1FvQ0dFWU04c2M0MElWNUJlUkhnbGd6Y3E3TjdvdVFhai1oYjhlcVBpRi1CeFh4NERVVEdTbnlaUnZXQQ?oc=5",
-      "source": "Time Magazine",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T16:26:10Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-ad193076acfa",
-      "title": "Photos of Cuban drones used to justify U.S. strike came from regime insiders",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMkk0cFU0Q2E0b0NEVGUzZXJQSkhQMzBpa2gwdkxYQ1NsSklXc2VTakZyNnZCeFVycUlxUU5wWmI2UXBONkFhaURMTHpzRXc0SF9NU3dudGhpeW0xTjdtZlZnMXRjSkxNYVdEYldjXzNlR2d5cjg2MUpuM3dMV3JxWFEta2tadEFhZm5OS0RGRUPSAZABQVVfeXFMUFZkTGp4YldlbGNEU3E2SmpRVDVlZnN5Slk4VFl0aWZ6RXpYU0NzaUdXVUE0SG00SWtvazdac1NPZHBDaV95MmIzVFdEcDhEMW9vSFRtTmk0YXlXN1d6akVYMU1nR0Jsbk9YbVhpUWozNi1tRXdGei1DdHdnakQzOEQ5LVQtQ0hwbWQ1VnMtMzFV?oc=5",
-      "source": "Miami Herald",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T15:59:00Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-85e6d15f3e65",
-      "title": "Waltz says US knows who supplied Cuba with attack drones, declines to elaborate",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOGlhQXBaS3FlVklDMTltOTMxN0xKc01xLVpXZTNPX2dIXzNkQnE5eVV6UG16S0ZDVVRFbnhRTjBobkhXam1NTW1KazM2RkxNY2E3WjhyaDdkX3JHSm5UNjlMRXZZallLOXJIMDVVU3ZvMEQ4MEVZZzVIaHU5bUNTbXZVMV9BWGxWWkVSX2h4MnhDLTVMcVBtZndKYlVMN3g3NElnNlJmNEJwd9IBrwFBVV95cUxNNFNla2xXTkdWaGdXcllFRXEyY3JnOEpQZ2RaMTNCRFJOc3AyaFVzTjlmeU82ZlBCQUhnZERrNFQ1VkVFR2VTLWpuUTlaRFFkNWF6c1VNUGY1bDNrd181dGE3UWNWaDV5RFVJczhDTkFsRjRQbl9NcjFoWXk2STdaTXd5MTNYS1NXclhxckNyeDVoaEg1TUxZclQ3a3h6bklCMjVYN09YbmdwXzVMUTVj?oc=5",
-      "source": "The Hill",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T14:11:00Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-eb76a18e3bf3",
-      "title": "Cuba’s Military Suffers From Fuel Shortages and Old Equipment",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRUpDWHZfNE8wREFUVTJrV2I5Mk1BOUJ6TFh6aGdwTHlxc0tCYzhjUGV2eVFDb2R3d1l3SFh6NXRmYXRFbkRlQXpDZl81dThSNHcwRkhzZ3J2NzBlSnFHVUdlc2pFOEhVcHNyQmZ3OE9IVDhxRWdBd2JYQjBIMjRscW5aNkc3UQ?oc=5",
-      "source": "The New York Times",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T13:33:52Z",
-      "category": "posture",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-2e7177e4b1f9",
-      "title": "Lawmakers question Cuba's drone threat. And, Trump's D.C. projects",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQTGJlclQxSi1NT2FIbE9GUXBDMjZ1UDlMY3dhLXZLejhLd2sxWlpHUk5SWk5tTUdNUEVvbVBmUkFZWDRtelhrZEZ4czgzemxsdVBOWmllTS1kRXNVWmZZTDY2ZGViWXB2dV9mVnBrejRXeHp4dUtDVGpxSW01MXo3eWxaQVNZT1RILS1aWUlTVGxLTHdYa2thdUM3Zmprd05lcUdGRHoySW1iYXVLUkc2V0RQRDBWVndkOER1YXpnVmpHdEZ4dE5jUmdJNy1UeVdYQ2c?oc=5",
-      "source": "NPR",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T12:46:19Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-f72c41177f1e",
-      "title": "Experts challenge Trump's claims about Cuba's drone program after U.S. strike",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQODJnWkN0RjlLckVsZVpKVmVUSXNRaFlSZWRmNGN3cnpJWGVIWnMzRExsd2JOMVFiQnNyd0NDa1huaFdqb3JhWDFBM2dkVU4yaC1TSVZXbi12ZFVtQnJQTE54cHlLSmkwenVtbWJhSGEzMVg3blR0WkhhTmhHd1ZLYkdaQUZ3ZzZveFFoS2N5NEJWRkNZMDA3OVhuVUFVb3NXSlU3UVJvU3VTN2paNXdIUElsVFZQaGZLMWZF?oc=5",
-      "source": "NPR",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2026-12-30T12:02:58Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-4c6f93fad036",
-      "title": "China nearing completion of new military runway in disputed South China Sea",
-      "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
-      "source": "The Guardian",
-      "feed": "The Guardian RSS",
-      "timestamp_utc": "2026-12-30T04:00:10Z",
-      "category": "naval",
-      "location_name": "South China Sea",
-      "coordinates": [
-        115.5,
-        12.0
-      ],
-      "theater": "asia"
     }
   ]
 }
