@@ -1,47 +1,47 @@
 {
   "project": "Global Conflict & OSINT Map",
-  "last_refresh_utc": "2026-12-31T04:08:25Z",
+  "last_refresh_utc": "2026-12-31T12:33:24Z",
   "curated_updated_utc": "2026-12-31T03:55:00Z",
   "refresh_interval_minutes": 30,
   "counts": {
     "total_map_features": 64,
     "curated_features": 19,
     "automated_features": 45,
-    "live_wire_items": 56,
-    "military_aircraft": 40,
-    "faa_tfrs": 55,
+    "live_wire_items": 80,
+    "military_aircraft": 31,
+    "faa_tfrs": 51,
     "gpsjam_hexes": 550,
-    "seismic_events": 51,
+    "seismic_events": 52,
     "ioda_degraded": [
       "AF"
     ],
     "by_theater": {
-      "africa": 9,
-      "americas": 33,
-      "ukraine": 10,
-      "mideast": 9,
+      "americas": 30,
+      "africa": 11,
+      "mideast": 11,
+      "ukraine": 9,
       "asia": 3
     }
   },
   "sources": {
     "gdelt_doc": {
-      "status": "ok",
-      "count": 10,
-      "error": null
+      "status": "error",
+      "count": 0,
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "global_rss": {
       "status": "ok",
-      "count": 50,
+      "count": 46,
       "error": null
     },
     "adsb_mil": {
       "status": "ok",
-      "count": 40,
+      "count": 31,
       "error": null
     },
     "faa_tfr": {
       "status": "ok",
-      "count": 55,
+      "count": 51,
       "error": null
     },
     "ioda_global": {
@@ -57,7 +57,7 @@
     },
     "usgs_seismic": {
       "status": "ok",
-      "count": 51,
+      "count": 52,
       "error": null
     }
   }
