@@ -1,0 +1,379 @@
+{
+  "curated_updated_utc": "2026-12-31T03:55:00Z",
+  "events": [
+    {
+      "id": "cur-ukr-mass-strike-dec30",
+      "theater": "ukraine",
+      "title": "Russian Mass Missile & Drone Package Targets Ukrainian Energy Grid",
+      "category": "strike",
+      "verification": "geolocated",
+      "timestamp_utc": "2026-12-30T06:00:00Z",
+      "local_time_note": "Overnight Dec 29–30, 2026 (EET)",
+      "location_name": "Kyiv, Odesa & Dnipropetrovsk Oblasts, Ukraine",
+      "coordinates": [30.5234, 50.4501],
+      "precision": "regional_multi_site",
+      "actors": ["Russian Armed Forces", "Ukrainian Air Defense"],
+      "summary": "Russian forces launched 62 missiles (including 15 ballistic, 34 cruise, and three Filin quasi-cruise missiles) and 350 strike drones across Ukraine on Dec 29–30. Strikes caused power and heating disruptions across Odesa (15,000 households), Dnipropetrovsk (Kryvyi Rih heating plant), Kirovohrad, and Sumy oblasts.",
+      "counter_claim": "Russia states long-range strikes target military-industrial and dual-use energy infrastructure; Ukraine reports widespread civilian heating and grid damage.",
+      "casualties": "Ukrainian Energy Ministry reported 2 energy workers killed and 8 injured in Sumy Oblast on Dec 28; broader Dec 30 totals under assessment.",
+      "sources": [
+        { "name": "ISW — Russian Offensive Assessment (Dec 30, 2026)", "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-30-2026/" },
+        { "name": "ISW — Russian Offensive Assessment (Dec 29, 2026)", "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-29-2026/" }
+      ]
+    },
+    {
+      "id": "cur-ukr-khanskaya-dec30",
+      "theater": "ukraine",
+      "title": "Ukrainian Long-Range Strike Hits Khanskaya Airbase (Su-34 Base)",
+      "category": "strike",
+      "verification": "osint_tracked",
+      "timestamp_utc": "2026-12-30T03:30:00Z",
+      "local_time_note": "Dec 30, 2026",
+      "location_name": "Khanskaya Airbase, Republic of Adygea, Russia",
+      "coordinates": [40.0361, 44.6806],
+      "precision": "facility",
+      "actors": ["Ukrainian Armed Forces", "Russian Aerospace Forces (VKS)"],
+      "summary": "Ukrainian forces struck Russian Su-34 tactical bombers stationed at Khanskaya Airbase in Adygea as part of an ongoing deep-strike campaign aimed at degrading Russian guided aerial bomb sorties against frontline Ukrainian cities.",
+      "counter_claim": "Independent battle-damage satellite imagery of individual airframes remains under review; Russian authorities routinely minimize reported airbase damage.",
+      "casualties": null,
+      "sources": [
+        { "name": "ISW — Russian Offensive Assessment (Dec 30, 2026)", "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-30-2026/" }
+      ]
+    },
+    {
+      "id": "cur-ukr-kharkiv-slovyansk-dec30",
+      "theater": "ukraine",
+      "title": "Active Frontline Clashes in Northern Kharkiv & Slovyansk Direction",
+      "category": "posture",
+      "verification": "geolocated",
+      "timestamp_utc": "2026-12-30T15:00:00Z",
+      "local_time_note": "Dec 30, 2026",
+      "location_name": "Slovyansk / Northern Kharkiv Frontline, Ukraine",
+      "coordinates": [37.6167, 48.8533],
+      "precision": "sector",
+      "actors": ["Ukrainian Armed Forces", "Russian Armed Forces"],
+      "summary": "Sustained positional combat continues along the eastern frontline, with ISW reporting recent Ukrainian tactical advances in northern Kharkiv Oblast and in the Slovyansk direction alongside the ninth POW exchange of 2026 on Dec 30.",
+      "counter_claim": "Russian Ministry of Defense claims ongoing positional pressure across Donetsk and Kharkiv axes.",
+      "casualties": null,
+      "sources": [
+        { "name": "ISW — Russian Offensive Assessment (Dec 30, 2026)", "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-30-2026/" }
+      ]
+    },
+    {
+      "id": "cur-ukr-crimea-grid-dec29",
+      "theater": "ukraine",
+      "title": "Strikes on M-14 Logistics Bridge & Occupied Crimea Substations",
+      "category": "strike",
+      "verification": "osint_tracked",
+      "timestamp_utc": "2026-12-29T12:00:00Z",
+      "local_time_note": "Reported Dec 29, 2026",
+      "location_name": "Sevastopol, Crimea & Mius River Crossing (Rostov)",
+      "coordinates": [33.5254, 44.6166],
+      "precision": "city",
+      "actors": ["Ukrainian Armed Forces", "Russian Occupation Authorities"],
+      "summary": "Ukrainian intermediate-range strikes damaged a road bridge over the Mius River supporting the M-14 Rostov–Crimea logistics corridor, while local OSINT channels reported concrete fortifications being constructed around degraded substations in Sevastopol and Crimea.",
+      "counter_claim": "Local authorities report one-lane bridge traffic remains open; full extent of substation generation loss is unverified independently.",
+      "casualties": null,
+      "sources": [
+        { "name": "ISW — Russian Offensive Assessment (Dec 29, 2026)", "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-29-2026/" }
+      ]
+    },
+    {
+      "id": "cur-cuba-casablanca-dec28",
+      "theater": "americas",
+      "title": "U.S. Airstrikes Hit Casablanca Naval Shipyard & Port of Havana",
+      "category": "strike",
+      "verification": "geolocated",
+      "timestamp_utc": "2026-12-28T07:00:00Z",
+      "local_time_note": "Early morning Dec 28, 2026 (EST)",
+      "location_name": "Casablanca Ward, Regla, Port of Havana, Cuba",
+      "coordinates": [-82.3418, 23.1489],
+      "precision": "exact_facility",
+      "actors": ["United States Military", "Cuban Revolutionary Armed Forces (FAR)"],
+      "summary": "Geolocated eyewitness video and satellite imagery confirmed explosions and fires at the Casablanca naval shipyard and adjacent military facilities on the eastern shore of Havana Bay during early-morning U.S. strikes.",
+      "counter_claim": "U.S. officials described the operation as targeted strikes on military infrastructure; Cuba condemned the attack as an unlawful act of aggression.",
+      "casualties": "Unconfirmed military and civilian injuries reported across Regla and Casablanca.",
+      "sources": [
+        { "name": "EASA CZIB-2026-10 (Airspace of Cuba)", "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-10" },
+        { "name": "ISW Mention (Dec 28, 2026)", "url": "https://understandingwar.org/research/russia-ukraine/russian-offensive-campaign-assessment-december-28-2026/" }
+      ]
+    },
+    {
+      "id": "cur-cuba-mufh-notam-dec28",
+      "theater": "americas",
+      "title": "FAA NOTAM A0059/26 & EASA CZIB-2026-10 Restrict Havana FIR (MUFH)",
+      "category": "airspace",
+      "verification": "advisory",
+      "timestamp_utc": "2026-12-28T07:30:00Z",
+      "local_time_note": "Issued Dec 28, 2026; valid into Jan 2027",
+      "location_name": "Havana Flight Information Region (MUFH), Cuba",
+      "coordinates": [-80.5000, 22.1000],
+      "precision": "fir_zone",
+      "actors": ["FAA", "EASA", "International Airlines"],
+      "summary": "Following U.S. strikes in Havana, the FAA issued NOTAM A0059/26 and EASA published Conflict Zone Information Bulletin CZIB-2026-10 advising operators not to operate within the Havana FIR (MUFH) due to active military and air-defense risk.",
+      "counter_claim": "Commercial carriers rerouted around Cuban airspace; select regional flights observed operating along outer corridors.",
+      "casualties": null,
+      "sources": [
+        { "name": "EASA CZIB-2026-10", "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-10" }
+      ]
+    },
+    {
+      "id": "cur-haiti-pap-dec26",
+      "theater": "americas",
+      "title": "Armed Gang Territorial Control & Security Crisis in Port-au-Prince",
+      "category": "posture",
+      "verification": "official_claim",
+      "timestamp_utc": "2026-12-26T16:00:00Z",
+      "local_time_note": "Ongoing Dec 2026",
+      "location_name": "Port-au-Prince Metropolitan Area, Haiti",
+      "coordinates": [-72.3074, 18.5944],
+      "precision": "city",
+      "actors": ["Viv Ansanm Coalition", "Haitian National Police", "Multinational Security Mission"],
+      "summary": "Coordinated armed gang coalitions continue to contest large portions of Port-au-Prince and surrounding transport corridors, disrupting port access, aviation, and humanitarian delivery across Haiti.",
+      "counter_claim": "Haitian authorities and international security partners report incremental clearance operations in select neighborhoods.",
+      "casualties": "Thousands displaced across metropolitan Port-au-Prince throughout 2026.",
+      "sources": [
+        { "name": "International Crisis Group — Conflicts Overview", "url": "https://www.crisisgroup.org/cmt/global/10-conflicts-watch-2026" }
+      ]
+    },
+    {
+      "id": "cur-me-hormuz-iran-dec30",
+      "theater": "mideast",
+      "title": "U.S.–Israel–Iran War & Strait of Hormuz Maritime/Airspace Disruption",
+      "category": "naval",
+      "verification": "advisory",
+      "timestamp_utc": "2026-12-30T10:00:00Z",
+      "local_time_note": "Active through Dec 2026 / EASA CZIB valid to Jan 31, 2027",
+      "location_name": "Strait of Hormuz & Persian Gulf / Tehran FIR",
+      "coordinates": [56.2500, 26.5667],
+      "precision": "maritime_corridor",
+      "actors": ["Iran (IRGC)", "United States", "Israel", "Gulf States"],
+      "summary": "Following the 2026 U.S.–Israel–Iran conflict, commercial transit through the Strait of Hormuz remains severely disrupted. EASA maintains Do-Not-Operate CZIBs across Tehran (OIIX), Baghdad (ORBB), and Persian Gulf overwater airspace through Jan 31, 2027; ACLED recorded a >20x surge in Gulf security incidents in 2026.",
+      "counter_claim": "Regional governments and coalition naval patrols work to maintain escorted energy corridors while Iranian forces maintain coastal anti-ship posture.",
+      "casualties": "ACLED recorded over 7,000 fatalities in Iran in 2026 across military and security escalations.",
+      "sources": [
+        { "name": "Al-Monitor — 2026 Iran War & Hormuz Review (Dec 30, 2026)", "url": "https://www.al-monitor.com/originals/2026/12/us-iran-war-hormuz-turmoil-opec-fractures-2026-review" },
+        { "name": "EASA CZIB-2026-04-R3 (Iran)", "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-04-r3" },
+        { "name": "EASA CZIB-2026-07R4 (Persian Gulf)", "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-07r4" }
+      ]
+    },
+    {
+      "id": "cur-me-yemen-redsea-dec24",
+      "theater": "mideast",
+      "title": "Houthi–Saudi Strikes & Red Sea Maritime Threat Corridor",
+      "category": "strike",
+      "verification": "geolocated",
+      "timestamp_utc": "2026-12-24T14:00:00Z",
+      "local_time_note": "Resumed Jul–Dec 2026",
+      "location_name": "Al Hudaydah / Southern Red Sea & Saudi Border, Yemen",
+      "coordinates": [42.9545, 14.7978],
+      "precision": "regional",
+      "actors": ["Houthi Movement (Ansar Allah)", "Saudi Arabia", "Yemeni Government Forces", "U.S. & Coalition Naval Forces"],
+      "summary": "Fighting between Houthi forces, Yemen's government, and Saudi Arabia intensified in late 2026—ranking Yemen third on ACLED's 2026 Conflict Index. Houthi strikes targeted Saudi energy and military sites (Dec 12), while retaliatory strikes hit Houthi coastal and oil infrastructure along the Red Sea.",
+      "counter_claim": "Houthi spokespersons claim strikes respond to regional coalition operations; Saudi and coalition statements cite defense of shipping and energy security.",
+      "casualties": null,
+      "sources": [
+        { "name": "ISW — Iran & Arabian Peninsula Update (Dec 24, 2026)", "url": "https://understandingwar.org/research/middle-east/iran-update-december-24-2026/" },
+        { "name": "Critical Threats — Iran Update (Dec 21, 2026)", "url": "https://www.criticalthreats.org/analysis/iran-update-december-21-2026" },
+        { "name": "ACLED 2026 Conflict Index", "url": "https://acleddata.com/series/acled-conflict-index" }
+      ]
+    },
+    {
+      "id": "cur-me-lebanon-dec30",
+      "theater": "mideast",
+      "title": "Near-Daily Israeli Strikes in Southern Lebanon & Beirut FIR Closure",
+      "category": "strike",
+      "verification": "geolocated",
+      "timestamp_utc": "2026-12-30T09:00:00Z",
+      "local_time_note": "Ongoing Dec 2026",
+      "location_name": "Southern Lebanon & Litani Corridor",
+      "coordinates": [35.3833, 33.2705],
+      "precision": "sector",
+      "actors": ["Israel Defense Forces (IDF)", "Hezbollah", "Lebanese Government"],
+      "summary": "Israel continues near-daily airstrikes in southern Lebanon despite the June 2026 ceasefire, while Prime Minister Nawaf Salam's government presses ahead with efforts to disarm Hezbollah amid domestic protests. EASA maintains Do-Not-Operate advisory CZIB-2026-06-R3 over Beirut FIR (OLBB).",
+      "counter_claim": "IDF states strikes target Hezbollah weapons caches and ceasefire violations; Lebanese officials protest sovereignty breaches.",
+      "casualties": null,
+      "sources": [
+        { "name": "Al-Monitor — 2026 Middle East Review (Dec 30, 2026)", "url": "https://www.al-monitor.com/originals/2026/12/us-iran-war-hormuz-turmoil-opec-fractures-2026-review" },
+        { "name": "EASA CZIB-2026-06-R3 (Lebanon)", "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-06-r3" }
+      ]
+    },
+    {
+      "id": "cur-me-gaza-wb-dec28",
+      "theater": "mideast",
+      "title": "Persistent High-Diffusion Violence Across Gaza & West Bank",
+      "category": "strike",
+      "verification": "geolocated",
+      "timestamp_utc": "2026-12-28T12:00:00Z",
+      "local_time_note": "Ongoing Dec 2026",
+      "location_name": "Gaza Strip & West Bank",
+      "coordinates": [34.4668, 31.5017],
+      "precision": "regional",
+      "actors": ["IDF", "Palestinian Armed Groups"],
+      "summary": "ACLED's December 2026 Conflict Index identifies Palestine as the most geographically diffused conflict globally, with sustained military operations and clashes affecting nearly 80% of populated areas across Gaza and the West Bank amid severe humanitarian conditions.",
+      "counter_claim": "Israeli military authorities state operations target militant infrastructure; UN and humanitarian agencies warn of acute civilian harm and aid restrictions.",
+      "casualties": "High cumulative civilian and combatant toll documented by UN and ACLED monitors.",
+      "sources": [
+        { "name": "ACLED 2026 Conflict Index", "url": "https://acleddata.com/series/acled-conflict-index" }
+      ]
+    },
+    {
+      "id": "cur-afr-sudan-gallabat-dec30",
+      "theater": "africa",
+      "title": "RSF Cross-Border Attack at Gallabat Sparks Sudan–Ethiopia Crisis",
+      "category": "strike",
+      "verification": "geolocated",
+      "timestamp_utc": "2026-12-30T08:00:00Z",
+      "local_time_note": "Clashes began Dec 25; ongoing Dec 30, 2026",
+      "location_name": "Gallabat Border Sector, Gedaref State, Sudan",
+      "coordinates": [36.1536, 12.9672],
+      "precision": "town",
+      "actors": ["Rapid Support Forces (RSF)", "Sudanese Armed Forces (SAF)", "Ethiopia"],
+      "summary": "Rapid Support Forces (RSF) fighters crossed from Ethiopian territory to attack SAF positions at Gallabat beginning Dec 25, displacing border residents. On Dec 27, Sudan recalled its ambassador from Addis Ababa and demanded an open UN Security Council session on regional spillover.",
+      "counter_claim": "Ethiopia rejected Arab League and Sudanese accusations as one-sided; fighting also persists between SAF and RSF across North Darfur (Kernoi) and Kordofan.",
+      "casualties": "Civilian displacement reported around Gallabat; casualty figures unverified.",
+      "sources": [
+        { "name": "Radio Tamazuj — Gallabat & Darfur Clashes (Dec 30, 2026)", "url": "https://www.radiotamazuj.org/en/news/article/fighting-erupts-in-north-darfurs-kernoi-locality" },
+        { "name": "Sudan Tribune — War Spillover Warning (Dec 30, 2026)", "url": "https://sudantribune.com/article/322953" }
+      ]
+    },
+    {
+      "id": "cur-afr-sudan-darfur-dec30",
+      "theater": "africa",
+      "title": "Renewed SAF–RSF Fighting in North Darfur (Kernoi) & Drone Threats",
+      "category": "strike",
+      "verification": "official_claim",
+      "timestamp_utc": "2026-12-30T07:00:00Z",
+      "local_time_note": "Dec 30, 2026",
+      "location_name": "Kernoi / El Fasher Corridor, North Darfur, Sudan",
+      "coordinates": [23.6200, 14.8400],
+      "precision": "locality",
+      "actors": ["SAF & Joint Force Allies", "Rapid Support Forces (RSF)"],
+      "summary": "Heavy fighting erupted in North Darfur's Kernoi locality on Dec 30 as Sudan's civil war enters its fourth year. While SAF previously recaptured Khartoum, the RSF retains broad control over Darfur and deploys long-range drones against eastern SAF positions.",
+      "counter_claim": "Public leadership rifts also emerged inside the SAF-allied Darfur Joint Force on Dec 30.",
+      "casualties": null,
+      "sources": [
+        { "name": "Radio Tamazuj — North Darfur Fighting (Dec 30, 2026)", "url": "https://www.radiotamazuj.org/en/news/article/fighting-erupts-in-north-darfurs-kernoi-locality" },
+        { "name": "Sudan Tribune (Dec 30, 2026)", "url": "https://sudantribune.com/article/322940" }
+      ]
+    },
+    {
+      "id": "cur-afr-drc-kivu-dec18",
+      "theater": "africa",
+      "title": "Eastern DRC Fighting Across North & South Kivu (M23 Frontlines)",
+      "category": "strike",
+      "verification": "geolocated",
+      "timestamp_utc": "2026-12-18T12:00:00Z",
+      "local_time_note": "Ongoing Dec 2026",
+      "location_name": "Goma / Rubaya / Uvira Corridor, Eastern DRC",
+      "coordinates": [29.2285, -1.6585],
+      "precision": "regional",
+      "actors": ["M23 / AFC", "FARDC (Congolese Army)", "UN Peacekeeping / Regional Forces"],
+      "summary": "Fighting between Rwandan-backed M23 rebels and Congolese government forces persists across North and South Kivu despite fragile diplomatic efforts, with intense contestation around Goma, the Rubaya mining sector, and Uvira.",
+      "counter_claim": "Rwanda denies direct military control over M23 and cites threats from FDLR; UN experts and DRC officials accuse Kigali of arming and backing M23.",
+      "casualties": "UN Human Rights Commission called for urgent civilian protection in December 2026.",
+      "sources": [
+        { "name": "Critical Threats — Congo War Review (Dec 18, 2026)", "url": "https://www.criticalthreats.org/briefs/congo-war-security-review" },
+        { "name": "UN News — DR Congo Protection Call (Dec 7, 2026)", "url": "https://news.un.org/en/story/2026/12/1168945" }
+      ]
+    },
+    {
+      "id": "cur-afr-sahel-dec30",
+      "theater": "africa",
+      "title": "Central Sahel Insurgency Across Mali, Burkina Faso & Niger",
+      "category": "strike",
+      "verification": "official_claim",
+      "timestamp_utc": "2026-12-29T14:00:00Z",
+      "local_time_note": "Ongoing Dec 2026",
+      "location_name": "Liptako-Gourma Tri-Border Sector, Sahel",
+      "coordinates": [-0.3000, 14.7000],
+      "precision": "regional",
+      "actors": ["JNIM", "ISGS", "Alliance of Sahel States (AES) Forces"],
+      "summary": "Militant groups including JNIM and Islamic State Sahel Province sustain high-tempo attacks against military governments and supply corridors across Mali, Burkina Faso, and Niger.",
+      "counter_claim": "AES militaries report ongoing counter-insurgency airstrikes and clearance raids across tri-border zones.",
+      "casualties": null,
+      "sources": [
+        { "name": "DNE Africa — 2026 Conflict Yearender (Dec 30, 2026)", "url": "https://africa.dailynewsegypt.com/yearender-2026-africas-prolonged-conflicts/" }
+      ]
+    },
+    {
+      "id": "cur-afr-nigeria-dec20",
+      "theater": "africa",
+      "title": "Escalating Armed Conflict & Jihadist Violence in Northern Nigeria",
+      "category": "strike",
+      "verification": "official_claim",
+      "timestamp_utc": "2026-12-20T12:00:00Z",
+      "local_time_note": "ACLED Dec 2026 Assessment",
+      "location_name": "Borno State / Lake Chad & Northwest Nigeria",
+      "coordinates": [13.1510, 11.8333],
+      "precision": "regional",
+      "actors": ["ISWAP / Boko Haram", "Armed Bandit Groups", "Nigerian Armed Forces"],
+      "summary": "ACLED's December 2026 Conflict Index ranks Nigeria second globally overall—and the second deadliest country after Ukraine—driven by expanding jihadist activity in Borno/Lake Chad alongside severe armed banditry and intercommunal clashes in the northwest.",
+      "counter_claim": "Nigerian defense headquarters reports ongoing air and ground operations neutralizing insurgent cells.",
+      "casualties": "Among the highest annual conflict fatality totals worldwide in 2026.",
+      "sources": [
+        { "name": "ACLED 2026 Conflict Index", "url": "https://acleddata.com/series/acled-conflict-index" }
+      ]
+    },
+    {
+      "id": "cur-asia-myanmar-rakhine-dec28",
+      "theater": "asia",
+      "title": "Deadly Myanmar Junta Airstrikes in Rakhine & Three-Front Offensive",
+      "category": "strike",
+      "verification": "geolocated",
+      "timestamp_utc": "2026-12-28T10:00:00Z",
+      "local_time_note": "Reported Dec 28, 2026",
+      "location_name": "Rakhine State & Arakan–Ayeyarwady Border, Myanmar",
+      "coordinates": [93.1944, 20.5944],
+      "precision": "regional",
+      "actors": ["Myanmar Military Junta (SAC)", "Arakan Army (AA)", "PDF / Ethnic Resistance"],
+      "summary": "Myanmar ranks #1 on ACLED's December 2026 Conflict Index with >50 active armed groups. On Dec 28, rescue workers and ethnic groups reported a junta airstrike killing at least 40 people in western Rakhine State alongside three-front junta offensives along the Arakan–Ayeyarwady border as the AA holds 14 of 17 Rakhine townships.",
+      "counter_claim": "Myanmar's military junta denies targeting civilians and says air operations strike armed resistance positions.",
+      "casualties": "At least 40 reported killed in the Dec 28 Rakhine strike; hundreds killed in late-2026 junta air raids.",
+      "sources": [
+        { "name": "ACLED 2026 Conflict Index", "url": "https://acleddata.com/series/acled-conflict-index" },
+        { "name": "New Age — Rakhine Airstrike (Dec 28, 2026)", "url": "https://www.newagebd.net/post/south-asia/254975/articlelist/77/parliamentary-elections-2026" },
+        { "name": "The Irrawaddy — Myanmar 2026 Review (Dec 22, 2026)", "url": "https://www.irrawaddy.com/specials/2026-a-year-of-reckoning-and-resilience-for-myanmar.html" }
+      ]
+    },
+    {
+      "id": "cur-asia-afpak-dec30",
+      "theater": "asia",
+      "title": "Afghanistan–Pakistan Border Flashpoint & Afghan Telecom Disruptions",
+      "category": "posture",
+      "verification": "osint_tracked",
+      "timestamp_utc": "2026-12-30T18:00:00Z",
+      "local_time_note": "Active Dec 2026",
+      "location_name": "Durand Line / Khyber Pakhtunkhwa & Eastern Afghanistan",
+      "coordinates": [70.9167, 34.0933],
+      "precision": "border_sector",
+      "actors": ["Pakistani Security Forces", "TTP", "Taliban Border Forces"],
+      "summary": "Recurring cross-border militant attacks and Pakistani retaliatory airstrikes keep the Afghanistan–Pakistan border on high alert at the end of 2026, while Georgia Tech IODA recorded critical country-level BGP routing alerts in Afghanistan in late December.",
+      "counter_claim": "Islamabad cites counter-terrorism action against TTP sanctuaries; Kabul condemns cross-border strikes as sovereignty violations.",
+      "casualties": null,
+      "sources": [
+        { "name": "International Crisis Group — 2026 Watchlist", "url": "https://www.crisisgroup.org/cmt/global/10-conflicts-watch-2026" },
+        { "name": "Georgia Tech IODA — Afghanistan Telemetry", "url": "https://ioda.inetintel.cc.gatech.edu/country/AF" }
+      ]
+    },
+    {
+      "id": "cur-asia-taiwan-strait-dec29",
+      "theater": "asia",
+      "title": "Indo-Pacific Force Posture: Taiwan Strait & South China Sea Patrols",
+      "category": "naval",
+      "verification": "osint_tracked",
+      "timestamp_utc": "2026-12-29T08:00:00Z",
+      "local_time_note": "Ongoing Dec 2026",
+      "location_name": "Taiwan Strait & Northern South China Sea",
+      "coordinates": [119.5000, 24.2000],
+      "precision": "maritime_corridor",
+      "actors": ["PLA Eastern Theater Command", "Taiwan MND", "U.S. 7th Fleet & Allies"],
+      "summary": "Persistent PLA naval and air median-line sorties in the Taiwan Strait alongside coast guard standoffs in the South China Sea remain key Indo-Pacific flashpoints monitored via open-source ADS-B and maritime tracking.",
+      "counter_claim": "Beijing describes patrols as routine sovereignty exercises; Taipei and regional partners characterize them as gray-zone coercion.",
+      "casualties": null,
+      "sources": [
+        { "name": "CFR — Conflicts to Watch", "url": "https://www.cfr.org/reports/conflicts-watch-2026" }
+      ]
+    }
+  ]
+}

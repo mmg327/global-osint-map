@@ -1,0 +1,210 @@
+{
+  "type": "FeatureCollection",
+  "description": "Active Global Conflict Zone Airspace Advisories (EASA CZIB / FAA NOTAM / FIR Closures) as of Dec 31, 2026.",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "fir-havana-mufh",
+      "properties": {
+        "layer_type": "airspace_fir",
+        "theater": "americas",
+        "name": "Havana FIR (MUFH) — Conflict Zone Advisory",
+        "notam": "FAA NOTAM A0059/26 · EASA CZIB-2026-10",
+        "category": "airspace",
+        "verification": "advisory",
+        "effective_window": "Dec 28, 2026 – Jan 4, 2027+",
+        "altitude": "All flight levels (SFC–UNL)",
+        "summary": "EASA CZIB-2026-10 and FAA NOTAM A0059/26 advise civil operators against operating in the Havana Flight Information Region (MUFH) following Dec 28 U.S. strikes on Casablanca / Havana Bay.",
+        "sources": [
+          { "name": "EASA CZIB-2026-10 (Cuba)", "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-10" }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [-85.0, 24.0], [-81.0, 24.0], [-77.5, 22.8], [-74.5, 21.2],
+          [-73.6, 20.0], [-75.5, 19.0], [-79.5, 19.5], [-84.5, 21.0],
+          [-85.4, 22.4], [-85.0, 24.0]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fir-ukraine-closed",
+      "properties": {
+        "layer_type": "airspace_fir",
+        "theater": "ukraine",
+        "name": "Ukraine Airspace (UKBV/UKDV/UKLV/UKOV) — Closed",
+        "notam": "EASA CZIB · Full Civil Closure",
+        "category": "airspace",
+        "verification": "advisory",
+        "effective_window": "Active (Indefinite)",
+        "altitude": "All flight levels (SFC–UNL)",
+        "summary": "Ukrainian civil airspace remains fully closed due to active air-defense, ballistic/cruise missile, and mass drone warfare across the country.",
+        "sources": [
+          { "name": "EASA Conflict Zone Advisories", "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs" }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [22.2, 48.2], [24.0, 51.5], [32.0, 52.3], [38.2, 50.0],
+          [40.2, 48.5], [38.5, 46.8], [36.5, 45.2], [33.0, 44.3],
+          [30.0, 45.2], [28.2, 46.5], [26.0, 48.0], [22.2, 48.2]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fir-tehran-oiix",
+      "properties": {
+        "layer_type": "airspace_fir",
+        "theater": "mideast",
+        "name": "Tehran FIR (OIIX) — Do Not Operate",
+        "notam": "EASA CZIB-2026-04-R3",
+        "category": "airspace",
+        "verification": "advisory",
+        "effective_window": "Valid through Jan 31, 2027",
+        "altitude": "All flight levels (SFC–UNL)",
+        "summary": "EASA advises civil operators not to operate within the Tehran FIR at all flight levels amid ongoing regional conflict and air-defense posture following the 2026 U.S.–Israel–Iran war.",
+        "sources": [
+          { "name": "EASA CZIB-2026-04-R3 (Iran)", "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-04-r3" }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [44.2, 39.4], [48.5, 38.4], [54.0, 37.5], [61.2, 35.6],
+          [63.2, 27.2], [61.5, 25.0], [56.5, 26.2], [51.5, 27.8],
+          [48.5, 30.0], [45.6, 34.5], [44.2, 39.4]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fir-baghdad-orbb",
+      "properties": {
+        "layer_type": "airspace_fir",
+        "theater": "mideast",
+        "name": "Baghdad FIR (ORBB) — Do Not Operate",
+        "notam": "EASA CZIB-2026-05-R3",
+        "category": "airspace",
+        "verification": "advisory",
+        "effective_window": "Valid through Jan 31, 2027",
+        "altitude": "All flight levels (SFC–UNL)",
+        "summary": "EASA recommends not operating within the Baghdad FIR at all flight levels due to missile/drone transit corridors and regional air-defense risk.",
+        "sources": [
+          { "name": "EASA Active CZIBs", "url": "https://www.easa.europa.eu/en/conflict-zone-status/active" }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [38.8, 33.4], [41.2, 37.0], [44.8, 37.2], [46.2, 33.8],
+          [48.5, 30.0], [46.5, 29.1], [42.0, 30.6], [38.8, 33.4]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fir-persian-gulf",
+      "properties": {
+        "layer_type": "airspace_fir",
+        "theater": "mideast",
+        "name": "Persian Gulf & Gulf of Oman — Overwater Advisory",
+        "notam": "EASA CZIB-2026-07R4",
+        "category": "airspace",
+        "verification": "advisory",
+        "effective_window": "Active (Extended through Jan 31, 2027)",
+        "altitude": "All flight levels over water",
+        "summary": "EASA advises against operating over the waters of the Persian Gulf within Bahrain, Kuwait, Doha, Emirates, and Muscat FIRs except as necessary for local aerodrome arrivals/departures.",
+        "sources": [
+          { "name": "EASA CZIB-2026-07R4", "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-07r4" }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [48.2, 29.8], [51.0, 27.6], [56.4, 26.2], [59.8, 24.8],
+          [59.0, 22.8], [56.3, 25.4], [52.0, 24.4], [49.8, 26.6],
+          [48.2, 29.8]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fir-levant-olbb-ostt",
+      "properties": {
+        "layer_type": "airspace_fir",
+        "theater": "mideast",
+        "name": "Beirut FIR (OLBB) & Western Damascus FIR — Do Not Operate",
+        "notam": "EASA CZIB-2026-06-R3",
+        "category": "airspace",
+        "verification": "advisory",
+        "effective_window": "Valid through Jan 31, 2027",
+        "altitude": "All flight levels (SFC–UNL)",
+        "summary": "Active conflict zone advisory prohibiting civil operations in Lebanese airspace (OLBB) and western Syria (OSTT) amid ongoing airstrikes and air-defense engagements.",
+        "sources": [
+          { "name": "EASA CZIB-2026-06-R3 (Lebanon)", "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs/czib-2026-06-r3" }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [34.9, 33.1], [35.6, 35.8], [37.5, 36.6], [37.6, 32.7],
+          [35.9, 32.7], [34.9, 33.1]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fir-sanaa-oysc",
+      "properties": {
+        "layer_type": "airspace_fir",
+        "theater": "mideast",
+        "name": "Sana'a FIR (OYSC) & Southern Red Sea — Do Not Operate",
+        "notam": "EASA CZIB · FAA SFAR 115",
+        "category": "airspace",
+        "verification": "advisory",
+        "effective_window": "Active",
+        "altitude": "All flight levels",
+        "summary": "Do-not-operate conflict zone across Yemen's Sana'a FIR and adjacent Red Sea coastal approaches due to Houthi surface-to-air missiles, anti-ship launches, and coalition airstrikes.",
+        "sources": [
+          { "name": "EASA Conflict Zones", "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs" }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [42.2, 16.8], [45.0, 17.5], [52.0, 18.8], [53.2, 15.6],
+          [49.5, 13.0], [43.3, 12.4], [41.5, 14.5], [42.2, 16.8]
+        ]]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "fir-khartoum-hsss",
+      "properties": {
+        "layer_type": "airspace_fir",
+        "theater": "africa",
+        "name": "Khartoum FIR (HSSS) — Sudan Airspace Closure",
+        "notam": "Sudan Civil Aviation / EASA Advisory",
+        "category": "airspace",
+        "verification": "advisory",
+        "effective_window": "Active (SAF–RSF Civil War)",
+        "altitude": "All flight levels (exceptions along eastern Red Sea corridor)",
+        "summary": "Most of Sudan's Khartoum FIR remains restricted due to ongoing SAF–RSF fighting, long-range drone activity, and degraded air traffic control outside the Port Sudan sector.",
+        "sources": [
+          { "name": "EASA Conflict Zones", "url": "https://www.easa.europa.eu/en/domains/air-operations/czibs" }
+        ]
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[
+          [24.0, 22.0], [36.8, 22.0], [38.0, 18.0], [35.8, 12.5],
+          [33.8, 9.6], [24.2, 9.8], [22.2, 14.5], [24.0, 22.0]
+        ]]
+      }
+    }
+  ]
+}
