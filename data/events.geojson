@@ -1,7 +1,567 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2026-12-31T20:17:35Z",
+  "generated_utc": "2027-01-01T01:28:28Z",
   "features": [
+    {
+      "type": "Feature",
+      "id": "rss-56bb9b0e18e1",
+      "properties": {
+        "id": "rss-56bb9b0e18e1",
+        "theater": "americas",
+        "title": "Betting on the Cuba strike: What we know",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-01T00:58:32Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOREQ0NVJYOHR2b0lRbnZCWWVYODhvVXN5cGk5andKQmVGM01hZ1l6eklIS29pM3J3b294aU5tZEdhVFBNQTlxSmVadW9kZlcxWndBME1FQ2NuRDh2dEtqbWdkcmpvWEd4X0x4ZXY5TUFqNk5PUmNjVGtZVFdnSW5iUUN4eFBZZ9IBiwFBVV95cUxNTXRhM3dyTTBpaFA2X3prVmgtRVFkWUpybC1mOUVMbXF1ei1EX2hBNWVYUkpHYnIyNTd4WkRRTXQtczQwZTFuS2NyMzlJZml5N3JsSTM5QzdSLXN6MlZSLUUtRnJDUlpjQkZCa1hYVzA0WURnbEZYVTZlck1taEkxaU9QazhpQVdRRjRz?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.4226,
+          23.0312
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-36e541ad3803",
+      "properties": {
+        "id": "rss-36e541ad3803",
+        "theater": "mideast",
+        "title": "Iranian foreign minister says Tehran ‘ready for war’ as US mulls next steps",
+        "category": "posture",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-01T00:16:17Z",
+        "local_time_note": "Auto-ingested via Al Jazeera RSS",
+        "location_name": "Tehran, Iran",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Tehran, Iran. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3473,
+          35.746
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-25aa7deed41a",
+      "properties": {
+        "id": "rss-25aa7deed41a",
+        "theater": "americas",
+        "title": "Cuba signals potential for dialogue after US strikes as Havana sees increased military presence",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-01T00:10:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from AP News matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "AP News",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPY084bEZ4R3hsTnpLOHVBZ0RKVV91WHZkYXdkQnVTMjRVZ0lmajFESVJGVlo4SS1ZWTQySmU1LUlxYzdCZ19YMGhJalpEU1d2ZEMyME1XRlNWMFRnRF9lc0xoTWNjQlliYjhQYmxCUEFjRWFlMVdqVUIyR29hUFlEaThBOXNIQ08wNHllbDZ0ZmhpTHhONVE?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.2343,
+          23.1018
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-c22d570c1bb8",
+      "properties": {
+        "id": "rss-c22d570c1bb8",
+        "theater": "mideast",
+        "title": "Iran war live: Tehran warns of ‘immediate’ response as Trump mulls strikes",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-01T00:00:00Z",
+        "local_time_note": "Auto-ingested via Al Jazeera RSS",
+        "location_name": "Tehran, Iran",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Tehran, Iran. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.5174,
+          35.6835
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-0c7318399f5e",
+      "properties": {
+        "id": "rss-0c7318399f5e",
+        "theater": "americas",
+        "title": "Tensions rise in Cuba as military presence grows ahead of revolution anniversary",
+        "category": "posture",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T23:56:25Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from NBC 6 South Florida matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "NBC 6 South Florida",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcDNERE0xSVpkNGtUMXdDdVhZaE5zTG1EdW94czc4MnNCdm9TYWpqQTdsSXNua0drb3EwV20zem9FUXp5RW5GX3U4LXEtS1BUZG1ERU9fUVE5SnlGd2NXVGJTYlh2UGFZZVgtZmhqNWlOclZZVzBrT25ObUNVNldaZ29oZWRFZTlHMTBQQXBhLWZ0MjQ50gGcAUFVX3lxTE43NWhxMVE1TVJrVmYzU0wwa3JNMTlIVVRaUjFMMDNlNDE1SlB6X05LUDlQb29ndTBTRWJqbkVGTWp6SkoyLWd5SGU2SzItRnVrdDVlaWQ4d0ZNbElsRVZEckpPVGFwN0FjYkZfSUV5U0dSRFd5SUpFcEJ1WFM1RzVsTFJvb3gxVW13b2RjRXBHSmE4Y2JRR29XSWNheA?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.2668,
+          23.0627
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-e87ef0c4c4ae",
+      "properties": {
+        "id": "rss-e87ef0c4c4ae",
+        "theater": "americas",
+        "title": "U.S. refining military contingency plans for Cuba",
+        "category": "posture",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T23:56:25Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from NBC 6 South Florida matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "NBC 6 South Florida",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOM0M5c3p3NVVfcU1Gb0YwUTFPcklpWG5ZN1NwQXRoS1BLZ0pha2cyakxIdFhSek0wblZMem1lT0Zicy1vWGpIbHp4ZWtScUlvbURuaUIyREtzX0VOUERfMWR2Zzg0NDBPM2lSYVRiVTV2NkNnT1RZVGF5MFlSS2hiWDJtRFJoUVlkVTMtTHZRVTJFbWs4cGRGeFM1cXUtZGs10gGoAUFVX3lxTE9yeXdsNFBJdXhMcUFXLUg2SE12UUFJYVIwbElsTGVVajQxZ01YZWFqSzNzdFhubHNzeW43U2V0M2JqZTdvcC1vbF9WQjNhaDh4ZWFnbzV1dkxROTdlb2RFeHZ0dXFIazJ6clQtVnZpZEY5d1hseGc5MXlNblJFOVJaMXIzTDRMVWR1aG1CcjVpS2ZPWGhyYkpZYUZMQWhSclVyTmZXV0JwSQ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.3509,
+          23.2086
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-5fa67a9af0eb",
+      "properties": {
+        "id": "rss-5fa67a9af0eb",
+        "theater": "africa",
+        "title": "DR Congo, rebel alliance announce ‘humanitarian pause’ in fighting",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T23:45:46Z",
+        "local_time_note": "Auto-ingested via Al Jazeera RSS",
+        "location_name": "Goma / Eastern DR Congo",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Goma / Eastern DR Congo. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/31/dr-congo-rebel-alliance-announce-humanitarian-pause-in-fighting?traffic_source=rss"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          29.3126,
+          -1.6918
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-a61b06bd5a87",
+      "properties": {
+        "id": "rss-a61b06bd5a87",
+        "theater": "mideast",
+        "title": "Renewed strikes would not destroy Iran’s nuclear or missile programs, US senator says",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T23:42:33Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Tehran, Iran",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Iran International matched to Tehran, Iran. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Iran International",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB3NjZES2NqUkdKQXFWUU1kei1aZXA1TVZKMElwek5BMUpIZFpyaWFuczdrMlNmVkJESGFraUNVeGEtZ0tvVTl0aC1PUFZ1N09zZUE?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.389,
+          35.7472
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-178da636b2ad",
+      "properties": {
+        "id": "rss-178da636b2ad",
+        "theater": "americas",
+        "title": "Can the US military intervention in Cuba solve a long-term problem?",
+        "category": "posture",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T22:54:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from KPBS matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "KPBS",
+            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmdpd0xVS2lFTnZ1dW1QVnRlYlBTMFVrV3dKZEVNLVNaNk5Cd0Q3ZkoxM0xnNkpGVG5XUDFmbGVRNXJOU0gyTWtoWGVRaUlhWkw5MUJlU2NDME5NX0xyelBDR2FJWFRZSndTVG5HaXlRTVZyWEdWd3pSQXNOTXFWQlN2dXZkRERzMzNZUnd2MFJmZ3hVMjA2MUhKdHNJYVdLOTZZcU5QYjQ5bzBNV2gzX3dB?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.2873,
+          23.1292
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-36e1d83f15c8",
+      "properties": {
+        "id": "rss-36e1d83f15c8",
+        "theater": "americas",
+        "title": "U.S. military strike on Cuba sparks protests, dividing Gainesville and Florida communities",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T22:17:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from The Independent Florida Alligator matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "The Independent Florida Alligator",
+            "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9fcWR5Y0FlelF3WHVPQ3gzWDNCb1pfa1ptbF85a3FXYzAwd2h5VTM2MU1FVDZVMkQzOHRIYU5fNVp5WVhBTS1ja2l6UllxWk1FdXdhRHRPblc4NzNUUUpiRTdNbnJwc1RiemltS2xHNWIyQTA?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.3644,
+          23.0601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-7b4dae5ae697",
+      "properties": {
+        "id": "rss-7b4dae5ae697",
+        "theater": "americas",
+        "title": "Closer to Cuba than Walmart: Tiny Key West confronts military risk",
+        "category": "posture",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T22:07:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from USA Today matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "USA Today",
+            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSGVIbzlWOXQ2SGYyN1NkOV9BWUtUMFk4UEx4dHlkaXI0clNhMFh0a1lQUS1BZ2JrZk84WGVyLUdMcDh3Z3NKUDExdHBxeFFYcHpTdnpzTllTTjloUXU2eWNpQ2M1VjdPQUxtSEJGaW1ndlF3N2tsbXE4Wmt6ZjhaOTA5QXRJSkJ0cGN5MElFSm0?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.4418,
+          23.0401
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-a26359854b84",
+      "properties": {
+        "id": "rss-a26359854b84",
+        "theater": "americas",
+        "title": "Cuban military increases Havana presence days after Trump ordered strikes - ABC News",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T21:42:39Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from ABC News - Breaking News, Latest News and Videos matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "ABC News - Breaking News, Latest News and Videos",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeHpPS2FOSjZhVHJEMXRNQ1pRMXBYQnZGeDNJclNEcllRR1c4cUU0TXVBSXFGcjNyb2htTkZxRk50QVZvZXlkQk9xdk1JSHEwVXFxZDBSYjduemtzSlpaclJid1ZJOWxkMk10d0hqVEZ4dkxlenZQLWctYmpYQXlhNVZ2RjFNeHBfUXJKLUhKcE96LWowb3ZyaEZtUmFDVUlNUEHSAacBQVVfeXFMT0oxSmMxR0Q5VXg4eHk3R1M0MzRpLVRZWWRLQVh1Zm9PNzRCZG5vb1lnalVkVVQ3aWhCckZWaDVkWEJtX25lWExpOFVhRWtVNXg3RzEzVERQU0lERncxeEVrS3ZLa01rRGNFaS1YQlBoTHdSYzZjSWcyemY2UVBOWnY1ZjhNb2Y5ekFsVHFrZm9ZTm9aZXVrU0RHVGFmZm9nQXpoMEkxVDA?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.4258,
+          23.1882
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-1ba0cbb945d8",
+      "properties": {
+        "id": "rss-1ba0cbb945d8",
+        "theater": "mideast",
+        "title": "President Trump Confirms Israeli Intelligence Warning of Iranian Drone Threat to Mar-a-Lago",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T21:41:18Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Tel Aviv / Central Israel",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from The Media Line matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "The Media Line",
+            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONG9QX01CRURiLUJ2QlhRTGtSNTdSRmIycTNYdXZHbmVmZ3hYdGREZGNqSzBSc25rdVNkLUdxcEh6NzVjdTV5Y1VqX0RRN2RkUGVLdVJfNDRxWHNwYTJwTjFhODY1SVBuYktma1BGRHl6Q2Z5dC1MLUg0ZUtrc1FQWWwzaTZkUzRzSmcxQVJUR0tBZ081UmpvMnlhRmRVX0NOVzBPd2MtajFhWG5lbmxKTkR1VjRyT2tqZmtvUVFHeExSUUV0Ync?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7802,
+          32.0065
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-ad49f6c641ce",
+      "properties": {
+        "id": "rss-ad49f6c641ce",
+        "theater": "africa",
+        "title": "UN condemns drone strike that killed Al Jazeera cameraman in Sudan",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T21:17:56Z",
+        "local_time_note": "Auto-ingested via Al Jazeera RSS",
+        "location_name": "Khartoum / Omdurman, Sudan",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Khartoum / Omdurman, Sudan. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.6872,
+          15.4912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-b4be77ee184f",
+      "properties": {
+        "id": "rss-b4be77ee184f",
+        "theater": "asia",
+        "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T20:46:16Z",
+        "local_time_note": "Auto-ingested via Al Jazeera RSS",
+        "location_name": "Khyber Pakhtunkhwa / Balochistan, Pakistan",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Khyber Pakhtunkhwa / Balochistan, Pakistan. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          71.6095,
+          34.0654
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-96623b3ee5af",
+      "properties": {
+        "id": "rss-96623b3ee5af",
+        "theater": "americas",
+        "title": "Canada not arranging evacuation flights from Cuba after US military strikes: Report",
+        "category": "airspace",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T20:29:43Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Anadolu Ajansı matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Anadolu Ajansı",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPWjJmQ05STkdxN3Z4cEliUDdHQUdyN2ljbHRMbkxGX2FuZW45cEFzWWNYbXYxc0x2RjgxNVFoR0hsUHFZdTk0T2JWMHpPZ3YxbnZkVWV2RFpaRGR3TUVqdVU2VFpvRkszMVVHUGMzU2Qxa2lQdzdXYXVVSmtuNDBkcEV5alVIZnRxREFNNTFSUlJkQ2JwU2VwWVN0Rkl6WmJiR1ZMRDhzZUlRMmxzdFBoQ0hfcmhVeHh1VmdrTDdOTExnQQ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.4037,
+          23.2003
+        ]
+      }
+    },
     {
       "type": "Feature",
       "id": "rss-4fae2ca30fdd",
@@ -39,36 +599,36 @@
     },
     {
       "type": "Feature",
-      "id": "rss-7b4dae5ae697",
+      "id": "rss-c9856be2fd7b",
       "properties": {
-        "id": "rss-7b4dae5ae697",
-        "theater": "americas",
-        "title": "Closer to Cuba than Walmart: Tiny Key West confronts military risk",
-        "category": "posture",
+        "id": "rss-c9856be2fd7b",
+        "theater": "ukraine",
+        "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
+        "category": "diplomatic",
         "verification": "automated_osint",
         "is_curated": false,
-        "timestamp_utc": "2026-12-31T19:58:00Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
+        "timestamp_utc": "2026-12-31T20:15:31Z",
+        "local_time_note": "Auto-ingested via BBC World RSS",
+        "location_name": "Ukraine (National)",
         "precision": "gazetteer_match",
         "actors": [
           "Automated OSINT Ingestion (Unverified)"
         ],
-        "summary": "Automated news/OSINT dispatch from USA Today matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "summary": "Automated news/OSINT dispatch from BBC World matched to Ukraine (National). Verify independently via the linked primary source.",
         "counter_claim": "Automated feed item — independent geolocation pending.",
         "casualties": null,
         "sources": [
           {
-            "name": "USA Today",
-            "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSGVIbzlWOXQ2SGYyN1NkOV9BWUtUMFk4UEx4dHlkaXI0clNhMFh0a1lQUS1BZ2JrZk84WGVyLUdMcDh3Z3NKUDExdHBxeFFYcHpTdnpzTllTTjloUXU2eWNpQ2M1VjdPQUxtSEJGaW1ndlF3N2tsbXE4Wmt6ZjhaOTA5QXRJSkJ0cGN5MElFSm0?oc=5"
+            "name": "BBC World",
+            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
           }
         ]
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.4418,
-          23.0401
+          31.1263,
+          48.4764
         ]
       }
     },
@@ -214,36 +774,36 @@
     },
     {
       "type": "Feature",
-      "id": "rss-3a5c6f04661c",
+      "id": "rss-e10c8898bd90",
       "properties": {
-        "id": "rss-3a5c6f04661c",
+        "id": "rss-e10c8898bd90",
         "theater": "americas",
-        "title": "Armed Military Vehicles and Soldiers Posted in Cuba's Capital Days After US Attack",
+        "title": "Expert analysis: Fallout from U.S. airstrike on Cuba",
         "category": "strike",
         "verification": "automated_osint",
         "is_curated": false,
-        "timestamp_utc": "2026-12-31T19:23:11Z",
+        "timestamp_utc": "2026-12-31T19:15:39Z",
         "local_time_note": "Auto-ingested via Google News RSS",
         "location_name": "Havana, Cuba",
         "precision": "gazetteer_match",
         "actors": [
           "Automated OSINT Ingestion (Unverified)"
         ],
-        "summary": "Automated news/OSINT dispatch from U.S. News & World Report matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "summary": "Automated news/OSINT dispatch from KTVU matched to Havana, Cuba. Verify independently via the linked primary source.",
         "counter_claim": "Automated feed item — independent geolocation pending.",
         "casualties": null,
         "sources": [
           {
-            "name": "U.S. News & World Report",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdWNGMDFUczEzdWlsSjY1M2lOZHlxZDNNTjNXNWFpUGtzVlpXYkcwdklIZzYwcHBjOUQ5MEQ1OXVkN1lDVjZGZGJKUzl3cjUyeUhnNlYta1ZVcHNEaEY4ZVVmczlmNFFSSDhEblNkNTJ3ZGpuWVJvUGM5ZlRoWXVlSFZCdmQ2TUd6cGxFMXB4X0VSSHVZMkU2SFNWM0xnRWFfYm40WU1nZDNiN0VFNk1fb2RqNjVYRHJBY0hvcGlOTWxuQWhG?oc=5"
+            "name": "KTVU",
+            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KLTdKa1NvQ0xhUUVKWjY5aXRDWVlRUWhQajE2V19nZTBQUWxOdEoxclNLenhxdjRoMi1YdE9CZDJ2RVN1NXo5LVFGN1hMWWw2X1A2M2gyWW5oZzjSAWBBVV95cUxPaFRWbFBHRTRLQVhSQlQtZ2ZQbXgzWGpOZzNjWVFpY0sxWEMydFJEMXJfdThWZk1NYWpQY2s2WlZHbXF3T0hnU1k5ZUM3NmlwbzFWTXpQdUdZdVdxYmMwLU4?oc=5"
           }
         ]
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.2948,
-          23.13
+          -82.286,
+          23.0497
         ]
       }
     },
@@ -424,6 +984,41 @@
     },
     {
       "type": "Feature",
+      "id": "rss-8c8102ebf387",
+      "properties": {
+        "id": "rss-8c8102ebf387",
+        "theater": "americas",
+        "title": "Cuban drone Trump cited as threat resembles model used for agricultural research",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T18:42:16Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from NBC News matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "NBC News",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN1d3VWZZY1p3dzZPTmt4VnJZOTZEZ1dfcmxNZVZZMlptY3RBLWt5aVlrQk5lU2hlVHU1dXBKWXFfMGFtVndxT0h5WVUzNkRmcU0tYUZfRmhSYmxFSFZZZzgxbDg0NUZUeUh4RzdhZmItaFhlenJYRjZXSzlOTGdTUnlITm9pdlFIYkRfZzdEdFRKZlB2RVlHOWpHa2JDcGFLbXFDcGROakdET0JLcmJGRzlXdVFaTXhFS3c?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.3224,
+          23.1617
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "rss-e71aae6062d9",
       "properties": {
         "id": "rss-e71aae6062d9",
@@ -524,6 +1119,41 @@
         "coordinates": [
           -82.3286,
           23.1535
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-3a5c6f04661c",
+      "properties": {
+        "id": "rss-3a5c6f04661c",
+        "theater": "americas",
+        "title": "Armed military vehicles and soldiers posted in Cuba's capital days after US attack",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T18:14:59Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Reuters matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNRmlmcmY5eEoxd19qWG85V0laMDBDS0Fjd1kyNEN5T3lsUl9vWlNleEFfeHpzRnVTTFgwWTUteHhvcy1Qa243M2xWcncwVmU0ZEVCVDhKRVVwWnhRbkVpMEVIVlRqYXh4NU1GVjN6dmVaMmRVdXRmVlRidnFZQS1NaEtmdzc5VHlfcS14R19fS1FzRl9fbkhtMWUxU19Yc2hIUnhBRjI0SXFnaTNfVV9KOWV4azQ0Zmx1U0czVg?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.2948,
+          23.13
         ]
       }
     },
@@ -774,6 +1404,41 @@
     },
     {
       "type": "Feature",
+      "id": "rss-8b0d6d35c53d",
+      "properties": {
+        "id": "rss-8b0d6d35c53d",
+        "theater": "americas",
+        "title": "Black faith leaders condemn Trump’s military strike on Cuba",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2026-12-31T16:19:09Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from The Bay State Banner matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "The Bay State Banner",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdjB6dFZtUFhFWXNNZ0Y2Vm9PQXJ2dDJ0TUQ0SWtKWkszSkZtZ04tZzk1LTdydkRJLVRPeklDX3hVdjFpcEFVMlVjTk5SUzMySVprVktHTk9OdmhFVDh2S0x4U2xNRmFqS29DUVZkcmNuakY2WUtLWmNHSWIzNHpidTZ5a0xXT0JYN09EYU1HQ2wtNEgwNzIxcmZMRnJLdw?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.2417,
+          23.077
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "rss-66d4e488906c",
       "properties": {
         "id": "rss-66d4e488906c",
@@ -804,41 +1469,6 @@
         "coordinates": [
           51.4243,
           35.7717
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-8b0d6d35c53d",
-      "properties": {
-        "id": "rss-8b0d6d35c53d",
-        "theater": "americas",
-        "title": "Black faith leaders condemn Trump’s military strike on Cuba",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T16:00:09Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from The Bay State Banner matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "The Bay State Banner",
-            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdjB6dFZtUFhFWXNNZ0Y2Vm9PQXJ2dDJ0TUQ0SWtKWkszSkZtZ04tZzk1LTdydkRJLVRPeklDX3hVdjFpcEFVMlVjTk5SUzMySVprVktHTk9OdmhFVDh2S0x4U2xNRmFqS29DUVZkcmNuakY2WUtLWmNHSWIzNHpidTZ5a0xXT0JYN09EYU1HQ2wtNEgwNzIxcmZMRnJLdw?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.2417,
-          23.077
         ]
       }
     },
@@ -944,636 +1574,6 @@
         "coordinates": [
           -82.2938,
           23.1349
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-867cd9ee143c",
-      "properties": {
-        "id": "rss-867cd9ee143c",
-        "theater": "americas",
-        "title": "Lowcountry organizers protest strikes on Cuba, advocate for end to US military intervention",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T15:11:00Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Post and Courier matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Post and Courier",
-            "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxQT3lNOWd6bkNaNkExOTVvWHVlQURYVzd4LVM5YnhkZ1ZPeml1ZURHbUlqNjNrWmpXeHBLVkEzRjhhV0l5ZVhrN0h1ejBVWEp4QlYyQjlEVVF3c2V3RnJkVXJCWFVSSnFCeVN4MTR5Mzg4RHdSejRDUE1GMFpWOElRNkg3NTRuazhaSndQdmRxOUZHSnZRM0Jwc0s2WGJoWk5NUHc3NU00VUwxMHJKXzBxUHJuYjdEcW0yb3lIWVlPNVI1ckNwTmloQUxraHNwZHJ0c3lLTnloSmctRGU2Wkw0ZjhUU0lsSnVKb1huWGZHQXdBTUhIRGpJVTB2YUJuLTV1eklTUG9lRQ?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.3355,
-          23.1559
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-1b7aa96771ae",
-      "properties": {
-        "id": "rss-1b7aa96771ae",
-        "theater": "americas",
-        "title": "US strikes Cuba: Reactions divided in Wisconsin over military action",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T14:54:10Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from FOX6 News Milwaukee matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "FOX6 News Milwaukee",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNcUU2ckwyZDJINGJwcWtoWnBldWRFV2VuMGp4MEpSMGMtbjNZcVZaT2dXM1VGNmtfeXZRWVRDOXlWRFg2d194MFp4S2Jlb0NsLS0xbWlST3BUN3hTd2s3TGUwS2tqaWhhODlycFJXUHI3cEFwM3M0bnNkSFQxbWJHWDJualFEaWctUGMxeFh6em9RRE5RUEN0RdIBngFBVV95cUxQLVBKYXlHNjFRLVB3YWZ3dkJscTktZm5tT2VjQWhQc1pQQjdIVEQyX0lBdGFxQThzU2JWeGtHQ0FNc3hKTjhPeDloVlFKX0lXMmtBdm5UeHZLTVBpSnJDMHRRZGJ6ZGhFRGtZNDdEWGlBcmJPVGpLekEwOUJJemVIS0ZxVS1nTzRyWUFNZDhFVG5YbDRiOUxXanhnQzlKUQ?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.2443,
-          23.1082
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-69d8a46b1168",
-      "properties": {
-        "id": "rss-69d8a46b1168",
-        "theater": "americas",
-        "title": "US urges Americans in Cuba to shelter in place after military strikes",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T13:59:18Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from NBC 6 South Florida matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "NBC 6 South Florida",
-            "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOLVladmo4R2lndXhMTmpjbHJTOWVKTVhiNUFYbDZsNUhBMHM2NHBnck9mdG1vNnVyR3pPb21hMjV0MXZFaVhmNS1zLXo2a1dtaGlSWmJWcEJFMTVZTkFpOGxCODFYaFZSNWdLNkg0VDk0SDNhNVBudkkyLUw1d3ZQZjA0dkRXNndJNEhjVkpLUy1Yc2NjOVFtM0IyU3M2MVp1blZZTmU4ZVplTDVjOUJxaTJRVHc1Y1poMUw4V9IBxAFBVV95cUxNSDBuR1ZEUXRMZ0xQdXZyd0JjTUZKR1k0OWpFbVBtT0pUX3VMZVNXSUJXei1JQk5aSWQ2YWpUc0lwRF9QelhNcXYxaFJTXzUzLXJIS3gzR0xVU2liOUF4ajNBVkRDLWZoM0Y0TUo0ajNVdXRjY2R5UVBsem1TVnJWaDJSeFF0UHVmTjFVTEJGUWtkdFZoVXVBcDhLNjVSN0pVLVI0cnJiMFBqaDlIT2FPTGM1ZEFtSGJXcGNKeU9BUjZGUDNj?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.3337,
-          23.0536
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-abd07c82518d",
-      "properties": {
-        "id": "rss-abd07c82518d",
-        "theater": "americas",
-        "title": "Trump weighs Iran strikes after military action in Cuba - FOX 9 Minneapolis-St. Paul",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T13:59:13Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from FOX 9 Minneapolis-St. Paul matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "FOX 9 Minneapolis-St. Paul",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6SDNtamdMSTBHcnM3UC1WcWRoQm1uVEJCMVhwWEV5enduMUdJUnNwVl9DRUlxMFJUZ1FWV3pENFhNTmNPalJfdjk3eWxvMnVsRXhmMVd0YXlYVknSAWBBVV95cUxPdkZlRFdBeGJLck5ZLVJINkt2cEJBT25YSkJDbVBpSWg3MElpZTFYYXFLTHVSSU5hME9QeUlBUHE3MUs0Smtfc2x4NkhXLUdmNVY4dWZjYnA2TnBBR2FxN24?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.41,
-          23.2149
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-66aeb1d37926",
-      "properties": {
-        "id": "rss-66aeb1d37926",
-        "theater": "mideast",
-        "title": "Iraq to Sudan: 27 Al Jazeera journalists killed since 1996",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T13:48:53Z",
-        "local_time_note": "Auto-ingested via Al Jazeera RSS",
-        "location_name": "Baghdad / Iraq",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Baghdad / Iraq. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Al Jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/iraq-to-sudan-27-al-jazeera-journalists-killed-since-1996?traffic_source=rss"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          44.4784,
-          33.3462
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-a2f7701ce8e0",
-      "properties": {
-        "id": "rss-a2f7701ce8e0",
-        "theater": "asia",
-        "title": "Dozens killed after avalanche buries village in Kashmir",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T13:28:38Z",
-        "local_time_note": "Auto-ingested via Al Jazeera RSS",
-        "location_name": "Kashmir / Line of Control",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Kashmir / Line of Control. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Al Jazeera",
-            "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-avalanche-buries-village-in-kashmir?traffic_source=rss"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          74.7269,
-          34.1339
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-b67b1c7a9fcb",
-      "properties": {
-        "id": "rss-b67b1c7a9fcb",
-        "theater": "mideast",
-        "title": "Palestinian-American goes on hunger strike in Israeli detention",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T13:24:24Z",
-        "local_time_note": "Auto-ingested via The Guardian RSS",
-        "location_name": "Tel Aviv / Central Israel",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from The Guardian matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.8672,
-          32.1749
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-d8349294bbad",
-      "properties": {
-        "id": "rss-d8349294bbad",
-        "theater": "americas",
-        "title": "Inside the military-run business empire that dominates Cuba's economy",
-        "category": "posture",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T12:45:44Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Euronews.com matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Euronews.com",
-            "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb2dHYWRQZXNNMDFjdkIzTHlsSGI0bjE3X0dhSUhmSEpRV3VhVVFrdmpkVDRDNnN2ZWZFWDdPOU5GWVJSNE9pdzR1V2F2MHJHSFhYOGhCaGhkWV9sMnRaRXVmRFVzUmRtNkpwWFZ6VzYzdnZjRXBjNFhSbUpxOUlBbUEtOFFNc0RTQm5QbjF1V0o1RVgwSWJ3TC1MN3NTNVR6a0hDdzFaWlZzdEhoa2ZueExHS2NhRXhSQnl1QjhB?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.4289,
-          23.09
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-76fafeed5e55",
-      "properties": {
-        "id": "rss-76fafeed5e55",
-        "theater": "africa",
-        "title": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T12:21:41Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Khartoum / Omdurman, Sudan",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from The New York Times matched to Khartoum / Omdurman, Sudan. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "The New York Times",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTWVHTS1ON3lzUUxzeVRJWkNwOWtIV3lNUFEtUVB1eXcwcXd3QkVIa0NSOG90Q2JHNm9iZ081YXNmdG9PcFhGNmpzMElJc2FwMDlhZEhCaFRLbExGcS1vXzNUWF9CbkN2N1VicXYweFB0V0k3WDV2dGpyd2xBMU1yd3lydFhlY0RyLV9QTjZLUnluU0FKVGFjXw?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          32.5004,
-          15.4738
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-5b68d017d148",
-      "properties": {
-        "id": "rss-5b68d017d148",
-        "theater": "americas",
-        "title": "Could Trump's military strikes on Cuba lead to a renewed US offensive in Iran?",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T12:04:23Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from The Jerusalem Post matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "The Jerusalem Post",
-            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5EWG1FeUM3NFliU3VKQ2pRbWZRaXItOWtYWDZmd0dZajhGOGU2bXhCS0pBMjZPQnJUaHM2X05zdTM2R3VSLV9uVGM2cHVUemxfR1NzcGRUcmtEZHVYS3lRUGZHM1hMOUdQakE?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.2978,
-          23.0413
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-0117a46aaeae",
-      "properties": {
-        "id": "rss-0117a46aaeae",
-        "theater": "americas",
-        "title": "Protest held Wednesday in Austin after US military strike on Cuba",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T12:00:02Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from KVUE matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "KVUE",
-            "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOY1NuRU5JM1p1Q1hFWXAyalZBS0JXQW9oYVVPclNHMUtIc3RoZllQc0VxZFN3VzVIUkt1aWdEWmd3eHAwMDE3VEdPVWxrNWVLdHRPWFpLUktRZno3VWl6dE82czRTbmdaVHV1cTVzdDRzMUt5ZjB4WmhxUWpFOHBXb1F0ZWExbnQzTGxQMFJ0QlhxRXN6TFlpTnRwRDFqUjJyRlRvVTA3WlVGX05rczR4M3JjSGpxRE81SXNaVzF3V0Q5c3F6ekpxRU1ueVNMbzZXZEJYSld0MXhlNHZDZ01pRkdlRQ?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.2508,
-          23.1475
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-979a7a33cba9",
-      "properties": {
-        "id": "rss-979a7a33cba9",
-        "theater": "americas",
-        "title": "U.S. airstrikes on Cuba face new scrutiny over alleged military threat",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T11:50:39Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from cbs19.tv matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "cbs19.tv",
-            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMkU1X3ZiZG0yeHBNNUVoUVBMSGpsWkxfTUowQmhUTWJiUzN5NUtGd3NtRGJ4MUIxQ0xXTGtZZERWX2kxUGhxVUtfcHc1cjRoYWprVEEtcXI3Wi00dU5FNHY4cUdMREktaDVpZUNraUsyZ0YxY0RFQlVkSUpZblhSNlZ4aFFMNEVfTXR6TmdTT2N5Q2kycnV1YVpleGdiaHNGMFFxR01KZmFBQ1YyRWFJRE1TZVRDVTBVcUo5OU1UWmcxeXUxTGNjRnR6d0dZYWhoVDFIcEVOT2JRX1N3SkFmbw?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.3607,
-          23.2094
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-58816ce1dcce",
-      "properties": {
-        "id": "rss-58816ce1dcce",
-        "theater": "americas",
-        "title": "Cuba’s aging, Soviet-era arsenal faces the military might of the United States",
-        "category": "posture",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T11:47:39Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from EL PAÍS English matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "EL PAÍS English",
-            "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbnRwUFVsRHUzTTExVnAzMUEtV1FybkFCZ3ZScVQ1UFluMm5QREJvcTBLU01jQzNqVG1vYWQ1R2RjdDNpR05fTjhFSnFaQXJnZEVRem9ad2p0eTJDSzlNeEZBT0RfNG1DOHBrVWFvTHVwR0VJQVF2eUVtXzRhcnQ3dHhiODN3Q29GS1liUUJkb2RDcFFPTW1LQUFQOTY4ckxlRU1WazJqMGFxczNrQVpoZjdyQi1Jc3NMM0dTMmFlUjBNLXdQNTY5ZFVHeThVd9IB4gFBVV95cUxPT1hMVFFPOWtVVC0wTUJ0SzNxVWJ2VEhFNE9vMUdrRFNTd2lhaTB5a0VDaWt3Z284eUJsS2ZaSGVyNjJNdmNZbG81RzRmU1owb2EtdWlaQkhwajNlNkpxeXg3QXJEU2o2R1BOMWlTNDFjckFBcUxwaGVta3FlZXhXbGZKSzVCV0NNdTc1b1RaNmY5dU9jb3V5a1Y1YnItS195YkN4TWp6WlRjajZDNTN2UjJidXZnQk5ZdE1QZTBuWWJfMGJLTHZQNmI2SXBuYTRWLVJrTFNoSXhUR2dQQ2ZwNS1B?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.3146,
-          23.2128
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-b3a972dfc813",
-      "properties": {
-        "id": "rss-b3a972dfc813",
-        "theater": "mideast",
-        "title": "Iran says it is ‘locked and loaded’ after reports Trump is planning large-scale attack",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T11:43:09Z",
-        "local_time_note": "Auto-ingested via The Guardian RSS",
-        "location_name": "Tehran, Iran",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from The Guardian matched to Tehran, Iran. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/world/2026/dec/31/trump-us-mulling-new-iran-strikes-reports"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          51.4002,
-          35.6403
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-73d9ab708a85",
-      "properties": {
-        "id": "rss-73d9ab708a85",
-        "theater": "ukraine",
-        "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire appears to hold",
-        "category": "diplomatic",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T11:25:36Z",
-        "local_time_note": "Auto-ingested via BBC World RSS",
-        "location_name": "Ukraine (National)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from BBC World matched to Ukraine (National). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.0615,
-          48.3809
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-ff30bede9833",
-      "properties": {
-        "id": "rss-ff30bede9833",
-        "theater": "mideast",
-        "title": "How Tehran’s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
-        "category": "posture",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T11:01:53Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Tehran, Iran",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from The New York Times matched to Tehran, Iran. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "The New York Times",
-            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcGd0U3BaWkpvQ3hVcFo2T0xEanZURjIyVGdneEdnSDRXY0Z2QTZ5RG0xRHB2ekNWWk5yRnV6eDF1YTdCdU41QVRQNW9UbEdqd2h0MUc1WURvZk1WNmE5V0tlem9iaXVSVkxSVmxkMEVDaFg2dmgwQV9kN1RsRlNpanNSVkVFZjdGeTVta3dVeWZmWXhxT2NVXzdKMS1CTTFQTXVVNjctZmhLUzFaR1F2TFNPMU5tS0FZd0JRNUw2d2NFLVF4?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          51.4639,
-          35.6299
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-e95cc742a038",
-      "properties": {
-        "id": "rss-e95cc742a038",
-        "theater": "africa",
-        "title": "Al Jazeera cameraman killed in drone strike on hotel in Sudan",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T10:52:37Z",
-        "local_time_note": "Auto-ingested via BBC World RSS",
-        "location_name": "Khartoum / Omdurman, Sudan",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from BBC World matched to Khartoum / Omdurman, Sudan. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "BBC World",
-            "url": "https://www.bbc.co.uk/news/articles/cw0kkx3gdgz4o?at_medium=RSS&at_campaign=rss"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          32.6123,
-          15.5693
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-225c474091b2",
-      "properties": {
-        "id": "rss-225c474091b2",
-        "theater": "africa",
-        "title": "Al Jazeera cameraman Al-Tayeb Hassan killed in drone strike on hotel in Sudan",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2026-12-31T10:52:37Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Khartoum / Omdurman, Sudan",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from BBC matched to Khartoum / Omdurman, Sudan. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE02MlBNZjNodExWT1pyRXN3bzI3dXJlMlNvME5USVdHTDRqNTNSUHZDcjB5U2pJYWZ5WVBSRzU1VkhJQm5ObEpNOW9hSWZlWUp5NjZNVEpobzJhT0k?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          32.4792,
-          15.4509
         ]
       }
     },
