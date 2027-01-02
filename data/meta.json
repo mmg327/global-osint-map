@@ -1,24 +1,24 @@
 {
   "project": "Global Conflict & OSINT Map",
-  "last_refresh_utc": "2027-01-02T02:58:16Z",
+  "last_refresh_utc": "2027-01-02T09:51:36Z",
   "curated_updated_utc": "2027-01-02T00:05:00Z",
   "refresh_interval_minutes": 30,
   "counts": {
-    "total_map_features": 63,
+    "total_map_features": 64,
     "curated_features": 22,
-    "automated_features": 41,
+    "automated_features": 42,
     "live_wire_items": 80,
-    "military_aircraft": 18,
-    "faa_tfrs": 45,
+    "military_aircraft": 24,
+    "faa_tfrs": 40,
     "gpsjam_hexes": 550,
-    "seismic_events": 44,
+    "seismic_events": 46,
     "ioda_degraded": [
       "IR"
     ],
     "by_theater": {
       "mideast": 21,
+      "ukraine": 18,
       "americas": 17,
-      "ukraine": 17,
       "asia": 3,
       "africa": 5
     }
@@ -31,17 +31,17 @@
     },
     "global_rss": {
       "status": "ok",
-      "count": 100,
+      "count": 103,
       "error": null
     },
     "adsb_mil": {
       "status": "ok",
-      "count": 18,
+      "count": 24,
       "error": null
     },
     "faa_tfr": {
       "status": "ok",
-      "count": 45,
+      "count": 40,
       "error": null
     },
     "ioda_global": {
@@ -57,7 +57,7 @@
     },
     "usgs_seismic": {
       "status": "ok",
-      "count": 44,
+      "count": 46,
       "error": null
     }
   }

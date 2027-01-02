@@ -1,8 +1,112 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2027-01-02T02:58:16Z",
+  "generated_utc": "2027-01-02T09:51:36Z",
   "source": "opendata.adsb.fi/api/v2/mil",
   "features": [
+    {
+      "type": "Feature",
+      "id": "adsb-514013",
+      "properties": {
+        "id": "adsb-514013",
+        "hex": "514013",
+        "callsign": "4LGAA",
+        "aircraft_type": "CRJ2",
+        "description": "BOMBARDIER Regional Jet CRJ-200",
+        "registration": "4L-GAA",
+        "altitude_ft": 11175,
+        "altitude_display": "11,175 ft",
+        "groundspeed_kt": 275.8,
+        "track": 18.2,
+        "squawk": "4405",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=514013"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -9.2379,
+          38.8446
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "adsb-ae0384",
+      "properties": {
+        "id": "adsb-ae0384",
+        "hex": "ae0384",
+        "callsign": "59-1458",
+        "aircraft_type": "K35R",
+        "description": "BOEING KC-135R/T Stratotanker",
+        "registration": "59-1458",
+        "altitude_ft": 4175,
+        "altitude_display": "4,175 ft",
+        "groundspeed_kt": 265.0,
+        "track": 289.0,
+        "squawk": "7420",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=ae0384"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.456,
+          27.5449
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "adsb-adfe7a",
+      "properties": {
+        "id": "adsb-adfe7a",
+        "hex": "adfe7a",
+        "callsign": "92-3281",
+        "aircraft_type": "C130",
+        "description": "Lockheed C-130H Hercules",
+        "registration": "92-3281",
+        "altitude_ft": 22000,
+        "altitude_display": "22,000 ft",
+        "groundspeed_kt": 274.0,
+        "track": 261.0,
+        "squawk": "6464",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=adfe7a"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.4856,
+          49.6978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "adsb-adfddf",
+      "properties": {
+        "id": "adsb-adfddf",
+        "hex": "adfddf",
+        "callsign": "94-7318",
+        "aircraft_type": "C130",
+        "description": "Lockheed C-130H Hercules",
+        "registration": "94-7318",
+        "altitude_ft": 21900,
+        "altitude_display": "21,900 ft",
+        "groundspeed_kt": 238.0,
+        "track": 289.0,
+        "squawk": "2652",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=adfddf"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.6266,
+          49.6273
+        ]
+      }
+    },
     {
       "type": "Feature",
       "id": "adsb-a7a2be",
@@ -15,459 +119,511 @@
         "registration": "N591SR",
         "altitude_ft": 38000,
         "altitude_display": "38,000 ft",
-        "groundspeed_kt": 342.0,
-        "track": 262.4,
+        "groundspeed_kt": 562.6,
+        "track": 63.2,
         "squawk": "5117",
-        "timestamp_utc": "2027-01-02T02:58:16Z",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
         "tracking_url": "https://globe.adsb.fi/?icao=a7a2be"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          125.2867,
-          37.2243
+          127.9113,
+          37.7547
         ]
       }
     },
     {
       "type": "Feature",
-      "id": "adsb-ae621a",
+      "id": "adsb-356343",
       "properties": {
-        "id": "adsb-ae621a",
-        "hex": "ae621a",
-        "callsign": "ABLE44",
-        "aircraft_type": "H60",
-        "description": "SIKORSKY UH-60 Black Hawk",
-        "registration": "18-21014",
-        "altitude_ft": 3300,
-        "altitude_display": "3,300 ft",
-        "groundspeed_kt": 128.4,
-        "track": 355.5,
-        "squawk": "1200",
-        "timestamp_utc": "2027-01-02T02:58:16Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=ae621a"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -71.5602,
-          43.4516
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "adsb-afeffe",
-      "properties": {
-        "id": "adsb-afeffe",
-        "hex": "afeffe",
-        "callsign": "AFEFFE",
-        "aircraft_type": "E6",
-        "description": "Military / State Aircraft",
-        "registration": "",
-        "altitude_ft": 12875,
-        "altitude_display": "12,875 ft",
-        "groundspeed_kt": 293.0,
-        "track": 297.0,
-        "squawk": "1754",
-        "timestamp_utc": "2027-01-02T02:58:16Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=afeffe"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -106.5049,
-          34.7958
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "adsb-ae6ceb",
-      "properties": {
-        "id": "adsb-ae6ceb",
-        "hex": "ae6ceb",
-        "callsign": "C6056",
-        "aircraft_type": "H60",
-        "description": "SIKORSKY UH-60 Black Hawk",
-        "registration": "6056",
-        "altitude_ft": 725,
-        "altitude_display": "725 ft",
-        "groundspeed_kt": 127.4,
-        "track": 136.9,
-        "squawk": "1277",
-        "timestamp_utc": "2027-01-02T02:58:16Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=ae6ceb"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -118.6623,
-          33.6539
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "adsb-477ff6",
-      "properties": {
-        "id": "adsb-477ff6",
-        "hex": "477ff6",
-        "callsign": "HUF597",
-        "aircraft_type": "FA7X",
-        "description": "DASSAULT Falcon 7X",
-        "registration": "606",
-        "altitude_ft": 41000,
-        "altitude_display": "41,000 ft",
-        "groundspeed_kt": 533.8,
-        "track": 94.7,
-        "squawk": "0504",
-        "timestamp_utc": "2027-01-02T02:58:16Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=477ff6"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -5.3653,
-          53.4981
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "adsb-7386c0",
-      "properties": {
-        "id": "adsb-7386c0",
-        "hex": "7386c0",
-        "callsign": "IAF012",
-        "aircraft_type": "B763",
-        "description": "BOEING 767-300",
-        "registration": "4X-ISR",
-        "altitude_ft": 38025,
-        "altitude_display": "38,025 ft",
-        "groundspeed_kt": 440.1,
-        "track": 308.2,
-        "squawk": "1516",
-        "timestamp_utc": "2027-01-02T02:58:16Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=7386c0"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          26.8668,
-          36.5471
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "adsb-0ac198",
-      "properties": {
-        "id": "adsb-0ac198",
-        "hex": "0ac198",
-        "callsign": "LEGACY",
-        "aircraft_type": "E35L",
-        "description": "EMBRAER EMB-135 Legacy",
-        "registration": "FAC1215",
-        "altitude_ft": 17675,
-        "altitude_display": "17,675 ft",
-        "groundspeed_kt": 364.5,
-        "track": 173.2,
-        "squawk": "6662",
-        "timestamp_utc": "2027-01-02T02:58:16Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=0ac198"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -74.2202,
-          10.525
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "adsb-8805a5",
-      "properties": {
-        "id": "adsb-8805a5",
-        "hex": "8805a5",
-        "callsign": "LKY02",
-        "aircraft_type": "C130",
-        "description": "LOCKHEED C-130 Hercules",
-        "registration": "L8-2/23",
-        "altitude_ft": 10525,
-        "altitude_display": "10,525 ft",
-        "groundspeed_kt": 266.0,
-        "track": 190.0,
-        "squawk": "4413",
-        "timestamp_utc": "2027-01-02T02:58:16Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=8805a5"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          100.1861,
-          13.3825
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "adsb-881b65",
-      "properties": {
-        "id": "adsb-881b65",
-        "hex": "881b65",
-        "callsign": "LKY03",
-        "aircraft_type": "C130",
-        "description": "LOCKHEED C-130 Hercules",
-        "registration": "60105",
-        "altitude_ft": 1075,
-        "altitude_display": "1,075 ft",
-        "groundspeed_kt": 176.8,
-        "track": 252.9,
-        "squawk": "4210",
-        "timestamp_utc": "2027-01-02T02:58:16Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=881b65"
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          100.5771,
-          13.8761
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "adsb-480c45",
-      "properties": {
-        "id": "adsb-480c45",
-        "hex": "480c45",
-        "callsign": "MMF19",
+        "id": "adsb-356343",
+        "hex": "356343",
+        "callsign": "AME4508",
         "aircraft_type": "A332",
-        "description": "Airbus A330-243MRTT",
-        "registration": "T-059",
-        "altitude_ft": 27000,
-        "altitude_display": "27,000 ft",
-        "groundspeed_kt": 456.0,
-        "track": 3.0,
-        "squawk": "1516",
-        "timestamp_utc": "2027-01-02T02:58:16Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=480c45"
+        "description": "Airbus A330-202MRTT",
+        "registration": "TK.24-03",
+        "altitude_ft": 20075,
+        "altitude_display": "20,075 ft",
+        "groundspeed_kt": 477.0,
+        "track": 143.6,
+        "squawk": "5304",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=356343"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          19.3685,
-          51.2288
+          -1.999,
+          39.8055
         ]
       }
     },
     {
       "type": "Feature",
-      "id": "adsb-a444d6",
+      "id": "adsb-4d20ea",
       "properties": {
-        "id": "adsb-a444d6",
-        "hex": "a444d6",
-        "callsign": "N374YJ",
-        "aircraft_type": "DA40",
-        "description": "Military / State Aircraft",
-        "registration": "N374YJ",
-        "altitude_ft": 825,
-        "altitude_display": "825 ft",
-        "groundspeed_kt": 64.1,
-        "track": 349.2,
-        "squawk": "5470",
-        "timestamp_utc": "2027-01-02T02:58:16Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=a444d6"
+        "id": "adsb-4d20ea",
+        "hex": "4d20ea",
+        "callsign": "AS2633",
+        "aircraft_type": "HRON",
+        "description": "IAI Heron Drone",
+        "registration": "AS2633",
+        "altitude_ft": 3000,
+        "altitude_display": "3,000 ft",
+        "groundspeed_kt": 56.6,
+        "track": 324.3,
+        "squawk": "3632",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=4d20ea"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          139.3502,
-          35.7404
+          14.7655,
+          35.9234
         ]
       }
     },
     {
       "type": "Feature",
-      "id": "adsb-4d03c4",
+      "id": "adsb-896636",
       "properties": {
-        "id": "adsb-4d03c4",
-        "hex": "4d03c4",
-        "callsign": "NATO06",
-        "aircraft_type": "E3TF",
-        "description": "Boeing E-3A Sentry",
-        "registration": "LX-N90446",
-        "altitude_ft": 30975,
-        "altitude_display": "30,975 ft",
-        "groundspeed_kt": 295.8,
-        "track": 222.5,
-        "squawk": "1620",
-        "timestamp_utc": "2027-01-02T02:58:16Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=4d03c4"
+        "id": "adsb-896636",
+        "hex": "896636",
+        "callsign": "AUH08",
+        "aircraft_type": "B77W",
+        "description": "BOEING 777-300ER",
+        "registration": "A6-PFK",
+        "altitude_ft": 36000,
+        "altitude_display": "36,000 ft",
+        "groundspeed_kt": 439.6,
+        "track": 292.2,
+        "squawk": "2036",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=896636"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          21.2257,
-          49.4936
+          14.2013,
+          37.7078
         ]
       }
     },
     {
       "type": "Feature",
-      "id": "adsb-ae1fda",
+      "id": "adsb-a0ec98",
       "properties": {
-        "id": "adsb-ae1fda",
-        "hex": "ae1fda",
-        "callsign": "R72203",
-        "aircraft_type": "EC45",
-        "description": "Airbus Helicopters UH-72A Lakota",
-        "registration": "11-72203",
-        "altitude_ft": 5425,
-        "altitude_display": "5,425 ft",
-        "groundspeed_kt": 81.3,
-        "track": 193.5,
-        "squawk": "2567",
-        "timestamp_utc": "2027-01-02T02:58:16Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=ae1fda"
+        "id": "adsb-a0ec98",
+        "hex": "a0ec98",
+        "callsign": "BRIO66",
+        "aircraft_type": "CL60",
+        "description": "Bombardier ARTEMIS II",
+        "registration": "N159L",
+        "altitude_ft": 34000,
+        "altitude_display": "34,000 ft",
+        "groundspeed_kt": 307.4,
+        "track": 160.6,
+        "squawk": "6305",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=a0ec98"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -99.4948,
-          27.6149
+          23.8453,
+          55.0737
         ]
       }
     },
     {
       "type": "Feature",
-      "id": "adsb-ae1ff6",
+      "id": "adsb-3b77c3",
       "properties": {
-        "id": "adsb-ae1ff6",
-        "hex": "ae1ff6",
-        "callsign": "R72231",
-        "aircraft_type": "EC45",
-        "description": "Airbus Helicopters UH-72A Lakota",
-        "registration": "12-72231",
-        "altitude_ft": 5375,
-        "altitude_display": "5,375 ft",
-        "groundspeed_kt": 51.1,
-        "track": 130.2,
-        "squawk": "2562",
-        "timestamp_utc": "2027-01-02T02:58:16Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=ae1ff6"
+        "id": "adsb-3b77c3",
+        "hex": "3b77c3",
+        "callsign": "CTM3550",
+        "aircraft_type": "CN35",
+        "description": "CASA CN-235 Persuader",
+        "registration": "141",
+        "altitude_ft": 18000,
+        "altitude_display": "18,000 ft",
+        "groundspeed_kt": 215.0,
+        "track": 271.0,
+        "squawk": "3324",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=3b77c3"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -100.0857,
-          28.6259
+          3.1249,
+          49.914
         ]
       }
     },
     {
       "type": "Feature",
-      "id": "adsb-ae07d7",
+      "id": "adsb-45f425",
       "properties": {
-        "id": "adsb-ae07d7",
-        "hex": "ae07d7",
-        "callsign": "RCH1885",
-        "aircraft_type": "C17",
-        "description": "McDonnell Douglas C-17A Globemaster III",
-        "registration": "92-3293",
-        "altitude_ft": 32475,
-        "altitude_display": "32,475 ft",
-        "groundspeed_kt": 407.0,
-        "track": 305.0,
-        "squawk": "3221",
-        "timestamp_utc": "2027-01-02T02:58:16Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=ae07d7"
+        "id": "adsb-45f425",
+        "hex": "45f425",
+        "callsign": "DAF7524",
+        "aircraft_type": "CL60",
+        "description": "BOMBARDIER CL-600 Challenger",
+        "registration": "C-172",
+        "altitude_ft": 32025,
+        "altitude_display": "32,025 ft",
+        "groundspeed_kt": 424.6,
+        "track": 307.2,
+        "squawk": "6011",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=45f425"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -2.1361,
-          54.5046
+          3.598,
+          59.9471
         ]
       }
     },
     {
       "type": "Feature",
-      "id": "adsb-ae0802",
+      "id": "adsb-459904",
       "properties": {
-        "id": "adsb-ae0802",
-        "hex": "ae0802",
-        "callsign": "RCH210",
+        "id": "adsb-459904",
+        "hex": "459904",
+        "callsign": "FHV22",
+        "aircraft_type": "DHC6",
+        "description": "DE HAVILLAND DHC-6 Twin Otter",
+        "registration": "OY-FHD",
+        "altitude_ft": 2775,
+        "altitude_display": "2,775 ft",
+        "groundspeed_kt": 95.3,
+        "track": 334.5,
+        "squawk": "0460",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=459904"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          12.1317,
+          55.6237
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "adsb-33fd03",
+      "properties": {
+        "id": "adsb-33fd03",
+        "hex": "33fd03",
+        "callsign": "FIAMM14",
+        "aircraft_type": "A169",
+        "description": "AGUSTA AW-169",
+        "registration": "MM82058",
+        "altitude_ft": 2225,
+        "altitude_display": "2,225 ft",
+        "groundspeed_kt": 106.1,
+        "track": 45.8,
+        "squawk": "2000",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=33fd03"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.1157,
+          38.6809
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "adsb-4bb745",
+      "properties": {
+        "id": "adsb-4bb745",
+        "hex": "4bb745",
+        "callsign": "HMZ6520",
+        "aircraft_type": "GLF6",
+        "description": "GULFSTREAM G650",
+        "registration": "TC-MZE",
+        "altitude_ft": 16500,
+        "altitude_display": "16,500 ft",
+        "groundspeed_kt": 437.0,
+        "track": 20.6,
+        "squawk": "0752",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=4bb745"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          32.4536,
+          39.7773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "adsb-800414",
+      "properties": {
+        "id": "adsb-800414",
+        "hex": "800414",
+        "callsign": "INDIA2",
+        "aircraft_type": "A321",
+        "description": "AIRBUS A-321",
+        "registration": "CA-7084",
+        "altitude_ft": 28000,
+        "altitude_display": "28,000 ft",
+        "groundspeed_kt": 381.9,
+        "track": 318.7,
+        "squawk": "3321",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=800414"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.7841,
+          26.9924
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "adsb-06a021",
+      "properties": {
+        "id": "adsb-06a021",
+        "hex": "06a021",
+        "callsign": "QAF3",
+        "aircraft_type": "A345",
+        "description": "AIRBUS A-340-500",
+        "registration": "A7-HHH",
+        "altitude_ft": 10875,
+        "altitude_display": "10,875 ft",
+        "groundspeed_kt": 315.2,
+        "track": 11.3,
+        "squawk": "5645",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=06a021"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          1.942,
+          48.7562
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "adsb-ae4f12",
+      "properties": {
+        "id": "adsb-ae4f12",
+        "hex": "ae4f12",
+        "callsign": "RCH4935",
         "aircraft_type": "C17",
         "description": "Boeing C-17A Globemaster III",
-        "registration": "98-0056",
-        "altitude_ft": 17250,
-        "altitude_display": "17,250 ft",
-        "groundspeed_kt": 334.0,
-        "track": 133.0,
-        "squawk": "5713",
-        "timestamp_utc": "2027-01-02T02:58:16Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=ae0802"
+        "registration": "10-0218",
+        "altitude_ft": 15275,
+        "altitude_display": "15,275 ft",
+        "groundspeed_kt": 390.0,
+        "track": 86.0,
+        "squawk": "6427",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=ae4f12"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -116.4944,
-          43.8021
+          7.5945,
+          49.6292
         ]
       }
     },
     {
       "type": "Feature",
-      "id": "adsb-ae07cd",
+      "id": "adsb-683037",
       "properties": {
-        "id": "adsb-ae07cd",
-        "hex": "ae07cd",
-        "callsign": "RCH299",
-        "aircraft_type": "C17",
-        "description": "McDonnell Douglas C-17A Globemaster III",
-        "registration": "89-1189",
-        "altitude_ft": 37000,
-        "altitude_display": "37,000 ft",
-        "groundspeed_kt": 489.3,
-        "track": 114.0,
-        "squawk": "1141",
-        "timestamp_utc": "2027-01-02T02:58:16Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=ae07cd"
+        "id": "adsb-683037",
+        "hex": "683037",
+        "callsign": "RK80897",
+        "aircraft_type": "B752",
+        "description": "BOEING 757-200",
+        "registration": "UP-B5701",
+        "altitude_ft": 17925,
+        "altitude_display": "17,925 ft",
+        "groundspeed_kt": 317.4,
+        "track": 338.4,
+        "squawk": "3516",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=683037"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          2.7671,
-          52.5728
+          76.9495,
+          43.6619
         ]
       }
     },
     {
       "type": "Feature",
-      "id": "adsb-ae63c4",
+      "id": "adsb-43c5e2",
       "properties": {
-        "id": "adsb-ae63c4",
-        "hex": "ae63c4",
-        "callsign": "SHELL20",
-        "aircraft_type": "B762",
-        "description": "Boeing KC-46A Pegasus",
-        "registration": "21-46088",
-        "altitude_ft": 27000,
-        "altitude_display": "27,000 ft",
-        "groundspeed_kt": 306.5,
-        "track": 273.4,
-        "squawk": "6254",
-        "timestamp_utc": "2027-01-02T02:58:16Z",
-        "tracking_url": "https://globe.adsb.fi/?icao=ae63c4"
+        "id": "adsb-43c5e2",
+        "hex": "43c5e2",
+        "callsign": "RRR4952",
+        "aircraft_type": "A400",
+        "description": "AIRBUS A-400M",
+        "registration": "ZM408",
+        "altitude_ft": 25850,
+        "altitude_display": "25,850 ft",
+        "groundspeed_kt": 336.1,
+        "track": 69.1,
+        "squawk": "2022",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=43c5e2"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -78.842,
-          26.6252
+          -0.9972,
+          51.433
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "adsb-14fc09",
+      "properties": {
+        "id": "adsb-14fc09",
+        "hex": "14fc09",
+        "callsign": "RSD137",
+        "aircraft_type": "T204",
+        "description": "TUPOLEV Tu-204/214/224/234",
+        "registration": "RA-64521",
+        "altitude_ft": 32000,
+        "altitude_display": "32,000 ft",
+        "groundspeed_kt": 400.2,
+        "track": 325.8,
+        "squawk": "2174",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=14fc09"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.9133,
+          56.9766
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "adsb-702c25",
+      "properties": {
+        "id": "adsb-702c25",
+        "hex": "702c25",
+        "callsign": "S3AGE",
+        "aircraft_type": "C30J",
+        "description": "Lockheed Martin C-130J Hercules",
+        "registration": "99-5479",
+        "altitude_ft": 11000,
+        "altitude_display": "11,000 ft",
+        "groundspeed_kt": 292.7,
+        "track": 110.6,
+        "squawk": "5573",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=702c25"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          90.6379,
+          22.6795
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "adsb-06a28c",
+      "properties": {
+        "id": "adsb-06a28c",
+        "hex": "06a28c",
+        "callsign": "THRB1",
+        "aircraft_type": "F2TH",
+        "description": "DASSAULT Falcon 2000",
+        "registration": "A7-MAX",
+        "altitude_ft": 40950,
+        "altitude_display": "40,950 ft",
+        "groundspeed_kt": 454.4,
+        "track": 137.5,
+        "squawk": "5746",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=06a28c"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.5649,
+          40.4208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "adsb-32003a",
+      "properties": {
+        "id": "adsb-32003a",
+        "hex": "32003a",
+        "callsign": "VOLP503",
+        "aircraft_type": "A169",
+        "description": "AGUSTA AW-169",
+        "registration": "MM81966",
+        "altitude_ft": 8700,
+        "altitude_display": "8,700 ft",
+        "groundspeed_kt": 78.1,
+        "track": 129.8,
+        "squawk": "7000",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=32003a"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          11.8341,
+          46.5813
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "adsb-885337",
+      "properties": {
+        "id": "adsb-885337",
+        "hex": "885337",
+        "callsign": "WHK205",
+        "aircraft_type": "A320",
+        "description": "AIRBUS A-320",
+        "registration": "HS-TYW",
+        "altitude_ft": 23800,
+        "altitude_display": "23,800 ft",
+        "groundspeed_kt": 395.0,
+        "track": 0.4,
+        "squawk": "4476",
+        "timestamp_utc": "2027-01-02T09:51:36Z",
+        "tracking_url": "https://globe.adsb.fi/?icao=885337"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          100.3277,
+          13.1663
         ]
       }
     }

@@ -1,74 +1,1194 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2027-01-02T02:58:16Z",
+  "generated_utc": "2027-01-02T09:51:36Z",
   "features": [
     {
       "type": "Feature",
-      "id": "rss-7153f197d884",
+      "id": "rss-b93ed472f3f0",
       "properties": {
-        "id": "rss-7153f197d884",
+        "id": "rss-b93ed472f3f0",
         "theater": "mideast",
-        "title": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation.",
+        "title": "US, Israel strike Iran in major escalation of 10-month-old war",
         "category": "strike",
         "verification": "automated_osint",
         "is_curated": false,
-        "timestamp_utc": "2027-01-02T02:34:36Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Tehran, Iran",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Axios matched to Tehran, Iran. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Axios",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc3l5QzZaTHdnZTVNdTkwTkxyT0JObjNQV2hXY3ByaUpxSEpNaUFZTEdoUUcwX2xPdXF1TmkwZUdpNExxRlBtYUZkR09CZVJrZEh2dF9UU3NZT0ctTmt5RlJ0ZWJZYk1Ocy1Ndm42ZXB3S20xT1JmVzFWX1Z1cl91bQ?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          51.4633,
-          35.687
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-d34455f7f789",
-      "properties": {
-        "id": "rss-d34455f7f789",
-        "theater": "mideast",
-        "title": "US and Israel Strike Iran Two Days Before Democrats Take Congress",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-02T02:32:37Z",
+        "timestamp_utc": "2027-01-02T09:44:02Z",
         "local_time_note": "Auto-ingested via Google News RSS",
         "location_name": "Tel Aviv / Central Israel",
         "precision": "gazetteer_match",
         "actors": [
           "Automated OSINT Ingestion (Unverified)"
         ],
-        "summary": "Automated news/OSINT dispatch from www.trendingtopics.eu matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "summary": "Automated news/OSINT dispatch from Reuters matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
         "counter_claim": "Automated feed item — independent geolocation pending.",
         "casualties": null,
         "sources": [
           {
-            "name": "www.trendingtopics.eu",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvX294WC0xWmVHRDAwRVRyLUo4M1ByaW54cE96ZE0weUpySExPUFI2WnNDRkVWbXVCS2VwTzlZQktTdTRrVWlxZmRyV3Y4U1pKM0VMU3ljVUkwVy1RWWhDLTRpUVYzeFk3QUlZSF9n?oc=5"
+            "name": "Reuters",
+            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5"
           }
         ]
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          34.8115,
-          32.1449
+          34.6864,
+          32.1754
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-cf13095241ff",
+      "properties": {
+        "id": "rss-cf13095241ff",
+        "theater": "mideast",
+        "title": "Iran missile fire forces Tel Aviv residents underground",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T09:42:24Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Tel Aviv / Central Israel",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Arab News matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Arab News",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNQy1NakthNXlXckZTY1plMUNOdFE3ZTdXLURhRHZ5VzhFMXpHd3hTYVg5LU1jaXl1UHJ0YXdmaXZ5NFBfQkhyUXFrODh6bGNPejZJR3NUdjlpbGpQOVplWWxBSUVta3l2clloT3FETUlydUxRRDhRc2pzY3BfYXBLMktBV0FBREJLRmp1OU9Nay1oSjZWc3ZuYjk3U2N1SzQ0U0E?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.686,
+          32.0304
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-5b930aeb392e",
+      "properties": {
+        "id": "rss-5b930aeb392e",
+        "theater": "mideast",
+        "title": "Trump says ‘50-50’ chance Iran’s supreme leader killed as US and Israel launch wave of attacks – live",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T09:38:21Z",
+        "local_time_note": "Auto-ingested via The Guardian RSS",
+        "location_name": "Tel Aviv / Central Israel",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from The Guardian matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "The Guardian",
+            "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8513,
+          32.1116
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-5e5dcd148fd0",
+      "properties": {
+        "id": "rss-5e5dcd148fd0",
+        "theater": "mideast",
+        "title": "US, Israel strike Iran anew - The Arkansas Democrat-Gazette",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T09:35:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Tel Aviv / Central Israel",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from The Arkansas Democrat-Gazette matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "The Arkansas Democrat-Gazette",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNQTRNdEdSZ1NkU0ZpQWw2ajlpMDhFWE8xaGR2d2pCdllTbEFrNWp0MTdkd1EwRVdYRVY5WDdQSnBZd2wtVVl3MHQ2anMyUWhUX0FKUEFHLUlVVm9vTk1EcjNTZlpQWGU0Q3ZaanpQTFduRzhxeFlIQnNiZDVGMUNfWQ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7003,
+          32.0403
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-4903945826e4",
+      "properties": {
+        "id": "rss-4903945826e4",
+        "theater": "ukraine",
+        "title": "Ukraine says it neutralized 92 Russian drones in overnight attack",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T09:09:44Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Ukraine (National)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Latest news from Azerbaijan matched to Ukraine (National). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Latest news from Azerbaijan",
+            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQV0tNZUdDTUZqdGNYbjluZ3JkdDBDOF9WbWlRaldoN2JNSVotWERoXzJPWXZLZnpCdmMtOWpobjBXNy1CSUpaQUQ3VkRMWmNabnpwbjM2R3ZQdjQyVi1UYWlRZFJCZWdCNzluUnAweVdiYTdXZVQzT25zU25ZV3BtMTFCUExEeWJERnJmc2tGYw?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2387,
+          48.4097
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-1237136d7381",
+      "properties": {
+        "id": "rss-1237136d7381",
+        "theater": "americas",
+        "title": "Asian Stocks Rise Amid Hopes U.S. Attack on Cuba Won’t Escalate",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T09:06:24Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from WSJ matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "WSJ",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPS1p2ZDlSM3dIUGljWTNob3FFNFlhcC12STRhWVFOUW84LTNSTWk0SmtQTkhiODQ4bHhoSllmMEx2ZEdBdDNSVUoxVVhaVjJuRUdHRERnWlpoM1hJV19UaUZmeUtNOXVuRndyeXEwZVJKWDk1YUZETndGTVhMaTFtaVItblBXNmE1alc4UDY0akNGaWZQemZzZ3dsd1ZRSElMejBMQlZ6WEZVNjRLUkNlbQ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.4362,
+          23.0737
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-2660df4ba835",
+      "properties": {
+        "id": "rss-2660df4ba835",
+        "theater": "mideast",
+        "title": "Iran pledges military response after new US-Israel attacks on key officials",
+        "category": "posture",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T09:03:12Z",
+        "local_time_note": "Auto-ingested via Al Jazeera RSS",
+        "location_name": "Tel Aviv / Central Israel",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8348,
+          32.0593
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-cf772de59cf7",
+      "properties": {
+        "id": "rss-cf772de59cf7",
+        "theater": "americas",
+        "title": "Journalists tour Cuba strike area - The Arkansas Democrat-Gazette",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T09:01:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from The Arkansas Democrat-Gazette matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "The Arkansas Democrat-Gazette",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTmlYejczMTNlcENCV1NIY01VT2ZwVXhfZHFJM25uWnFQZGQ5TDB3OF9tNEtxUDBBNkwwcU5BSFVjWHlOYkNkcFNJMC02M0FhSG9Bbk9MQkFnQmxabzl4S3NBYmVZa0pna3hlWENYV1BSY3hhZVpRN2llYzRQdE5GdjlrVzZveVNEY0E?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.4333,
+          23.0326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-4cac127df0b9",
+      "properties": {
+        "id": "rss-4cac127df0b9",
+        "theater": "mideast",
+        "title": "US and Israel launch strikes against Iran as war resumes across region",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T09:00:14Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Tel Aviv / Central Israel",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Euronews.com matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Euronews.com",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTnRrT2txQnV0dUJPUW5Mb1d6eUhPNWk0b1ZUc2FONEJmTE9nVWNNbEJpeHBIWVRlekdiZTNaLUV4MjlpMVl6dUxzbmdDVHR1QjdrS042QkZtMUcxUEpNdkpGZWVvbVdMa3FnZlFuU2NQUDR6VlZBamhuUDNpRG1velZWcGlPbThtd3lacXNQUXk5Y3NKdFFjc25LaE1qMmszeVNJQmJCb0U3WmsxbGFScG5BNWFCcVRONnB3S3EyenE?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8472,
+          32.1493
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-f343be16ef17",
+      "properties": {
+        "id": "rss-f343be16ef17",
+        "theater": "mideast",
+        "title": "Abdul El-Sayed criticises Trump Iran strikes, calls to end war",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T08:32:40Z",
+        "local_time_note": "Auto-ingested via Al Jazeera RSS",
+        "location_name": "Tehran, Iran",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Tehran, Iran. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/video/newsfeed/2027/1/2/abdul-el-sayed-criticises-trump-iran-strikes-calls-to-end-war?traffic_source=rss"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          51.3175,
+          35.7728
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-30ddd34f610d",
+      "properties": {
+        "id": "rss-30ddd34f610d",
+        "theater": "ukraine",
+        "title": "Drone crashes in Kyiv, says mayor",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T08:16:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Kyiv, Ukraine",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Українська правда matched to Kyiv, Ukraine. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Українська правда",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBwWmpxd3dVMURXaHp0YmVyd1ozclNyWnc5STNWdDgzdmxYbmRrRUt6bGVSVW4xdzBwT3U5aU1KdXJqUFhLNDJkMDg0R2hXOEVkTFBjTmtMZWFLMm9yVndjTWZ4eXnSAXBBVV95cUxQSkJqYy1IOUVIYjkzX1FpdktDUlAySkJtWndsU21pcmZnbEVieGV5SUlfTG9OUWVXM0Q2bktaUkIzWHZBakktVHdQVzJvNzliYkg0WlBmX0QzV3dVbVlDN3IzZGw5eEVwb0dBTDRwSXl4?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.6068,
+          50.4878
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-181bfe481672",
+      "properties": {
+        "id": "rss-181bfe481672",
+        "theater": "ukraine",
+        "title": "9,775 New Year Truce Violations, 16 Civilians Killed as Russia Launches 107 Drones at Ukraine",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T08:15:51Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Ukraine (National)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Kyiv Post matched to Ukraine (National). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Kyiv Post",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBxaUl4T29jYWJRTUl4VjlpTGpjUkxNOEVidWRycnYtbV9pUURtZEt5N3hEYXZyeldtR0NFc1NfX0laSXY2WDRfXzlCMA?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2008,
+          48.4467
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-cc9e67e0ed33",
+      "properties": {
+        "id": "rss-cc9e67e0ed33",
+        "theater": "mideast",
+        "title": "Israel Targets Iran's Supreme Leader in Second Assassination Attempt in a Year, Jalili Reportedly Killed",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T07:58:14Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Tel Aviv / Central Israel",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Kyiv Post matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Kyiv Post",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBUUVRqV082Q0pnTWxwMGFhb3p0VUtmSDVtU0lBc1dCYW92cjFNOFIyOXd5bGFZRDZqWktRSHFzYjFfX2JXckswZFJMZw?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7248,
+          32.0402
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-a794d7396cd6",
+      "properties": {
+        "id": "rss-a794d7396cd6",
+        "theater": "mideast",
+        "title": "US and Israel attack Iran again: What we know so far",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T07:50:13Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Tel Aviv / Central Israel",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYUFtNXB2d3dNVm9sWU9zMjBlMUxxaHFSOXBqRU15WEc2Q080cXFNSFVtem1OOHdYbEZqaGpKLU1LOWIwUVRNcVF0S2haYTFPbFM4ejNKM2J1QUVuZlJRSTc4SVFOcU5WOVk5UW1Xb2RSTEh6MU5KM21ER2JBMjhJdWdnVWJScm85eGFSMVhqNzVTY1F3TVHSAZsBQVVfeXFMT2RDNEFpZWppTzZqYk5JMXhBYy1FTlZkSXlLMk9vdzFLd2hrSHBGa0c3WXdYcWo4T1JZLU1wZGtCZzVXOFlSeFJINkRhMkpCcGlZS3VKYjJvVmRmYUxlMk0tbXZRUHd1YldxcDVOQnFORGdYYzJ3VFd1aVg0ZmxmN2FUS1k3MElfcjdlRGdDY0tyQkRrdzJiLXUzS2s?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.6939,
+          32.0985
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-c6ea893d5b9c",
+      "properties": {
+        "id": "rss-c6ea893d5b9c",
+        "theater": "mideast",
+        "title": "Iran fires missiles in response to new joint US-Israeli attack",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T07:34:15Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Tel Aviv / Central Israel",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7672,
+          32.1389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-f83b523b83ef",
+      "properties": {
+        "id": "rss-f83b523b83ef",
+        "theater": "americas",
+        "title": "Cuba Says Drones Built at Bombed Military Site Were Strictly for Defense - ASHARQ AL-AWSAT English",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T07:16:24Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from ASHARQ AL-AWSAT English matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "ASHARQ AL-AWSAT English",
+            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWEN4LXBiNHhKR0p3UDZITFdmd2VtQWtSR096NGpxTTd4VGtNNWJ3OVNZb3lpaFVkSG1xWVNlSTZVdXM1TjYzUS04UE9mMjZOcDVuVGZhMVZSYmFrYWVmdkxqNHFMZnJxY1pVcTRDUDJub2wtcG1uNWdYMmVjdlhGbTRuYlhHbzgwR05vUmFsbHdSdHVEZ2JwdzJxLVdVQmE2TGxDSFhCQ05IUQ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.423,
+          23.1436
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-1dafae006392",
+      "properties": {
+        "id": "rss-1dafae006392",
+        "theater": "ukraine",
+        "title": "Air defense neutralizes 92 drones used by Russia to attack Ukraine overnight",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T07:14:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Ukraine (National)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Ukrinform matched to Ukraine (National). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Ukrinform",
+            "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOUlaODN2NE96SnFNSzlDRTEzWE5ud1VpTnRLSGVaQXYwc2toOGpHVENXLXBpaExPQ0w0Qld6bmNhYjZzUTQ0Zy12Z1RSbXJTUzFWTEdfN3NXQkRzUUdCeHZfZXdOT3c1bHo3LXRBTzBHdFJHMVV0R19SNHRReHBuakwxMGJiVWJxT3NfQmZuVkVVT1BXSjRWYVJyTTc2T3c1ZG9uUlR5OWhsZldENFIzb2w0a1B4U0tEY3ZlMHN5Y1psV3FY0gHKAUFVX3lxTFBjME9JeDU2S3JKbjE3SzJLQkNUM3VNU1M0T2lJeUctWEd0eDd5a1BMNWl5MzVOaUlQUEswX0E1dTlDX0Fudk9Vd2pHYXJ1ZUdnZW5rN2M1ZDZkQ043bzZyeFNVeUVtRnFlTURXcjdvQVNmSUxPX0Rtb2VPbUFUMzdma3pmeXd2T3kwdE9QeXFsNXFHb3JXSWNONXpWcHJJVlhjZWtidzViczczTHUyUEZlamg3bWdoQmNjbW44RFBUNTJ1amQxMklhMFE?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1748,
+          48.2674
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-80c31a477033",
+      "properties": {
+        "id": "rss-80c31a477033",
+        "theater": "mideast",
+        "title": "The New York Times. . The U.S. and Israel launched widespread strikes on Iran early Saturday, prompting retaliatory attacks from Iranian forces against U.S. military targets in the Middle East. Across Iran, ordinary people spent the night terrified as explosions rocked their homes. Follow live updates. https://nytimes.visitlink.me/hsJu31",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T07:05:27Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Tel Aviv / Central Israel",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Facebook matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQ2VmYy1SX0hMNmg0M1VDb1VtVG5rY1c1VWw3dmpZd28zS2EtaFI1NU1rTDg2R19vMEtWVHhDbGFIQXBUSER5U3VqVGxqNEpFV2Y4V2lRaHVFWG0xM1RaT3pjdmQwWWpyV0R2aHNNeXdsLTlJMmp1V3RNWktPYjZjSFhScHppbURzaTJiLXBQdzdJNGNjX2t4cWV6QkMzcEp5RjloOWFZbUp6bEpCdzBPYnd0NTFoR3lxU2tkd1RMQTd0RWlsNmI5SEpydUVITEFKMVd2Qg?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8799,
+          32.1296
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-762177e11b53",
+      "properties": {
+        "id": "rss-762177e11b53",
+        "theater": "mideast",
+        "title": "Who is Mojtaba Khamenei, Iran’s supreme leader amid US-Israeli war?",
+        "category": "posture",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T07:00:26Z",
+        "local_time_note": "Auto-ingested via Al Jazeera RSS",
+        "location_name": "Tel Aviv / Central Israel",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Al Jazeera",
+            "url": "https://www.aljazeera.com/features/2027/1/2/who-is-mojtaba-khamenei-a-contender-for-irans-leadership-amid-war?traffic_source=rss"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8361,
+          32.1564
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-1b92fe1bbb8e",
+      "properties": {
+        "id": "rss-1b92fe1bbb8e",
+        "theater": "ukraine",
+        "title": "Ukraine’s New Year ceasefire expires as missile alerts return to Kyiv",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T07:00:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Kyiv, Ukraine",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from EU Today matched to Kyiv, Ukraine. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "EU Today",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTWhoUnZNOWFYbUc2bHlqMS1fMkVTNmVqT3NJVUtqRVFpcm4ta0w4TVFPcTRHYUhXakNmdWd4YjBSN3JmM0RsVHlvaEN3UEVpMWZhd0dWMkxzcTVOTU5SMG0wN0RESUR5Q1RyVzhZYlc0NkFVOXUzYmxLSU1Ea1hTZw?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          30.412,
+          50.4601
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-060e139749c7",
+      "properties": {
+        "id": "rss-060e139749c7",
+        "theater": "mideast",
+        "title": "Gulf states deal with missile threats after US and Israel attack Iran",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T06:55:04Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Tel Aviv / Central Israel",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Arab News matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Arab News",
+            "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNVzhnQVoyTmVieWRPbTVXTjVhZnlDbE1WOGJNajNuTS1ZT2JxU0dHVWhhQW9PaHplYmkyZEFhS3hXcTRlT24tY2FvSWhCTjk3RjN6T28tcC1lbUZ0U2xpcGstTnpKVTJldUpUYlBNYWhuWm9QN1RJR1FBMDdYeVZIdXhIOGVteUhuTjJxUWxWVWpySUZRci00YjJwWjdKTTF0WGphcXRXTkt2ZnlaWTBxQ3dyZ2pRZw?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.6406,
+          32.0958
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-4ba3431acae2",
+      "properties": {
+        "id": "rss-4ba3431acae2",
+        "theater": "ukraine",
+        "title": "Ukraine Picks 33-Year-Old Colonel to Lead Drone Forces",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T06:42:09Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Ukraine (National)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Kyiv Post matched to Ukraine (National). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Kyiv Post",
+            "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1fU0ppWmFXQ3pZWjNRU1hZR0lDMkdlZlFSQ216R3I2dnU4eEEtMTBGTXFFTlhJTHpHT0IzRGhLT0lBQ0NSOHVIWkduUQ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.1701,
+          48.3245
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-c96ad2e217d1",
+      "properties": {
+        "id": "rss-c96ad2e217d1",
+        "theater": "mideast",
+        "title": "Israel on high alert after waves of Iranian missile attacks",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T06:40:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Tel Aviv / Central Israel",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from CNN matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "CNN",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOWVdaSGFPc3hGYmx0VnBNcFEzcXVkampfZVlBdU5hemJpQ0dWY2tjVWNyVWNVQVJzd2FsLXpxNmpYc0tna1BZdnItSjNxajNLNUhILXBqV0dVcVZOal82UEJUdDRZYkYxMnBxVDE2aDBjd20zVVhYdjBlTlhyWmEtTktFVHFQQlh5SDRXZTgwX2hMOEszZFBwR0lCZGlyQUZHZnZrS0QxVkhkSVFBSDNWQW5VdlJKWkI3R0ZEV2VFaDFLUzRsdXJJUw?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.7744,
+          31.9955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-98ffbe1bfc97",
+      "properties": {
+        "id": "rss-98ffbe1bfc97",
+        "theater": "americas",
+        "title": "Editorial: Free Cuba, but without US military",
+        "category": "posture",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T06:29:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from reflector.com matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "reflector.com",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSVNuOUxOZFFBNHRfaks0VjJxWTdHcFlmajVrUWpoZmh6MWQwa3hFSU5MRWY3Z1lmdGwxSlFOS04tWlFZamEtV2hMQTRmT1E4Mm82TzRIb0hLb1J1cmFPYnViUV9LSkk4V0RxNy14eDVnYjhXM05yeHNBWjF0SjVpcFBRVEg3c29ROVNhOUVtY0t6TGFHTHVJVEd0b01xOUZ2U1czdXZCTWJWQVNwTjNBdzRfcFVITkNOUHc4bmtHVFRIeTRQZUowVnFOQWZoQm0tQ3JJMA?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.4611,
+          23.1122
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-8b6237aac16d",
+      "properties": {
+        "id": "rss-8b6237aac16d",
+        "theater": "ukraine",
+        "title": "Russia attacks Ukraine with missiles and over 100 drones after New Year ceasefire",
+        "category": "diplomatic",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T06:27:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Ukraine (National)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Українська правда matched to Ukraine (National). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Українська правда",
+            "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE56WHJMMjZtby0tS3F3VjE1SWQxazBJZXlEQmZKUloteTJuMUQ4SWFZZHZMUzNIUzF6OFo2a2MxcTlKbW0tV0djTkRvNFE4Mzd3N1BTd2ZrOWx1WkRObkQ3SEZXX0rSAXBBVV95cUxQSVdiTW93d3BTaF9MbWVacndVRXpfQjBQYkRVU25fdkRPcVhmWEJQQ2FSMjA0UGJqb1hxaGk3TnFEV3dCWk9CRnZ6S3dvU1JFNDRxSDFiWlo4Y0hHRExic3lWZ0UwSHBZeENEcFNVZzZL?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.0713,
+          48.4398
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-524b4862df75",
+      "properties": {
+        "id": "rss-524b4862df75",
+        "theater": "ukraine",
+        "title": "Ukraine-Russia New Year truce ends amid fears of renewed missile strikes",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T05:53:52Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Ukraine (National)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from South China Morning Post matched to Ukraine (National). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "South China Morning Post",
+            "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWVBoVzFsd2Zyd0kzNU9VNm9jeGwxRXdDUml6RjlKY0JoS2Jlcmx6bkJTbEQzdWtlcUNIOEF3TnZaMnItSkVkdzBEbXBPRXdoV0Y3b3JyaE5zR05TLUxzS05SOVNWOTE3ekpocWs5MVRiM2dZWW9zM09tQzlNU3ZWeFFQZnZMN01UMWVPcXFiZHZFZW1JMzdoTUQ2OUxqb3ZPTl9vMklTYmdOcmdmemFXMVl0UzR6TjhOZnBYZy1yOVllUQ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.2512,
+          48.4133
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-711ea9564fda",
+      "properties": {
+        "id": "rss-711ea9564fda",
+        "theater": "ukraine",
+        "title": "Russian drivers face the price of Ukraine drone strikes",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T05:16:28Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Ukraine (National)",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Sight Magazine matched to Ukraine (National). Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Sight Magazine",
+            "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTjhGblhaekk4Mnk1RjAxSnZBSGUwc0RWbW9QNVZhSXo3M1BxeThoRXphanBWZUR5NzRqVW0yMjdtLWhzMEdTRkotUWhJNEx1cmhsSEFSYW1qY3paZHkwMmNmWlhLTy1TcjJjUmFGQVluNUxoa0FBVE16T28xX0dka1VnaXBWTmltQVVEalRLNWpxWlRr?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          31.088,
+          48.4047
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-9b57b925b94a",
+      "properties": {
+        "id": "rss-9b57b925b94a",
+        "theater": "americas",
+        "title": "Guest editorial: Trump’s Cuba attack lacks justification",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T05:14:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from The Republic News matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "The Republic News",
+            "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOW1Camg5VzZtbFlxOGtWYlhZOFNjSmJxUjgzUENPQmZzeHRBcFMtZUNuVmctSWczazRCakFJN1dYMk1IVGRfNDdzMGw5V3Zvdk5lZ1hlMDd2LTRKMnlIOVNIdWJqVExrTVc0SmpMQjZZbHlqN1VaYlFFcGpTWG9pZk15bWhLSkxLay1faXdIamxsUkhFdjVGNWtB?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.435,
+          23.142
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-6b622487e402",
+      "properties": {
+        "id": "rss-6b622487e402",
+        "theater": "ukraine",
+        "title": "New Year passes without mass Russian attack, despite Moscow's 9,775 ceasefire violations, military says",
+        "category": "diplomatic",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T05:08:41Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Moscow, Russia",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from The Kyiv Independent matched to Moscow, Russia. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "The Kyiv Independent",
+            "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN2tuQk85SFJ6cDFCRVFWVTluYzNsYVNpQ3FaT0t4OEN0STNwaHBVY19GazR2ZG9ZX0Z2VDRPRDBabXpWYUNabkNYMGlNdlI3M3RGYVJ5bHJkQXRrcUpqYXNjdDhFb21uOHZ1R2hLdmRvMDhJeDk3ZU0zeW1aMmdrcUc0ODBMRWQ2cFJ4R1YwbUNFdHc1OC1SOC1LVnM3V0t3ZDU0QXlkaUdyRVBZTmxVVnR5Vy02ZjhsWmlFNWh6eUh5QXBsY2RVRQ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          37.5606,
+          55.7524
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-4660f3b61173",
+      "properties": {
+        "id": "rss-4660f3b61173",
+        "theater": "americas",
+        "title": "Declassified U.S. intelligence links China and possibly Russia to drone programs in Cuba and Nicaragua",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T04:36:23Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Latin Times matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Latin Times",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSFZXTVJmdjVZcGxWLS1PdTZQVl84TlNZX3N5b2VzT2xGbHlZcVdDQXltSjQ3THN4Snl4LVQ2TDZTSmM0V0UyT1ppUjlWZ2tFdmpaRlpxbFBucngwTVR4YzhFa29KY0gwQlhkMHExdDRLaGp2QUJzU3NxZmZldkx1VjZpMWtBNmJRT25XcndMSGw4dlo1N05r?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.4433,
+          23.0484
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-5ad2c47b951e",
+      "properties": {
+        "id": "rss-5ad2c47b951e",
+        "theater": "americas",
+        "title": "“Queen of Punk” Patti Smith says she felt dark thoughts hearing about US attack on Cuba",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T04:30:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Open Magazine matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Open Magazine",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNTBNNUVwOFBiUk1mbjdlMDJDWF94aGxNNWdWdnczQ3NLS1VtY29JVjRuQko5dm5pMlVrRFBhRGFnMUxyUFRXOF9PRDBGang3VkJiVE5sZkh1YnI1OGQyNXdpUXFwekNZZEU5am1Hd0w2b21neFc4V1NkaDlnRmRXMzIyZVd2aUpjT3l5MXlZaU1iM0dVWGZ1dFBOOGRZMlRyR0hway11WUZ6VmVnblN3Q044bUpRVG5wUF84?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.4219,
+          23.0649
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-4b9ea6f02a67",
+      "properties": {
+        "id": "rss-4b9ea6f02a67",
+        "theater": "americas",
+        "title": "Iowa City groups rally at Pentacrest Friday over U.S. attack on Cuba",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T04:20:58Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from KGAN matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "KGAN",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX1lLT1UxOFlEbkJXMkh0THRMaXlySllxMVVvdDl5YkxYVEE5UW54ZjE3dlg3QXFsdmRWQXBUYXNWZXpXWjM5cTlERWp4RGZLbXpWd1YtZC1tYTdVMFVXT29YeFUxN2c2MFFkTWN3VVFYUHd6N09Ya0l2aG5fUXVBQXlsX0thTTNOTkoxUU9JbnJNcExWRFBnSE0yWmVPTGs?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.3467,
+          23.0458
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-699b064283c1",
+      "properties": {
+        "id": "rss-699b064283c1",
+        "theater": "americas",
+        "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T03:38:24Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from NPR matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "NPR",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQLVVTUm03a2RsUWVDMlg3UTlKamxQclp6elY4QUdpSndSS3I0Q09laUlpNVU1S3N0bGtUd05COWU1X0FLbTd5di1BR2kybFNfOWNpY2o0aXFEakdKMzNrT29qNUhfU0xCbkNQQ3lQMlpBZVdGc2w5WTBQN1prQUpHSml0M05UbVNUZG41RXliX3FiNUVZaXNzVXBOVjRrdw?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.4365,
+          23.1352
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-df487de4e305",
+      "properties": {
+        "id": "rss-df487de4e305",
+        "theater": "americas",
+        "title": "US planning a second attack on Cuba: Report",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T02:54:31Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Washington Examiner matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Washington Examiner",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVVZkTEdGSVlOaEdVcGhjNV9EaFVqYl85QVR5U3hnMFB4Mm5VMXJiZmNwX1I1eWQtQlIxaVd1LUN1Y01Za1J0UmlRYi05SndDU0ZmSFROVldtYjVIUHU5ZVR1MjdydWwxcE1pcFV0NmJ3ZkJKLWlxTTlLVk83aFIwQnhWRUtJYVp3NHBzRm1kZ1p1eE5pcTg1UmNxYU4?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.3299,
+          23.1836
         ]
       }
     },
@@ -179,106 +1299,36 @@
     },
     {
       "type": "Feature",
-      "id": "rss-b179d2b0f909",
+      "id": "rss-5014586cf522",
       "properties": {
-        "id": "rss-b179d2b0f909",
-        "theater": "mideast",
-        "title": "Oil And Copper Rally On Iran Strike Fears And New US Tariffs",
+        "id": "rss-5014586cf522",
+        "theater": "americas",
+        "title": "Cuba Said It Will Not Acquire Weapons to Attack the US. Is That a Binding Promise?",
         "category": "strike",
         "verification": "automated_osint",
         "is_curated": false,
-        "timestamp_utc": "2027-01-02T02:26:18Z",
+        "timestamp_utc": "2027-01-02T02:09:41Z",
         "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Tehran, Iran",
+        "location_name": "Havana, Cuba",
         "precision": "gazetteer_match",
         "actors": [
           "Automated OSINT Ingestion (Unverified)"
         ],
-        "summary": "Automated news/OSINT dispatch from InsuranceNewsNet matched to Tehran, Iran. Verify independently via the linked primary source.",
+        "summary": "Automated news/OSINT dispatch from Jurist.org matched to Havana, Cuba. Verify independently via the linked primary source.",
         "counter_claim": "Automated feed item — independent geolocation pending.",
         "casualties": null,
         "sources": [
           {
-            "name": "InsuranceNewsNet",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSmpSZDYtajdUOUM2UC1DYjVsM0tGOUxkejRYTHVodXIyd2I0bGpwMXhjZmZKeVRLVVZvSjVBVVZId2cxNEc5ZDhaSGFtNm1rcFdzUWt6Qk55dHRSOGh3NXJKd1d1LTdMQ05LZTJDd2ZkaHpwR1J1NF9RbGVLSzhXTDE4QTJvbGRFVV8yeG53Vld4eWhnNDFVWjNnamMzbk0?oc=5"
+            "name": "Jurist.org",
+            "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYkZseUhwaUdLQlJJZUhpMjFHdWxjYTZmMTFiMFVock1hUUVWaVFobm5yaURFT0U0TVBJZkJoTmJlSmIzaVJOcWJMaEVTbUI0ZjFRSm41SkFkVFAtT1NvcXVwMFNYaHVPMG5sblBfVGpzTnRNWDBCcGxWUjEzdmFFQ0s0VXNrQXpNSl8zV2w1c3NVOG5WWloyQTN1bjhhV2N5alo0WE9VS0JxdV9qbFhfLWxvN3VuQng3MU54MVgyd2c?oc=5"
           }
         ]
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          51.2718,
-          35.6875
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-6b59bb3ef1a1",
-      "properties": {
-        "id": "rss-6b59bb3ef1a1",
-        "theater": "mideast",
-        "title": "Iran fires missiles after new joint US-Israeli attack",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-02T02:19:24Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Tel Aviv / Central Israel",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.8864,
-          32.0581
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-76169f795f52",
-      "properties": {
-        "id": "rss-76169f795f52",
-        "theater": "mideast",
-        "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-02T02:14:50Z",
-        "local_time_note": "Auto-ingested via The Guardian RSS",
-        "location_name": "Tel Aviv / Central Israel",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from The Guardian matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "The Guardian",
-            "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.8171,
-          32.1418
+          -82.343,
+          23.0001
         ]
       }
     },
@@ -319,351 +1369,36 @@
     },
     {
       "type": "Feature",
-      "id": "rss-8e501eed73d7",
+      "id": "rss-a95cdaaa44b6",
       "properties": {
-        "id": "rss-8e501eed73d7",
-        "theater": "mideast",
-        "title": "Iran missile fire forces Tel Aviv residents underground - Al-Monitor",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-02T02:06:23Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Tel Aviv / Central Israel",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Al-Monitor matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Al-Monitor",
-            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWUF3U1RQdGlpcVNuOUZBR3NrN0FzSk8yXzRsWUlmaEpQWm1jaDBXMVVSOVItcGx6ZURtYUs4NktIVEFVTHRncFBKVTlfN3c1a0U3ei0tcTlXVy0tWG0xSDhQaElxdzJJQ1htN1Y1YUVLYlJfQ25mSUVYRThLUmdaY212bF9qMjVxaGk5Y3dfME1CVlhrWUtsM0ZocjNHNDdoVWc?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.8232,
-          31.9771
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-331bfdac7959",
-      "properties": {
-        "id": "rss-331bfdac7959",
-        "theater": "mideast",
-        "title": "Here’s where things stand as US and Israel attack Iran and Tehran responds",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-02T01:48:00Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Tel Aviv / Central Israel",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from AP News matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "AP News",
-            "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.7157,
-          32.0579
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-90594f1c550d",
-      "properties": {
-        "id": "rss-90594f1c550d",
-        "theater": "mideast",
-        "title": "Iran Supreme Leader Mojtaba Khamenei was target of fresh US-Israel attack in Iran: Report",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-02T01:47:25Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Tel Aviv / Central Israel",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from The Indian Express matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "The Indian Express",
-            "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUGYzbDg4alFLOWtZOVFkQlRGVkNLMFRtNDJYZWV4YklWM25xVUhxUTI5QlNKVjBGVEYzUzR0dFJWdmVDNTlnaTU0NG9qb1JVcUNzNFhYT1o2Y2NCRzF4LVVYRGY3amVsRWRuRVZLNkh2Si1yYV94QVhaN2ZqdTBrOVUzWFFTUmNrUzdlbWlzQzFjb1pJSFFPOTh3eHJQV1BDZnRxR1dCY2JZNkhIS1F5NElaaGN3aUFyM3Y5MWJ0aERYbW91MHMwR0V30gHQAUFVX3lxTE5VU3MtX3RhOXZGMGlQLUVRYjBZLUUza3F5WnBjMXFBOEdaQkdMNF8xVDNUNDhQRGhsWGlMZ3JoRWJDTU9JVUJnYTVRSGVlRjdhazdVbENmNGhhZmIwenY3M3M0LWRYZVl4NUY0RlozMlJMdWhhcjFqZWZaRTkya1NrYzktVnJLcnJYcHExc0t6RTk4cnVWclBWZWpiM3ZjZ245dDNGaHF1SWdQRDQ0akNmc3NsNE5qVWlSOTVXOThISG1pd2FtcC0wZkpUUDBsanE?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.7119,
-          32.1046
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-f8f2054338e4",
-      "properties": {
-        "id": "rss-f8f2054338e4",
-        "theater": "mideast",
-        "title": "US, Israel launch joint attack on Iran",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-02T01:33:40Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Tel Aviv / Central Israel",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Jewish Community Voice matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Jewish Community Voice",
-            "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc1lzVHZ4UEZId1lUcmVvdjZBWkphTHl5WHB0Nk5nN09rQlQ2M2hVa3djaWNlcHdxZVdmTzd0ZWhKR1dqNzUxRHBKbVJtNUgwbnZWSUxsV2p5LWtfRHlDMGRiNy1NYld3cm9MUmZ0MmFCNFhFaXZId2VUWUpOVGVoNnNoTDA?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.8093,
-          32.0413
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-a0a3e1230c7a",
-      "properties": {
-        "id": "rss-a0a3e1230c7a",
-        "theater": "mideast",
-        "title": "US and Israel strike Iran as war reignites. See photos",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-02T01:30:00Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Tel Aviv / Central Israel",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from USA Today matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "USA Today",
-            "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNjFrZUpEQ254Ni0yWjE1b2F2Y1U0T1pTbXNVZEtncF95QXlKTmhQRm1pWG9LdE1XZFoxQXBJWHhVcFRseXliRHNaUHBNNWJmUmN0YUpCdS1LRGEydlVaZmNxdVc3amllNTRvOFJLSGNxclpVOFNQdThvWkVEejBBYkNUdVFwV3JHeVg4VHR1d1NQaHFqX3l2bGhrZFhOeElNcmdjRUZLMThRZE9hX3FhM1JNZjFTZ2JtRUh1N1BReU5Ldnc?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.7057,
-          32.0655
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-80f8769d54b9",
-      "properties": {
-        "id": "rss-80f8769d54b9",
-        "theater": "mideast",
-        "title": "Iran’s Supreme Leader Mojtaba Khamenei ‘Presumed Dead’ After Israeli Strike",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-02T01:20:21Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Tel Aviv / Central Israel",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Hungarian Conservative matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Hungarian Conservative",
-            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkxYQW9JcGNjcXZ5MEdXd0hER09ZMV84dG10ZTZnRlRCUkpmYmNnQWdjck5FNUVwLWJmRlk1MkI1NUxSZzVJYTQwcVVtX01CSjVIWUxSSmFrazdBYURpemJUVzRDMTJQTTRjSXhobW84SGZ2c3FaU1ZhRHFlT25ONlVoSDVlZjRKa2E1Qm9iWGVPYmlDNEYwLVhYeVU4bHROeWFGSVZWRE95aDFzdEhSVw?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.8943,
-          32.1574
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-4b9ea6f02a67",
-      "properties": {
-        "id": "rss-4b9ea6f02a67",
+        "id": "rss-a95cdaaa44b6",
         "theater": "americas",
-        "title": "Iowa City groups rally at Pentacrest Friday over U.S. attack on Cuba",
+        "title": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset",
         "category": "strike",
         "verification": "automated_osint",
         "is_curated": false,
-        "timestamp_utc": "2027-01-02T01:19:38Z",
+        "timestamp_utc": "2027-01-02T02:00:00Z",
         "local_time_note": "Auto-ingested via Google News RSS",
         "location_name": "Havana, Cuba",
         "precision": "gazetteer_match",
         "actors": [
           "Automated OSINT Ingestion (Unverified)"
         ],
-        "summary": "Automated news/OSINT dispatch from KGAN matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "summary": "Automated news/OSINT dispatch from WSJ matched to Havana, Cuba. Verify independently via the linked primary source.",
         "counter_claim": "Automated feed item — independent geolocation pending.",
         "casualties": null,
         "sources": [
           {
-            "name": "KGAN",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX1lLT1UxOFlEbkJXMkh0THRMaXlySllxMVVvdDl5YkxYVEE5UW54ZjE3dlg3QXFsdmRWQXBUYXNWZXpXWjM5cTlERWp4RGZLbXpWd1YtZC1tYTdVMFVXT29YeFUxN2c2MFFkTWN3VVFYUHd6N09Ya0l2aG5fUXVBQXlsX0thTTNOTkoxUU9JbnJNcExWRFBnSE0yWmVPTGs?oc=5"
+            "name": "WSJ",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZkZ1VTBVQzBUcnJ1bUE5OVZkR3IzSmpPbXozWmZFdlg1STFJaWozMFRMR1NTOXNJNXk2LTliT0hDSWdXR0hUTk5VeVpTWEliQXZROWIyLVZjdVctSEJHN1M4S0tac09kbnE4cWtsM0dJRGE2T1Q1TFJxaXRGMC1fMUJ5VE13MmRZbEV3azRFMjRBOVNDM1k5VGQ1XzQtVWtKRHZPRWNRN3BfZXFKcVBJ?oc=5"
           }
         ]
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -82.3467,
-          23.0458
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-f9166487e97e",
-      "properties": {
-        "id": "rss-f9166487e97e",
-        "theater": "mideast",
-        "title": "Hegseth Cites Iranian Attack Plots as US, Israel Launch Strikes on Iran - VOA",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-02T01:14:00Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Tel Aviv / Central Israel",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from VOA - Voice of America English News matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "VOA - Voice of America English News",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnRrakMzZnNSYnMzN3QzRDJ5SU9lczlxMlhLbVZzZjlwRFo3Vm41SUtLd3RXRXl0NjJCMnpPX3EtX2s2WFpVcTVUa1ZCT0M1LXp5QmlPbEpTc1V6WkE2N0ZubjZoUjV3a0dmTkdUR0UwTjJPVFBUTS1uWmtPQmsxUlZJSXcxS28yeHJENkNuRjRsYjlfRERYamJxLWZ1U3NqNEZnaldOZkczOFlsaFHSAbABQVVfeXFMTnFrdDZWd3luenNpWTl3aGhzUHBDNVY0eWViZ0haOEJaQTZ6bGxuWXFUZjNidWFzOHhjZFA1TWJ3c1o1Y29zNy1fZmM1c0xFYXZLc3NHTTNmMmJNeUN4UzdLa0ptV0ItdzFZYjNnWnh0c0M0QVFhcVRabjVZRmpKdWQ3QTVNZExSc3JOdGsyTl84eC1OM01Eem8zUXduUFQwblFiSkt0S3JXRmhBWUYwZTc?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.7284,
-          31.9729
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-35a0c27a44ac",
-      "properties": {
-        "id": "rss-35a0c27a44ac",
-        "theater": "mideast",
-        "title": "US, Israel Launch Major Attack on Iran; Tehran Fires Missiles at Israel",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-02T01:09:11Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Tel Aviv / Central Israel",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from الحرة matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "الحرة",
-            "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1CaU1LYXBycGdpQnNYREZtVGNNQ1h3cXRyN1ZIR3BIbTU0eVM3LUNsclNKdFlVS1o2V1NveUtPdFlIQQ?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.6988,
-          32.0554
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-db68ff56fcce",
-      "properties": {
-        "id": "rss-db68ff56fcce",
-        "theater": "mideast",
-        "title": "US and Israel strike Iran, target Mojtaba Khamenei in escalation after 10 months of fighting",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-02T01:08:30Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Tel Aviv / Central Israel",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from New York Post matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "New York Post",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcS1sREFySS1SanZzNjZrNi1ySTZ3bWo2V1RPZU1mY1VUVVRVb1JaU1dremVyTVlpRUVwMV92c0lGeGVaQlJCUFp3cEFBZFZlQVhGMUNBSy01eXZTMXY2SHNIV1JoSEIyV0FBNVc4RVVXcThLYk5ONHhjamNwY1RMV3RWeFR1M2lxSXpvckdsRGNHNF9ZZTdjYkhmODZRbWxSZUItMUdFYzQtalZjdkpzeHA0UUZCVUlm?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.8227,
-          32.017
+          -82.3795,
+          23.1698
         ]
       }
     },
@@ -684,13 +1419,13 @@
         "actors": [
           "Automated OSINT Ingestion (Unverified)"
         ],
-        "summary": "Automated news/OSINT dispatch from AOL.com matched to Kyiv, Ukraine. Verify independently via the linked primary source.",
+        "summary": "Automated news/OSINT dispatch from The Guardian matched to Kyiv, Ukraine. Verify independently via the linked primary source.",
         "counter_claim": "Automated feed item — independent geolocation pending.",
         "casualties": null,
         "sources": [
           {
-            "name": "AOL.com",
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaTFKdHN4NjlMbmNscE5xTjZKVEhuWGJiZWNqTU4xOTFwd1MxNGZZNEMxR05MdWJuT3ZVU0lkOVFDT1NpV1hjUnFMZ3d2Ui1ndXhsRERrb1VFcXpQa21ieUNPQUFTR1BaaGp1SFZNOGFEWVM0S0tkN3BocVM2d2RFV1lR?oc=5"
+            "name": "The Guardian",
+            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMGNKUlZWei1Xcm1FbkdCazR4QkZDS2U5NzBSZTVZbV9GZFRfQ1JNUUpQTlJ1UWtEMWVJVFJPZFBmRTZJNXlRcEdSLThPT0F6RGtVUkV5NTFxSGZSQk0xQXkta1VUT1pzcWphdEN1N1QwblI2UUI0MFdzWldpb3JQdmx0OTRFbnZzQWcxc2pScTJTenVkeHhHdFY1aUtUUnkwSE4tMks3T3JBMzRFbEJUclRISnhOSUQzUkV0cGhyeGkxNERaV2tZVEI1dmF5MzY0bEpPTkkxWGdUWFZpRmZMeFZXQTlCb2YyV1FsX1Fn?oc=5"
           }
         ]
       },
@@ -734,286 +1469,6 @@
         "coordinates": [
           -82.4445,
           23.0401
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-f1f95f4ff193",
-      "properties": {
-        "id": "rss-f1f95f4ff193",
-        "theater": "americas",
-        "title": "Inside the Cuban military drone facility hit by US airstrikes",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-02T00:27:00Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from CNN matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "CNN",
-            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRUxTdGpLOXlRTUdYZUltWEp5SmhBNFJGbFI4Q1lOZndKanFOcXBiaXdJa3RSQnRoVmRQQVdySU56RU1qX0VRc1Q0NDdldGw4LXdtTnFnLU9pUXM4M2ozcDJVWE9XTnRseWlGNmx6Mkh5YjdFZGpjTEsydURfSW9Bbml3N3ViblpWZld3ZldUNC1RejdoYnc0?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.3473,
-          23.0206
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-4fe8715569b7",
-      "properties": {
-        "id": "rss-4fe8715569b7",
-        "theater": "ukraine",
-        "title": "Ukraine Reports Ballistic Missile, Drones as New Year Truce With Russia Expires",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-02T00:16:02Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Ukraine (National)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from The Defense Post matched to Ukraine (National). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "The Defense Post",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcUktZXNJNFQ0NFgwU0tJaFFOeFRJT3NldWc1UXpfT1YyTVI2SXBSMjNWVDB0UUt4THNEU0xkdzg0a2Z1YlBhc3czVGhQWEMyTlYyZllPWHhKZ2VFLUJGTC1FX1JUM1hRYl9qYnJSdWpNNGR2RWM5ajlwS0VxZFU2VlFndkd3WmFfTlNLaFgza3JaZzdyQzRMYlIxbTZZVGFjMmpnMHc4eWQ1cDdheGFpQmVCdDRxZ3hW?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.2788,
-          48.3325
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-bff45650e970",
-      "properties": {
-        "id": "rss-bff45650e970",
-        "theater": "americas",
-        "title": "Trump says more strikes on Cuba are possible as Cuban officials acknowledge producing military drones",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-02T00:13:19Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from NBC 6 South Florida matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "NBC 6 South Florida",
-            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSWFaSm16d0NoRHJnNDVaeGFhODYwU0Nsbjd6cmhwWkkzdUtNTlhHbGtKZE5ZUk9XQkdMdndSb21LOGVQdXhvMXQxNldxRWZpWFB3VUJXVUZMNjlqVmFpb2J1U1lzMV83aU5naERRR0xWQ2dSRXFIbjJKTEkzRjZ2WmpYMnpKc0xYejF5MzJmYzNleHg2cml1d2VVMmpXUkVrcURhWDNB0gGuAUFVX3lxTE1tVUhPSGpDSkdmTTQyWmF2RURnSXNfUDEybU5aRVJRaU91MGdVY3hvR0gzYmRLLVJWeVhJMEhzR21tWDJlWmxtbjcwb0ZPZjhOWldScTRDSzJ2RmZJWjk1MzlJTFNjcHFRQmQ3ZnhCMUhSMlBuc2ttNThWaGt1T1FuMDkyTFJqWnBHY3VnWTJLbGlrTko1SldIVDcwZEEyOWY3V0lsVDF5azQ2ZkJZUQ?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.4328,
-          23.0511
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-24541870576a",
-      "properties": {
-        "id": "rss-24541870576a",
-        "theater": "americas",
-        "title": "Cuba confirms drone production at strike site",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-02T00:13:19Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from NBC 6 South Florida matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "NBC 6 South Florida",
-            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZGZtRmNYMUJTanFiTEdjVzc5THJybzc5QWk4TUMtRFFFUW5mcUhrWDNBdEg3dG4tVW9WWm92SjBIMlZyM1dxVW1VQUFHQlh6MVRmdHVZaGQzZDFYQ2VNcXJ0eERYVWV2aUtWRDUxMjlWTVBsYjdYZGJYVE8yY00zc0ZjelA0bVdIUVZTYVloYjROMkxaUTRwWHYzcVfSAaQBQVVfeXFMTjBjX2JhaDJYNHhPZXhiRjZDT3B0N25yUWx4elp1Sm15N3JlcXM5Wmc1QlZpcHN1WjA0OXgtRWNkTnhlU0pEazdsMVlaQk1UdmhQLXJEdzByZUs1bHE5anpPdWdlNkpkSDFkWW9Ka2NuaHgyREZYZml2bkphMnlZUVF1WThhMDY0cmhGTFNDSDBza1VwS2VVTDd4eUtNNEg0NlpZV1k?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.4826,
-          23.0738
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-a95cdaaa44b6",
-      "properties": {
-        "id": "rss-a95cdaaa44b6",
-        "theater": "americas",
-        "title": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-02T00:03:19Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from WSJ matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "WSJ",
-            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZkZ1VTBVQzBUcnJ1bUE5OVZkR3IzSmpPbXozWmZFdlg1STFJaWozMFRMR1NTOXNJNXk2LTliT0hDSWdXR0hUTk5VeVpTWEliQXZROWIyLVZjdVctSEJHN1M4S0tac09kbnE4cWtsM0dJRGE2T1Q1TFJxaXRGMC1fMUJ5VE13MmRZbEV3azRFMjRBOVNDM1k5VGQ1XzQtVWtKRHZPRWNRN3BfZXFKcVBJ?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.3795,
-          23.1698
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-11e837f2aa12",
-      "properties": {
-        "id": "rss-11e837f2aa12",
-        "theater": "ukraine",
-        "title": "Authorities issue, then lift missile alerts in Kyiv after New Year ceasefire expires - 95.7 KELO-FM",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T23:58:23Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Kyiv, Ukraine",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from 95.7 KELO-FM matched to Kyiv, Ukraine. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "95.7 KELO-FM",
-            "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOazJLMEtobW1xTkxRc3d2MVpOTi1SNXU0TWItb29CQ2JDcm5wWEs0OUg0dDYtYnQ1N2V1QjRqTlR0UGFrZXNXQzU4aGc4RlFhWHRQeEl5a1EybmE2enRkbGMwemgzcVh2S2Vjd29kZ2pjeXZqWnJKVnNNa3hjdUhFd2tFT0MyRnBNMjhtZ3ZYTzdWelFVYUVJMFBBaENITkFKVlkxenpjVmpNenhPbE9RRXp2cUo?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.5939,
-          50.5101
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-10008eb7f3c5",
-      "properties": {
-        "id": "rss-10008eb7f3c5",
-        "theater": "ukraine",
-        "title": "Missile alerts issued across Ukraine after New Year ceasefire ends",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T23:44:39Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Ukraine (National)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Al Jazeera matched to Ukraine (National). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Al Jazeera",
-            "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlptQlNVZFZMQWg2YUV6VEh2TGlISmcxTm0xdjZuZHkwdG5sQTRCb2pLVFBXa2JTSUJKci1FemdxWnZJQ18wSHlZNUtfVmlJdjU0d0hfN1JDWnJta0J2NTN4cmRieXRoS0JJeC1CcFhLeC1ESV9iQnIyMUpoY2E0WUt3RWdVSTJMUUFleE1LSzdEVjJEQVdpT002aDFQOV9pcGJ6eTVNWjRZUdIBrwFBVV95cUxQWFJZRHVaZkNlbk1jRHllXzF4M3ZlMUFWdjRkS3Z4X3ByQmZDb1poY0tDQm5TTUhvSHNBMS1odFh5Z083MDhvUFNDbnI0TEd0cnJkWUlwRHFRRk9vN3RPNjhhamVJMmtGY2ZUSmR5d2NjbHkzOEE4eXhuaEZQd2g3VVdxbWYyeUZDMzdmckJ3MjdGbzVjTng5WXllcVZUZXFXUUtscmtRTnN4cnN1ODNF?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.253,
-          48.3553
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-070ca5addec1",
-      "properties": {
-        "id": "rss-070ca5addec1",
-        "theater": "americas",
-        "title": "Emergency Cuba Forum: U.S. Attack on Cuba | IBW21/PAUD",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T23:42:58Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Institute of the Black World 21st Century matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Institute of the Black World 21st Century",
-            "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aTjBlMWRQNU96ZV9QZkpQUjFwTXFBY0J2Y041Tlo2UFM2ZkNCSU1aZUR4U2V1OG0wRnFlc016Nmdieks5eDZISDd2WUJUdUE3N2JyVnE4dlpJRmZKai1SYWJiZ1NwUGFuZ0RaR2xiWm9XVXhY?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.4482,
-          23.1962
         ]
       }
     },
@@ -1140,426 +1595,6 @@
         "coordinates": [
           51.389,
           35.6892
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-8986e5b49aeb",
-      "properties": {
-        "id": "rss-8986e5b49aeb",
-        "theater": "americas",
-        "title": "Congress briefed about US attack on Cuba",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T22:14:32Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from WPLG Local 10 matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "WPLG Local 10",
-            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaU5kVk9CemtVRjNPYVFLaGhmREJjY3JPc1FOUGY1S0owd3l0UE5rQXVSLUo1OXJaRVVaQXh1LUt3VWJ6YTc3cnhJZWw5WWdreE1qNUVISUlqTHNtWkttRzM5UmxCcVdHUnRiblgyMlRLRDE3T0NfbDYzS2VnVEFCM01DVWZmd3hNZVhEQVBvR25yX2d4VXdmag?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.4375,
-          23.1443
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-e2faa93a04be",
-      "properties": {
-        "id": "rss-e2faa93a04be",
-        "theater": "americas",
-        "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T22:12:26Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Reuters matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.3606,
-          23.0156
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-3ee901f01347",
-      "properties": {
-        "id": "rss-3ee901f01347",
-        "theater": "americas",
-        "title": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T22:11:43Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from The Washington Post matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "The Washington Post",
-            "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3dvdVZJLUNvdEhkZ3NBYllna01jenA5T3gwRlRHRXNRY3U2OFlGWTF2SlRUX2dpWTBVb1NJeWhYazVSUXM2My1ocUdDSXY1Vk1iVTNEZmtXVllVaE1CSE9uUG5Fa3dIWjBVTEZSVGcteXdhTlllNk9ERm5QcDRId3B5RWNmdkdralVEU2pPTGNEY21rWEpSb01fMlg0T3RMQ0N1V1ByamJkeVd2X25sMW5BelNwd1NrZkxycjNHVGM4bW5MT3c?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.4473,
-          23.1269
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-074319c7f855",
-      "properties": {
-        "id": "rss-074319c7f855",
-        "theater": "americas",
-        "title": "U.S. intelligence finds no evidence Cuba planned an imminent attack",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T22:07:14Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Ticker News matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Ticker News",
-            "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNUmlaOHpRTWxhNEFWRFJWSFFiSFEteXRWOXJQY251MHFpX1VLYWpTZ2FrSXAyQi10REE1a0Q5ZWh1LTVFRWdHSkd3MVpiVDVKYUhuYUZyRDd0Z2U3MFRnLWVhNlQ3MU1UTl93azlRa25CWWhoNjI4bHI4YVZFSjRNWnFCV3NwanREbXBPRDJHRGlxVW8?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.2885,
-          23.1986
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-4ec96b4e56cc",
-      "properties": {
-        "id": "rss-4ec96b4e56cc",
-        "theater": "ukraine",
-        "title": "Missile alerts across Ukraine minutes after U.S.-brokered New Year ceasefire ends",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T22:03:58Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Ukraine (National)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from NBC News matched to Ukraine (National). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "NBC News",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaGhxaTRwakZOMHQ2ZTViVGRfY1NDc1RuSUVWVHNfb0N1SDZaLXBRNG5SUFVFMjFnYXBZX1pJZVY0alluM295RnNmVWNYRjRhaFY4OFI1c1hDWThySEpMWGRpdmpmQUctUWIzTDdYQlVrTlFxeVBSVWtPY3RXc2VGYXB6V2U0bGZOVUV3OTI3eUVYOGxWZFE?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.208,
-          48.2985
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-15b5b6c0b2a8",
-      "properties": {
-        "id": "rss-15b5b6c0b2a8",
-        "theater": "ukraine",
-        "title": "Russia, Ukraine accuse each other of violations as fragile New Year ceasefire ends",
-        "category": "diplomatic",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T21:59:01Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Ukraine (National)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from France 24 matched to Ukraine (National). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "France 24",
-            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeHVhNU1KaktDMEFIbmYxZEZ2cHBqRzJWUmFsMnRkUTQ2RHhrUllOT01odjRKbS1adERtRDFWT2NCR2N1LVNkWG02bWhnaFFPaW9xN3hhSFdDQ0JCVW1mVE42X05BVTJyZHlVcGRhLUJqdnpkdGQ4dEFDaDZOQUNoVGpJR05JMWI1LW1jeGowbml1VmdTd1ZCMjdwVXd2NUg3NDJLYWRCMndjWUtFZ2xJQTNRWU5BZGQyUHk0?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.2051,
-          48.2761
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-85abdaa4499e",
-      "properties": {
-        "id": "rss-85abdaa4499e",
-        "theater": "americas",
-        "title": "Americans seek opportunities in a free Cuba after US attack",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T21:58:00Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Durham Herald Sun matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Durham Herald Sun",
-            "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HbVZwMjhxc1pKMTRoTkJlVkdLX3VWRXJKZ3RKMm9tbk82cGVIdzF5Tmw3QVZ6ZDkySmI0ako1TW9rTVRzVl8tTWJhV2hXNHFuWmlkcW9ZT3k1QllidWZ1QkF1QWhMbDdwd1d3M1ZB?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.3558,
-          23.2181
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-73aca15b2411",
-      "properties": {
-        "id": "rss-73aca15b2411",
-        "theater": "americas",
-        "title": "Trump Moving Equipment for Potential Second Cuba Strike",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T21:52:00Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Mediaite matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Mediaite",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzdEZWxwbDR1d1NaUXRiZlNpMXZmenR2ekhuZ1VpNjhiY0R3VXBhQW9DVkFGaVpSNFhVZGxMSVFtQlZTTC1aWnd1MHJwVnUzWGY4U090T3A0ZDdYdm0tczlkZ1RPMHJnS3F1SWhhMmtmNDhaajh5X0xwZ2ZNbVBRVFRlWjFsdzdQancwZXBOTWJEdG5xRFR0UW9GdS15ZjVBbGRnSGZSSnhsczZqVE93cldYeGltOHhIcmZ0MlV0NU5qY3YxaWpr?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.2545,
-          23.0845
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-c1b5f842a064",
-      "properties": {
-        "id": "rss-c1b5f842a064",
-        "theater": "ukraine",
-        "title": "Russian attacks killed six in Ukraine during new year ceasefire, Kyiv says",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T21:47:59Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Kyiv, Ukraine",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from BBC matched to Kyiv, Ukraine. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "BBC",
-            "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BeU5LZU1lRk5MdHQyaHZnZ3RFamRwQzNWTTNYQmpHTlVjdVRZM0stWk5vcGNmWmNGUDZ5S3VONXlWUWZkTkpVQ0RZckk3NEpGZ0VLTTctTy1pR1k?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          30.4407,
-          50.4339
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-71677b40cb22",
-      "properties": {
-        "id": "rss-71677b40cb22",
-        "theater": "ukraine",
-        "title": "EA-Frontline VideoCast: Russia’s Last Chance to Break Ukraine?",
-        "category": "posture",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T20:50:21Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Ukraine (National)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from EA WorldView matched to Ukraine (National). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "EA WorldView",
-            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9Gc0lxc1R6VVhjd3k0Z2RHenZyRmlYQno1UU13QlRESGN4eFpjUm9wUy1HZ1NXaFhIc3JDbVJERjcwNlNzVkVDYVF5cmJqZVlWU2tWOXR4elVGTlFfOEZFS2tGTVVhczR0cENkY3A4TWQtc3hidzM0?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.1828,
-          48.4983
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-3261f519bdc5",
-      "properties": {
-        "id": "rss-3261f519bdc5",
-        "theater": "ukraine",
-        "title": "Russian Attacks Killed Six Civilians During New Year Ceasefire, Ukraine’s General Staff Says: 29 outlets compared",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T20:32:02Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Ukraine (National)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from NewsCord matched to Ukraine (National). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "NewsCord",
-            "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPSl82dDQwUG9IdGtuV1psWWRmb3Rqbkl5RFZRTmhDYzRrMXhYWUlnUmQzaTQwZGFUbzlWRDNEVkMtRngtdHZEN2JTNTcyZTdaRHk1b0drUkxMSmdTclhuTk1kMWFEenhBZXhMV0ZtU3lVeUhBYnVnd3dsUEUxU0ZndkxhS0ZWX0Z3SmxzeG1VZVNtSEF3MVk4WnNFZEpkNkVxd3Z0MEpoUHZLU0NEQ2RPN2t4cXV2YllqZXl2cy1JZmozQTdJdUFFRjhTQk9oVGlLWWVKOUpUckRVUzhTenFVV2hPMnh2ZzU4?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.2248,
-          48.4201
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-562dd1fe78bc",
-      "properties": {
-        "id": "rss-562dd1fe78bc",
-        "theater": "ukraine",
-        "title": "Exclusive: How much Russia’s mass missile attacks cost and whether Ukraine can disrupt ballistic missile production",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T20:04:00Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Ukraine (National)",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from The New Voice of Ukraine matched to Ukraine (National). Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "The New Voice of Ukraine",
-            "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUzRjVDZubXhQY2xlY1ZQajJiNmpGc3hfakJCODByYkFXSnh2M3FBNzAwX2plX3FWdDFxOU1HdV9OMkd3V1VHX0ZmMC1Nd1FIY2lwQXdBcWE3WE5BS3MzUXlOQk9wN1lkcjB1eEhTZ2pPNy1zZXRBVHlLNWx3M0dxb0hlVGNCM0NBU19tdk9fMm5oZWsyUEYwb0JTYnNmNlBzSUFSZHFSUlFHRlRVWmg3bGhR?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          31.0585,
-          48.3203
         ]
       }
     },
