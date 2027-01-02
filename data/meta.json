@@ -1,23 +1,25 @@
 {
   "project": "Global Conflict & OSINT Map",
-  "last_refresh_utc": "2027-01-01T22:31:21Z",
-  "curated_updated_utc": "2026-12-31T03:55:00Z",
+  "last_refresh_utc": "2027-01-02T00:03:23Z",
+  "curated_updated_utc": "2027-01-02T00:05:00Z",
   "refresh_interval_minutes": 30,
   "counts": {
-    "total_map_features": 64,
-    "curated_features": 19,
-    "automated_features": 45,
+    "total_map_features": 65,
+    "curated_features": 22,
+    "automated_features": 43,
     "live_wire_items": 80,
-    "military_aircraft": 16,
+    "military_aircraft": 25,
     "faa_tfrs": 45,
     "gpsjam_hexes": 550,
-    "seismic_events": 46,
-    "ioda_degraded": [],
+    "seismic_events": 43,
+    "ioda_degraded": [
+      "IR"
+    ],
     "by_theater": {
-      "americas": 38,
+      "mideast": 21,
+      "ukraine": 17,
+      "americas": 17,
       "africa": 7,
-      "mideast": 10,
-      "ukraine": 6,
       "asia": 3
     }
   },
@@ -25,16 +27,16 @@
     "gdelt_doc": {
       "status": "error",
       "count": 0,
-      "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+      "error": "HTTP Error 429: Too Many Requests"
     },
     "global_rss": {
       "status": "ok",
-      "count": 47,
+      "count": 87,
       "error": null
     },
     "adsb_mil": {
       "status": "ok",
-      "count": 16,
+      "count": 25,
       "error": null
     },
     "faa_tfr": {
@@ -55,7 +57,7 @@
     },
     "usgs_seismic": {
       "status": "ok",
-      "count": 46,
+      "count": 43,
       "error": null
     }
   }
