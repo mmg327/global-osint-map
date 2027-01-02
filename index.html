@@ -34,7 +34,7 @@
     crossorigin="anonymous"
   ></script>
 
-  <link rel="stylesheet" href="./styles.css?v=1" />
+  <link rel="stylesheet" href="./styles.css?v=3" />
 </head>
 <body data-theme="dark">
   <!-- Edge-to-Edge MapLibre Canvas -->
@@ -58,14 +58,21 @@
           </svg>
         </button>
         <div class="brand-copy">
-          <h1>Global Conflict Map</h1>
+          <h1><span class="lbl-full">Global Conflict Map</span><span class="lbl-short">Conflicts</span></h1>
           <span class="brand-meta" id="top-updated-meta">Syncing…</span>
         </div>
-        <button type="button" class="circle-btn" id="btn-refresh" title="Refresh latest data" aria-label="Refresh latest data">
-          <svg class="refresh-icon" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <button
+          type="button"
+          class="sync-btn"
+          id="btn-refresh"
+          title="Sync live breaking news, military flights, IODA &amp; seismic feeds"
+          aria-label="Sync live feeds"
+        >
+          <svg class="refresh-icon" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M21 12a9 9 0 1 1-2.64-6.36" />
             <polyline points="21 3 21 9 15 9" />
           </svg>
+          <span id="sync-btn-label">Sync</span>
         </button>
       </div>
 
@@ -130,7 +137,7 @@
       </div>
       <div class="summary-footnote">
         <span>Updated <strong id="stat-updated">—</strong></span>
-        <span>30m auto-refresh</span>
+        <span id="tz-label">Local time</span>
       </div>
     </section>
 
@@ -397,6 +404,6 @@
     <div class="coord-readout" id="coord-readout">25.0000°N, 22.0000°E</div>
   </footer>
 
-  <script src="./app.js?v=1"></script>
+  <script src="./app.js?v=3"></script>
 </body>
 </html>

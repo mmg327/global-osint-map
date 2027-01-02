@@ -302,14 +302,61 @@
       .replace(/'/g, '&#39;');
   }
 
+  function getUserTzAbbr() {
+    try {
+      const parts = new Intl.DateTimeFormat(undefined, { timeZoneName: 'short' }).formatToParts(new Date());
+      const tz = parts.find((p) => p.type === 'timeZoneName')?.value;
+      return tz || 'Local';
+    } catch {
+      return 'Local';
+    }
+  }
+
   function formatUtcShort(iso) {
     if (!iso) return '—';
     const d = new Date(iso);
     if (Number.isNaN(d.getTime())) return iso;
-    const months = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-    const hh = String(d.getUTCHours()).padStart(2, '0');
-    const mm = String(d.getUTCMinutes()).padStart(2, '0');
-    return `${months[d.getUTCMonth()]} ${d.getUTCDate()}, ${hh}:${mm}Z`;
+    try {
+      return new Intl.DateTimeFormat(undefined, {
+        month: 'short',
+        day: 'numeric',
+        hour: 'numeric',
+        minute: '2-digit',
+      }).format(d);
+    } catch {
+      return d.toLocaleString();
+    }
+  }
+
+  function formatLocalWithTz(iso) {
+    if (!iso) return '—';
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return iso;
+    try {
+      return new Intl.DateTimeFormat(undefined, {
+        month: 'short',
+        day: 'numeric',
+        hour: 'numeric',
+        minute: '2-digit',
+        timeZoneName: 'short',
+      }).format(d);
+    } catch {
+      return d.toLocaleString();
+    }
+  }
+
+  function formatLocalTimeOnly(iso) {
+    if (!iso) return '—';
+    const d = new Date(iso);
+    if (Number.isNaN(d.getTime())) return iso;
+    try {
+      return new Intl.DateTimeFormat(undefined, {
+        hour: 'numeric',
+        minute: '2-digit',
+      }).format(d);
+    } catch {
+      return formatUtcShort(iso);
+    }
   }
 
   function formatCoord(lon, lat) {
@@ -332,14 +379,315 @@
     return p;
   }
 
-  async function fetchJsonSafe(url, fallback) {
+  async function fetchWithTimeout(url, timeoutMs = 9500) {
+    const ctrl = new AbortController();
+    const timer = setTimeout(() => ctrl.abort(), timeoutMs);
     try {
-      const res = await fetch(url);
+      return await fetch(url, { signal: ctrl.signal });
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  async function fetchJsonSafe(url, fallback, timeoutMs = 9500) {
+    try {
+      const res = await fetchWithTimeout(url, timeoutMs);
       if (!res.ok) return fallback;
       return await res.json();
     } catch {
       return fallback;
     }
+  }
+
+  // Compact client-side conflict gazetteer for live browser Sync RSS geolocation
+  const CLIENT_GAZETTEER = [
+    { name: 'Mashhad, Iran', theater: 'mideast', coords: [59.6067, 36.2972], re: /\bmashhad\b/i },
+    { name: 'Isfahan / Natanz, Iran', theater: 'mideast', coords: [51.6660, 32.6546], re: /\b(isfahan|esfahan|natanz)\b/i },
+    { name: 'Qom / Fordow, Iran', theater: 'mideast', coords: [50.8764, 34.6416], re: /\b(fordow|qom)\b/i },
+    { name: 'Qazvin / Karaj, Iran', theater: 'mideast', coords: [50.0041, 36.2688], re: /\b(qazvin|karaj)\b/i },
+    { name: 'Marivan / Ilam, Iran', theater: 'mideast', coords: [46.4227, 33.6374], re: /\b(marivan|ilam|kermanshah)\b/i },
+    { name: 'Tabriz, Iran', theater: 'mideast', coords: [46.2919, 38.0962], re: /\btabriz\b/i },
+    { name: 'Shiraz / Bushehr, Iran', theater: 'mideast', coords: [52.5311, 29.5918], re: /\b(shiraz|bushehr)\b/i },
+    { name: 'Tehran, Iran', theater: 'mideast', coords: [51.3890, 35.6892], re: /\b(tehran|iran|iranian|irgc)\b/i },
+    { name: 'Strait of Hormuz / Persian Gulf', theater: 'mideast', coords: [56.25, 26.5667], re: /\b(hormuz|persian gulf|bandar abbas)\b/i },
+    { name: 'Gaza Strip', theater: 'mideast', coords: [34.4668, 31.5017], re: /\b(gaza|rafah|khan younis)\b/i },
+    { name: 'Jerusalem / Israel', theater: 'mideast', coords: [35.2137, 31.7683], re: /\b(israel|israeli|tel aviv|jerusalem|haifa|west bank)\b/i },
+    { name: 'Beirut / Southern Lebanon', theater: 'mideast', coords: [35.5018, 33.8938], re: /\b(lebanon|beirut|hezbollah)\b/i },
+    { name: 'Damascus / Syria', theater: 'mideast', coords: [36.2765, 33.5138], re: /\b(syria|damascus|aleppo)\b/i },
+    { name: 'Baghdad / Iraq', theater: 'mideast', coords: [44.3661, 33.3152], re: /\b(iraq|baghdad|erbil)\b/i },
+    { name: "Sana'a / Red Sea, Yemen", theater: 'mideast', coords: [44.1910, 15.3694], re: /\b(yemen|houthi|red sea|hudaydah|sanaa)\b/i },
+    { name: 'Havana, Cuba', theater: 'americas', coords: [-82.3418, 23.1489], re: /\b(cuba|cuban|havana|casablanca)\b/i },
+    { name: 'Port-au-Prince, Haiti', theater: 'americas', coords: [-72.3074, 18.5944], re: /\b(haiti|port-au-prince)\b/i },
+    { name: 'Kyiv, Ukraine', theater: 'ukraine', coords: [30.5234, 50.4501], re: /\b(kyiv|kiev)\b/i },
+    { name: 'Kharkiv / Donetsk, Ukraine', theater: 'ukraine', coords: [36.8, 49.2], re: /\b(kharkiv|donetsk|pokrovsk|slovyansk|donbas|sumy|zaporizh)\b/i },
+    { name: 'Odesa / Crimea', theater: 'ukraine', coords: [32.1, 45.5], re: /\b(odesa|odessa|crimea|sevastopol|black sea)\b/i },
+    { name: 'Ukraine', theater: 'ukraine', coords: [31.1656, 48.3794], re: /\b(ukraine|ukrainian|russia|russian)\b/i },
+    { name: 'Darfur / Khartoum, Sudan', theater: 'africa', coords: [32.5599, 15.5007], re: /\b(sudan|khartoum|darfur|rsf|gallabat)\b/i },
+    { name: 'Goma / Eastern DR Congo', theater: 'africa', coords: [29.2285, -1.6585], re: /\b(congo|drc|goma|m23|kivu)\b/i },
+    { name: 'Central Sahel', theater: 'africa', coords: [-1.5, 14.5], re: /\b(sahel|mali|burkina faso|niger|nigeria|somalia)\b/i },
+    { name: 'Rakhine / Myanmar', theater: 'asia', coords: [93.8, 20.8], re: /\b(myanmar|burma|rakhine|arakan)\b/i },
+    { name: 'Afghanistan / Pakistan Border', theater: 'asia', coords: [70.9, 34.1], re: /\b(afghanistan|kabul|pakistan|khyber)\b/i },
+    { name: 'Taiwan Strait / South China Sea', theater: 'asia', coords: [119.5, 24.2], re: /\b(taiwan|south china sea|north korea)\b/i },
+  ];
+
+  const CLIENT_CONFLICT_RE = /\b(war|conflict|strike|strikes|airstrike|airstrikes|missile|missiles|drone|drones|explosion|explosions|blast|blasts|attack|attacked|military|siren|sirens|retaliat|fighting|clashes|offensive|shelling|bomb|bombing|warship|ceasefire|notam|airspace)\b/i;
+
+  function clientClassify(title) {
+    if (/\b(notam|airspace|siren|flight|aviation)\b/i.test(title) && !/\b(airstrike|explosion|killed)\b/i.test(title)) return 'airspace';
+    if (/\b(warship|navy|naval|hormuz|red sea|tanker)\b/i.test(title) && !/\b(airstrike|explosion|killed)\b/i.test(title)) return 'naval';
+    if (/\b(ceasefire|diplomat|embassy|un security council|peace talks)\b/i.test(title) && !/\b(strike|explosion|missile)\b/i.test(title)) return 'diplomatic';
+    if (/\b(strike|airstrike|missile|drone|explosion|blast|attack|bomb|fighting|clash|killed|shelling|retaliat)\b/i.test(title)) return 'strike';
+    return 'posture';
+  }
+
+  function clientHashOffset(coords, seed) {
+    let h = 0;
+    for (let i = 0; i < seed.length; i++) h = ((h << 5) - h + seed.charCodeAt(i)) | 0;
+    const angle = (Math.abs(h) % 360) * (Math.PI / 180);
+    const ring = 0.4 + ((Math.abs(h >> 8) % 100) / 160);
+    return [
+      Number((coords[0] + Math.cos(angle) * 0.14 * ring).toFixed(4)),
+      Number((coords[1] + Math.sin(angle) * 0.14 * ring * 0.85).toFixed(4)),
+    ];
+  }
+
+  async function pullLiveBrowserFeeds() {
+    const nowIso = new Date().toISOString();
+    const proxy = (u) => `https://api.allorigins.win/raw?url=${encodeURIComponent(u)}`;
+    const liveRssUrls = [
+      {
+        label: 'Live Google News',
+        url: 'https://news.google.com/rss/search?q=(Iran+OR+Tehran+OR+Mashhad+OR+Israel+OR+Ukraine+OR+Sudan+OR+Myanmar+OR+Cuba)+(strike+OR+airstrike+OR+missile+OR+explosion+OR+attack)+when:1d&hl=en-US&gl=US&ceid=US:en',
+      },
+      { label: 'Al Jazeera Live', url: 'https://www.aljazeera.com/xml/rss/all.xml' },
+    ];
+
+    const nowSec = Math.floor(Date.now() / 1000);
+    const fromSec = nowSec - 48 * 3600;
+    const selCC = state.iodaSelectedCode || 'IR';
+    const weekAgo = new Date(Date.now() - 7 * 86400 * 1000).toISOString().slice(0, 10);
+
+    let liveUpdatedAny = false;
+
+    const tasks = [
+      // 1. Live Breaking Conflict News RSS via CORS proxy
+      (async () => {
+        const freshItems = [];
+        for (const src of liveRssUrls) {
+          try {
+            const res = await fetchWithTimeout(proxy(src.url), 9000);
+            if (!res.ok) continue;
+            const xml = await res.text();
+            const doc = new DOMParser().parseFromString(xml, 'text/xml');
+            const nodes = Array.from(doc.querySelectorAll('item')).slice(0, 35);
+            for (const node of nodes) {
+              const rawTitle = (node.querySelector('title')?.textContent || '').trim();
+              const link = (node.querySelector('link')?.textContent || '').trim();
+              const pubRaw = node.querySelector('pubDate')?.textContent || '';
+              const sourceEl = node.querySelector('source')?.textContent?.trim();
+              if (!rawTitle || !link) continue;
+              const title = src.label.includes('Google')
+                ? rawTitle.replace(/\s+-\s+[^-]+$/, '').trim() || rawTitle
+                : rawTitle;
+              if (!CLIENT_CONFLICT_RE.test(title)) continue;
+              const loc = CLIENT_GAZETTEER.find((g) => g.re.test(title));
+              if (!loc) continue;
+              const dt = new Date(pubRaw);
+              const ts = Number.isNaN(dt.getTime()) ? nowIso : dt.toISOString();
+              freshItems.push({
+                id: `live-${Math.abs(title.split('').reduce((a, c) => ((a << 5) - a + c.charCodeAt(0)) | 0, 0)).toString(36)}`,
+                title,
+                url: link,
+                source: sourceEl || src.label,
+                feed: `${src.label} (Browser Sync)`,
+                timestamp_utc: ts,
+                category: clientClassify(title),
+                location_name: loc.name,
+                coordinates: loc.coords,
+                theater: loc.theater,
+              });
+            }
+          } catch {
+            // Silently ignore individual RSS timeout
+          }
+        }
+        if (freshItems.length && state.feedData && state.eventsData) {
+          liveUpdatedAny = true;
+          const byKey = new Map();
+          for (const it of [...(state.feedData.items || []), ...freshItems]) {
+            const k = (it.title || '').toLowerCase().replace(/[^a-z0-9]+/g, '').slice(0, 72);
+            if (!k) continue;
+            const prev = byKey.get(k);
+            if (!prev || (it.timestamp_utc || '') > (prev.timestamp_utc || '')) byKey.set(k, it);
+          }
+          state.feedData.items = Array.from(byKey.values())
+            .sort((a, b) => (b.timestamp_utc || '').localeCompare(a.timestamp_utc || ''))
+            .slice(0, 90);
+          state.feedData.count = state.feedData.items.length;
+
+          // Merge brand-new geolocated live pins into eventsData
+          const existingKeys = new Set(
+            (state.eventsData.features || []).map((f) =>
+              (f.properties?.title || '').toLowerCase().replace(/[^a-z0-9]+/g, '').slice(0, 60)
+            )
+          );
+          let added = 0;
+          for (const it of freshItems) {
+            if (added >= 15) break;
+            const dk = it.title.toLowerCase().replace(/[^a-z0-9]+/g, '').slice(0, 60);
+            if (existingKeys.has(dk)) continue;
+            existingKeys.add(dk);
+            state.eventsData.features.unshift({
+              type: 'Feature',
+              id: it.id,
+              properties: {
+                id: it.id,
+                theater: it.theater,
+                title: it.title,
+                category: it.category,
+                verification: 'automated_osint',
+                is_curated: false,
+                timestamp_utc: it.timestamp_utc,
+                local_time_note: 'Live browser sync dispatch',
+                location_name: it.location_name,
+                summary: `Live news dispatch from ${it.source} matched to ${it.location_name}. Verify independently via the linked primary source.`,
+                counter_claim: 'Live browser-synced dispatch — independent geolocation pending.',
+                sources: [{ name: it.source, url: it.url }],
+              },
+              geometry: { type: 'Point', coordinates: clientHashOffset(it.coordinates, it.id) },
+            });
+            added++;
+          }
+          if (state.metaData?.counts) {
+            state.metaData.counts.live_wire_items = state.feedData.items.length;
+          }
+        }
+      })(),
+
+      // 2. Live Global Military ADS-B via CORS proxy
+      (async () => {
+        const d = await fetchJsonSafe(proxy('https://opendata.adsb.fi/api/v2/mil'), null, 9500);
+        if (!d || !Array.isArray(d.ac)) return;
+        const feats = [];
+        for (const ac of d.ac) {
+          if (ac.lat == null || ac.lon == null) continue;
+          const hex = String(ac.hex || '').trim().toLowerCase();
+          const callsign = String(ac.flight || '').trim() || String(ac.r || '').trim() || hex.toUpperCase();
+          const altDisp =
+            ac.alt_baro === 'ground'
+              ? 'Ground'
+              : typeof ac.alt_baro === 'number'
+                ? `${Math.round(ac.alt_baro).toLocaleString()} ft`
+                : 'Unknown';
+          feats.push({
+            type: 'Feature',
+            id: `adsb-${hex || callsign}`,
+            properties: {
+              id: `adsb-${hex || callsign}`,
+              hex,
+              callsign,
+              aircraft_type: String(ac.t || 'MIL').trim(),
+              description: String(ac.desc || 'Military / State Aircraft').trim(),
+              registration: String(ac.r || '').trim(),
+              altitude_display: altDisp,
+              groundspeed_kt: typeof ac.gs === 'number' ? Number(ac.gs.toFixed(1)) : null,
+              track: typeof ac.track === 'number' ? Number(ac.track.toFixed(1)) : 0,
+              squawk: String(ac.squawk || ''),
+              timestamp_utc: nowIso,
+              tracking_url: hex ? `https://globe.adsb.fi/?icao=${hex}` : 'https://globe.adsb.fi/',
+            },
+            geometry: { type: 'Point', coordinates: [Number(ac.lon.toFixed(4)), Number(ac.lat.toFixed(4))] },
+          });
+        }
+        if (feats.length) {
+          state.aircraftData = { type: 'FeatureCollection', generated_utc: nowIso, features: feats };
+          liveUpdatedAny = true;
+        }
+      })(),
+
+      // 3. Direct CORS Georgia Tech IODA for currently selected country + global alerts
+      (async () => {
+        const [sigRes, alRes] = await Promise.all([
+          fetchJsonSafe(`https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/country/${selCC}?from=${fromSec}&until=${nowSec}`, null, 9000),
+          fetchJsonSafe(`https://api.ioda.inetintel.cc.gatech.edu/v2/outages/alerts?entityType=country&from=${fromSec}&until=${nowSec}`, null, 9000),
+        ]);
+        if (!sigRes || !state.iodaData?.countries) return;
+        const series = (sigRes.data && sigRes.data[0]) || [];
+        const byDs = Object.fromEntries(series.filter((s) => s.datasource).map((s) => [s.datasource, s]));
+        const extract = (name) => {
+          const s = byDs[name];
+          if (!s || !Array.isArray(s.values)) return null;
+          const nums = [];
+          s.values.forEach((v, i) => {
+            if (typeof v === 'number' && !Number.isNaN(v)) nums.push({ ts: (s.from || fromSec) + i * (s.step || 300), v });
+          });
+          if (!nums.length) return null;
+          const step = Math.max(1, Math.floor(nums.length / 36));
+          const pts = nums.filter((_, idx) => idx % step === 0).slice(-36);
+          const sorted = pts.map((p) => p.v).slice().sort((a, b) => a - b);
+          const med = sorted[Math.floor(sorted.length / 2)] || 0;
+          const latest = pts[pts.length - 1].v;
+          const delta = med > 0 ? Number((((latest - med) / med) * 100).toFixed(1)) : 0;
+          return { latest, baseline_48h: med, delta_pct: delta, points: pts };
+        };
+        const bgp = extract('bgp');
+        const ping = extract('ping-slash24');
+        const alertsForCC = (alRes?.data || []).filter(
+          (a) => (a.entity?.code || '').toUpperCase() === selCC && (a.level === 'critical' || a.level === 'warning')
+        );
+        const target = state.iodaData.countries.find((c) => c.code === selCC);
+        if (target && (bgp || ping)) {
+          if (bgp) target.signals.bgp = bgp;
+          if (ping) target.signals.ping_slash24 = ping;
+          target.alerts_count = alertsForCC.length;
+          const bgpDrop = -(bgp?.delta_pct || 0);
+          const pingDrop = -(ping?.delta_pct || 0);
+          target.status =
+            alertsForCC.some((a) => a.level === 'critical') || bgpDrop >= 20 || pingDrop >= 25
+              ? 'outage'
+              : alertsForCC.length || bgpDrop >= 8 || pingDrop >= 12
+                ? 'degraded'
+                : 'nominal';
+          liveUpdatedAny = true;
+        }
+      })(),
+
+      // 4. Direct CORS USGS M4.8+ Global Seismic
+      (async () => {
+        const u = await fetchJsonSafe(
+          `https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime=${weekAgo}&minmagnitude=4.8&orderby=time&limit=60`,
+          null,
+          9000
+        );
+        if (!u || !Array.isArray(u.features)) return;
+        state.seismicData = {
+          type: 'FeatureCollection',
+          generated_utc: nowIso,
+          features: u.features.map((f) => ({
+            type: 'Feature',
+            id: `usgs-${f.id}`,
+            properties: {
+              id: `usgs-${f.id}`,
+              title: f.properties?.title || 'Seismic Event',
+              mag: f.properties?.mag,
+              place: f.properties?.place || 'Global',
+              depth_km: f.geometry?.coordinates?.[2] != null ? Number(f.geometry.coordinates[2].toFixed(1)) : null,
+              event_type: f.properties?.type || 'earthquake',
+              timestamp_utc: f.properties?.time ? new Date(f.properties.time).toISOString() : nowIso,
+              source_url: f.properties?.url || 'https://earthquake.usgs.gov/',
+            },
+            geometry: { type: 'Point', coordinates: [f.geometry.coordinates[0], f.geometry.coordinates[1]] },
+          })),
+        };
+        liveUpdatedAny = true;
+      })(),
+    ];
+
+    await Promise.allSettled(tasks);
+    if (liveUpdatedAny && state.metaData) {
+      state.metaData.last_refresh_utc = nowIso;
+    }
+    return liveUpdatedAny;
   }
 
   const map = new maplibregl.Map({
@@ -366,9 +714,15 @@
     renderStrikePulseMarkers();
   });
 
-  async function loadAllData(showSpin = false) {
+  async function loadAllData(pullLive = false) {
+    const btn = $('#btn-refresh');
     const icon = $('#btn-refresh .refresh-icon');
-    if (showSpin && icon) icon.classList.add('spinning');
+    const label = $('#sync-btn-label');
+    if (pullLive) {
+      if (icon) icon.classList.add('spinning');
+      if (label) label.textContent = 'Sync…';
+      if (btn) btn.classList.remove('is-live');
+    }
 
     const bust = `?t=${Date.now()}`;
     const emptyFC = { type: 'FeatureCollection', features: [] };
@@ -397,10 +751,14 @@
       state.seismicData = seismic;
       state.infraData = infra;
 
-      // Default IODA selection: first outage/degraded country, else UA
       if (!state.iodaSelectedCode && ioda?.countries?.length) {
         const flagged = ioda.countries.find((c) => c.status === 'outage' || c.status === 'degraded');
         state.iodaSelectedCode = flagged ? flagged.code : ioda.countries[0].code;
+      }
+
+      let liveOk = false;
+      if (pullLive) {
+        liveOk = await pullLiveBrowserFeeds();
       }
 
       state.timelineOrder = (state.eventsData.features || [])
@@ -408,21 +766,31 @@
         .slice()
         .sort((a, b) => (b.properties.timestamp_utc || '').localeCompare(a.properties.timestamp_utc || ''));
 
-      updateTelemetry();
+      updateTelemetry(liveOk);
       renderIodaWidget();
       renderIncidentList();
       renderTimelineList();
       renderLiveWire();
       syncMapSourcesAndLayers(true);
+
+      if (pullLive && label && btn) {
+        label.textContent = liveOk ? 'Live ✓' : 'Synced';
+        btn.classList.add('is-live');
+        setTimeout(() => {
+          label.textContent = 'Sync';
+          btn.classList.remove('is-live');
+        }, 3200);
+      }
     } catch (err) {
       console.error('Failed to load global OSINT data:', err);
       if ($('#top-updated-meta')) $('#top-updated-meta').textContent = 'Load error';
+      if (label) label.textContent = 'Sync';
     } finally {
       if (icon) icon.classList.remove('spinning');
     }
   }
 
-  function updateTelemetry() {
+  function updateTelemetry(isLiveSync = false) {
     const m = state.metaData;
     if (!m) return;
     const acCount = state.aircraftData?.features?.length ?? m.counts?.military_aircraft ?? 0;
@@ -431,14 +799,21 @@
     const seisCount = state.seismicData?.features?.length ?? m.counts?.seismic_events ?? 0;
     const infraCount = state.infraData?.features?.length ?? 24;
     const curCount = m.counts?.curated_features ?? 0;
-    const wireCount = m.counts?.live_wire_items ?? 0;
-    const updatedShort = formatUtcShort(m.last_refresh_utc);
+    const wireCount = state.feedData?.items?.length ?? m.counts?.live_wire_items ?? 0;
+    const updatedCompact = formatUtcShort(m.last_refresh_utc);
+    const updatedWithTz = formatLocalWithTz(m.last_refresh_utc);
+    const tzAbbr = getUserTzAbbr();
 
     if ($('#stat-curated')) $('#stat-curated').textContent = curCount;
     if ($('#stat-aircraft')) $('#stat-aircraft').textContent = acCount;
     if ($('#stat-wire')) $('#stat-wire').textContent = wireCount;
-    if ($('#stat-updated')) $('#stat-updated').textContent = updatedShort;
-    if ($('#top-updated-meta')) $('#top-updated-meta').textContent = updatedShort;
+    if ($('#stat-updated')) $('#stat-updated').textContent = updatedWithTz;
+    if ($('#tz-label')) $('#tz-label').textContent = isLiveSync ? `Live sync · ${tzAbbr}` : `Local time (${tzAbbr})`;
+    if ($('#top-updated-meta')) {
+      $('#top-updated-meta').textContent = isLiveSync
+        ? `Live · ${formatLocalTimeOnly(m.last_refresh_utc)}`
+        : updatedCompact;
+    }
 
     if ($('#qp-aircraft-count')) $('#qp-aircraft-count').textContent = acCount;
     if ($('#count-aircraft')) $('#count-aircraft').textContent = `${acCount} live`;
@@ -813,8 +1188,8 @@
       <h2 class="insp-title">${escHtml(p.title || p.name)}</h2>
       <div class="insp-grid">
         <div class="insp-kv">
-          <span class="insp-k">Time (UTC)</span>
-          <span class="insp-v">${escHtml(p.timestamp_utc ? formatUtcShort(p.timestamp_utc) : p.effective_window || 'Active')}</span>
+          <span class="insp-k">Time (${escHtml(getUserTzAbbr())})</span>
+          <span class="insp-v">${escHtml(p.timestamp_utc ? formatLocalWithTz(p.timestamp_utc) : p.effective_window || 'Active')}</span>
         </div>
         <div class="insp-kv">
           <span class="insp-k">Coordinates</span>

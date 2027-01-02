@@ -1875,3 +1875,68 @@ body[data-theme="dark"] .maplibregl-ctrl-attrib-button {
 
 .qp-dot--gpsjam { background: #eab308; }
 .dot--auto { background: transparent; border: 1.5px dashed var(--c-auto); }
+
+/* Labeled Live Sync Pill Button */
+.sync-btn {
+  appearance: none;
+  border: 1px solid var(--border);
+  background: var(--surface-subtle);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 12px;
+  font-weight: 600;
+  height: 30px;
+  padding: 0 10px;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.sync-btn:hover {
+  background: var(--surface-hover);
+  border-color: var(--border-strong);
+}
+
+.sync-btn.is-live {
+  color: var(--c-ok);
+  border-color: rgba(16, 185, 129, 0.45);
+}
+
+@media (max-width: 780px) {
+  .brand-pill {
+    flex: 0 1 auto;
+    min-width: 0;
+    padding: 3px 4px 3px 10px;
+    gap: 6px;
+  }
+
+  .brand-copy {
+    min-width: 0;
+    overflow: hidden;
+  }
+
+  .brand-meta {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  .map-mode-group {
+    flex-shrink: 0;
+  }
+
+  .sync-btn {
+    height: 28px;
+    padding: 0 8px;
+    font-size: 11px;
+    gap: 4px;
+  }
+
+  .brand-copy h1 {
+    font-size: 12.5px;
+  }
+}
