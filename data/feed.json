@@ -1,7 +1,487 @@
 {
-  "generated_utc": "2027-01-02T00:16:38Z",
+  "generated_utc": "2027-01-02T02:58:16Z",
   "count": 80,
   "items": [
+    {
+      "id": "rss-7153f197d884",
+      "title": "Gulf leaders urged Trump not to strike Iran. Now their region faces retaliation.",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPc3l5QzZaTHdnZTVNdTkwTkxyT0JObjNQV2hXY3ByaUpxSEpNaUFZTEdoUUcwX2xPdXF1TmkwZUdpNExxRlBtYUZkR09CZVJrZEh2dF9UU3NZT0ctTmt5RlJ0ZWJZYk1Ocy1Ndm42ZXB3S20xT1JmVzFWX1Z1cl91bQ?oc=5",
+      "source": "Axios",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T02:34:36Z",
+      "category": "strike",
+      "location_name": "Tehran, Iran",
+      "coordinates": [
+        51.389,
+        35.6892
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-d34455f7f789",
+      "title": "US and Israel Strike Iran Two Days Before Democrats Take Congress",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBvX294WC0xWmVHRDAwRVRyLUo4M1ByaW54cE96ZE0weUpySExPUFI2WnNDRkVWbXVCS2VwTzlZQktTdTRrVWlxZmRyV3Y4U1pKM0VMU3ljVUkwVy1RWWhDLTRpUVYzeFk3QUlZSF9n?oc=5",
+      "source": "www.trendingtopics.eu",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T02:32:37Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-43b0741c676b",
+      "title": "Trump weighs new strikes on Iran, keeps military options open in Cuba",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNZDctNlpzZ0pfQXpiZ0RzMHlwbV9EQ0JnMlFGNXZPZDZ1akpLRzBzQXJ2UEZEb0xzMFBDNEtWcGNkQmIxbDF2RUtEZWticXNUWDFVWklBRTlEWmZWbDJzbHlLWWJISkpHUkJzY09iTGpfODJfUDRsbFEyQmpSTzEzOVJlUmE5am5QT1ZHZUg4c0l3X3Ayc1NYNVNtVEhXRjZKZkNacXFlejRyX3l1OVRj?oc=5",
+      "source": "cbs19.tv",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T02:31:29Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-a2dfa4fed91d",
+      "title": "Russia violated new year ceasefire killing six people, says Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHo2MG1QazdsWnhhbjhfU2w1LTFTNmxieGVIdjNYMTNBZEtHcTliSzJGNEpKTlFlRnNYR21ULWwyVGRLa2t0Rzk3aUtxV3AwckJlTWMzRDRIUU5IcnNYeE1VRk0yZG5ycmJxa05GUlIwSXNXUzFnMWdacTNZMDF0VmhLOGxRVmx0US1JZmdKaE44NXlDbkk4WGpEczlNcFNpY1lUc2FpemNxeWx6Tld1UGlB?oc=5",
+      "source": "The Guardian",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T02:30:00Z",
+      "category": "diplomatic",
+      "location_name": "Ukraine (National)",
+      "coordinates": [
+        31.1656,
+        48.3794
+      ],
+      "theater": "ukraine"
+    },
+    {
+      "id": "rss-c73251b92866",
+      "title": "From manicures to drone assembly, Ukrainian women take up weapons production — NYT",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYnVlYTlINVJBbHRqZTY3Vk0zVDFiRUlZZXZlQk5oU0dvZXdQeDVsNE80ck1zMGFyVy1zc3ZrN0hSdVZlSDBuc2hYVkkyVUpmb3pScEZLREJhYWNKNFJLQWVCMmVhZUdSd3c3aERmNURKSkdGcUtWMmNUdDRaMnRFbVRWQ25wRGZhVHpwNGV4M2E4eTByVGRyOU5EeGRIdXU2Tkl6Z25pVm9kRmNyN2lKOVRjeG55QkRXZmc5VjZDbThzMlZoblJJM2dB0gHGAUFVX3lxTE1obE02YzN5YUhHVlpsZzJuclVORlBqZmJjRWZmM1ZISXRlQVI2dHlKTG1ZdTRTUGRDaWNSUFkyOVcyRW5NNW5ENnNPVkY1TWJOV2pXZDhpQV9GQkZIM1I4OG9tTHk3U1o4SHA3eEdjNXc5bTRpcHlsb2RGX1BZbTBaZEVaRzRUZU1IOUhPRi05bGpGSV9VNTdaTmhOS0w2UXRwWFU1T3QxQlJmRVJQV0cyWWRVS0psQXlrLVAxV2VxdG1VOUNYZw?oc=5",
+      "source": "The New Voice of Ukraine",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T02:30:00Z",
+      "category": "strike",
+      "location_name": "Ukraine (National)",
+      "coordinates": [
+        31.1656,
+        48.3794
+      ],
+      "theater": "ukraine"
+    },
+    {
+      "id": "rss-b179d2b0f909",
+      "title": "Oil And Copper Rally On Iran Strike Fears And New US Tariffs",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSmpSZDYtajdUOUM2UC1DYjVsM0tGOUxkejRYTHVodXIyd2I0bGpwMXhjZmZKeVRLVVZvSjVBVVZId2cxNEc5ZDhaSGFtNm1rcFdzUWt6Qk55dHRSOGh3NXJKd1d1LTdMQ05LZTJDd2ZkaHpwR1J1NF9RbGVLSzhXTDE4QTJvbGRFVV8yeG53Vld4eWhnNDFVWjNnamMzbk0?oc=5",
+      "source": "InsuranceNewsNet",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T02:26:18Z",
+      "category": "strike",
+      "location_name": "Tehran, Iran",
+      "coordinates": [
+        51.389,
+        35.6892
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-6b59bb3ef1a1",
+      "title": "Iran fires missiles after new joint US-Israeli attack",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUUdwaFlyZ181TnNmRUtIekVha0RzaTRtd19yVTNnaGFQRUlQZl9pTWYtUWRENERPNDY0WFAtNU01ZkhXSzRXWFMyU3VpV2dBbTlNV0QwWHVWX3lwYjlRMU00QkRxYUxReDJNWDRjWTIxVU5zanRNeGt5aktOaTltM0twbWZmbFoxYVFPRGk0N1dOdjMyc2wxdlRhbW8wOHJj0gGmAUFVX3lxTFBaaHZhYy1McGNBcW4zcmFtMHBJei1IaFI2UUZSOFhnZjZGbFRDb0owbEdyVzNxZUxpUjRGQTdpSmEweE1aUnBMTnVYc2pjMmYtWFplNUlGN0ZDX1NkQWdMdTYyOFlZMHhHbE92VkdrblV6dkxvRGdMVnBpaUEwVWZHMzd3QlJaTEZlLVRsYzNwaTNfUGhoRjFWSGRMZFRfS0lteTZfY3c?oc=5",
+      "source": "Al Jazeera",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T02:19:24Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-76169f795f52",
+      "title": "US and Israel launch airstrikes against Iran as Trump reignites conflict",
+      "url": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
+      "source": "The Guardian",
+      "feed": "The Guardian RSS",
+      "timestamp_utc": "2027-01-02T02:14:50Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-c3343b9e0ee7",
+      "title": "New Year ceasefire ends: air raid alert in Kyiv and other regions",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaWoyQnhhOWhYcjVSMGVPcWF2UV81QS1xT0pQcGQyLVRZeXdIWG9qdEszaWR6Q21zUERWNzFoV0djTkxSVExYOFliVVNXTzRZTFdjVFVjYVlXY0U3NG8wRE5zY1RXYm1pZ0llXzlOOF9mQWFHQmdiaVZfZ2hoZkFScGp2OGxNVHA5N0U3eldxalFHZURueEtFZ2xRVnFDV2stazItam40RGtRemtsQkRUb3gzUQ?oc=5",
+      "source": "Around Prague",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T02:06:46Z",
+      "category": "diplomatic",
+      "location_name": "Kyiv, Ukraine",
+      "coordinates": [
+        30.5234,
+        50.4501
+      ],
+      "theater": "ukraine"
+    },
+    {
+      "id": "rss-8e501eed73d7",
+      "title": "Iran missile fire forces Tel Aviv residents underground - Al-Monitor",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWUF3U1RQdGlpcVNuOUZBR3NrN0FzSk8yXzRsWUlmaEpQWm1jaDBXMVVSOVItcGx6ZURtYUs4NktIVEFVTHRncFBKVTlfN3c1a0U3ei0tcTlXVy0tWG0xSDhQaElxdzJJQ1htN1Y1YUVLYlJfQ25mSUVYRThLUmdaY212bF9qMjVxaGk5Y3dfME1CVlhrWUtsM0ZocjNHNDdoVWc?oc=5",
+      "source": "Al-Monitor",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T02:06:23Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-331bfdac7959",
+      "title": "Here’s where things stand as US and Israel attack Iran and Tehran responds",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWpMUTg4UmxRMUlIMDdub0JsREJpVkNoQlRYVk1uYkM0TEtoNzVNYm5ha3ZQOFM5cnEyaXBySThkYThlZFZITFhwWkhWSFJsMjNzdUpKMWhQVDhRemxSdlIwSS1fZ3YyQmVtT1JyZ3ZyZkR4dy1BT3hzWjl1T2dwN3RUOWtySzIxdkpNZG1WSTVVdW4zMzZMemgtS1JhbFdQMDRF?oc=5",
+      "source": "AP News",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T01:48:00Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-90594f1c550d",
+      "title": "Iran Supreme Leader Mojtaba Khamenei was target of fresh US-Israel attack in Iran: Report",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPUGYzbDg4alFLOWtZOVFkQlRGVkNLMFRtNDJYZWV4YklWM25xVUhxUTI5QlNKVjBGVEYzUzR0dFJWdmVDNTlnaTU0NG9qb1JVcUNzNFhYT1o2Y2NCRzF4LVVYRGY3amVsRWRuRVZLNkh2Si1yYV94QVhaN2ZqdTBrOVUzWFFTUmNrUzdlbWlzQzFjb1pJSFFPOTh3eHJQV1BDZnRxR1dCY2JZNkhIS1F5NElaaGN3aUFyM3Y5MWJ0aERYbW91MHMwR0V30gHQAUFVX3lxTE5VU3MtX3RhOXZGMGlQLUVRYjBZLUUza3F5WnBjMXFBOEdaQkdMNF8xVDNUNDhQRGhsWGlMZ3JoRWJDTU9JVUJnYTVRSGVlRjdhazdVbENmNGhhZmIwenY3M3M0LWRYZVl4NUY0RlozMlJMdWhhcjFqZWZaRTkya1NrYzktVnJLcnJYcHExc0t6RTk4cnVWclBWZWpiM3ZjZ245dDNGaHF1SWdQRDQ0akNmc3NsNE5qVWlSOTVXOThISG1pd2FtcC0wZkpUUDBsanE?oc=5",
+      "source": "The Indian Express",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T01:47:25Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-f8f2054338e4",
+      "title": "US, Israel launch joint attack on Iran",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc1lzVHZ4UEZId1lUcmVvdjZBWkphTHl5WHB0Nk5nN09rQlQ2M2hVa3djaWNlcHdxZVdmTzd0ZWhKR1dqNzUxRHBKbVJtNUgwbnZWSUxsV2p5LWtfRHlDMGRiNy1NYld3cm9MUmZ0MmFCNFhFaXZId2VUWUpOVGVoNnNoTDA?oc=5",
+      "source": "Jewish Community Voice",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T01:33:40Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-a0a3e1230c7a",
+      "title": "US and Israel strike Iran as war reignites. See photos",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPNjFrZUpEQ254Ni0yWjE1b2F2Y1U0T1pTbXNVZEtncF95QXlKTmhQRm1pWG9LdE1XZFoxQXBJWHhVcFRseXliRHNaUHBNNWJmUmN0YUpCdS1LRGEydlVaZmNxdVc3amllNTRvOFJLSGNxclpVOFNQdThvWkVEejBBYkNUdVFwV3JHeVg4VHR1d1NQaHFqX3l2bGhrZFhOeElNcmdjRUZLMThRZE9hX3FhM1JNZjFTZ2JtRUh1N1BReU5Ldnc?oc=5",
+      "source": "USA Today",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T01:30:00Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-80f8769d54b9",
+      "title": "Iran’s Supreme Leader Mojtaba Khamenei ‘Presumed Dead’ After Israeli Strike",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMkxYQW9JcGNjcXZ5MEdXd0hER09ZMV84dG10ZTZnRlRCUkpmYmNnQWdjck5FNUVwLWJmRlk1MkI1NUxSZzVJYTQwcVVtX01CSjVIWUxSSmFrazdBYURpemJUVzRDMTJQTTRjSXhobW84SGZ2c3FaU1ZhRHFlT25ONlVoSDVlZjRKa2E1Qm9iWGVPYmlDNEYwLVhYeVU4bHROeWFGSVZWRE95aDFzdEhSVw?oc=5",
+      "source": "Hungarian Conservative",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T01:20:21Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-4b9ea6f02a67",
+      "title": "Iowa City groups rally at Pentacrest Friday over U.S. attack on Cuba",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOX1lLT1UxOFlEbkJXMkh0THRMaXlySllxMVVvdDl5YkxYVEE5UW54ZjE3dlg3QXFsdmRWQXBUYXNWZXpXWjM5cTlERWp4RGZLbXpWd1YtZC1tYTdVMFVXT29YeFUxN2c2MFFkTWN3VVFYUHd6N09Ya0l2aG5fUXVBQXlsX0thTTNOTkoxUU9JbnJNcExWRFBnSE0yWmVPTGs?oc=5",
+      "source": "KGAN",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T01:19:38Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-f9166487e97e",
+      "title": "Hegseth Cites Iranian Attack Plots as US, Israel Launch Strikes on Iran - VOA",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTnRrakMzZnNSYnMzN3QzRDJ5SU9lczlxMlhLbVZzZjlwRFo3Vm41SUtLd3RXRXl0NjJCMnpPX3EtX2s2WFpVcTVUa1ZCT0M1LXp5QmlPbEpTc1V6WkE2N0ZubjZoUjV3a0dmTkdUR0UwTjJPVFBUTS1uWmtPQmsxUlZJSXcxS28yeHJENkNuRjRsYjlfRERYamJxLWZ1U3NqNEZnaldOZkczOFlsaFHSAbABQVVfeXFMTnFrdDZWd3luenNpWTl3aGhzUHBDNVY0eWViZ0haOEJaQTZ6bGxuWXFUZjNidWFzOHhjZFA1TWJ3c1o1Y29zNy1fZmM1c0xFYXZLc3NHTTNmMmJNeUN4UzdLa0ptV0ItdzFZYjNnWnh0c0M0QVFhcVRabjVZRmpKdWQ3QTVNZExSc3JOdGsyTl84eC1OM01Eem8zUXduUFQwblFiSkt0S3JXRmhBWUYwZTc?oc=5",
+      "source": "VOA - Voice of America English News",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T01:14:00Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-35a0c27a44ac",
+      "title": "US, Israel Launch Major Attack on Iran; Tehran Fires Missiles at Israel",
+      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1CaU1LYXBycGdpQnNYREZtVGNNQ1h3cXRyN1ZIR3BIbTU0eVM3LUNsclNKdFlVS1o2V1NveUtPdFlIQQ?oc=5",
+      "source": "الحرة",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T01:09:11Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-db68ff56fcce",
+      "title": "US and Israel strike Iran, target Mojtaba Khamenei in escalation after 10 months of fighting",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcS1sREFySS1SanZzNjZrNi1ySTZ3bWo2V1RPZU1mY1VUVVRVb1JaU1dremVyTVlpRUVwMV92c0lGeGVaQlJCUFp3cEFBZFZlQVhGMUNBSy01eXZTMXY2SHNIV1JoSEIyV0FBNVc4RVVXcThLYk5ONHhjamNwY1RMV3RWeFR1M2lxSXpvckdsRGNHNF9ZZTdjYkhmODZRbWxSZUItMUdFYzQtalZjdkpzeHA0UUZCVUlm?oc=5",
+      "source": "New York Post",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T01:08:30Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-374608d61242",
+      "title": "Here's where things stand as US and Israel attack Iran again and Tehran responds - ABC News",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLThsaTNLd0R5d1dUTXVMeUktZVlSZzJPOUFhaWFjMVNnOXJXVDh4eHJsZmJ4RDhEcWhaMFVHbXJJY19BXzFFcm9uUTF5eW1WaWY2c1o5VUhsaGQwRTlWbG5semhsSEVVeFNiQjZKSmVJcW93NEJxMHRTX3ZmUUlFdldqV1dvY25sWE9zY0RMb3d5RW1ET0paN9IBngFBVV95cUxNeVJ2YWFLYUJfWGpSX3Zyc250VGlsQzdjU251bmJKcDBZQ1pLTjZONFJWOWNjTG96ZWtCdHUyTW92OFZPemo5dWJ1VWxqYm8wamQzc2VoOWVuVFpuNTlvRmh5NVdlVHlNdzdoc1UxbUZLbndrYWZoeS0tNC1WbkQ0cmpFSmZ5bXFiYndxZE1FdkpRTTJSWDhKNXMyNXd3Zw?oc=5",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T01:04:28Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-a966d62e5028",
+      "title": "BREAKING: U.S., Israel Strike Iran, Apparently Target Khamenei",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOXJsai04MlROYlJ6bzFzSkxVcVIxVjQ4NnNjdXNxb3VmV3paUXFrZkhjV3k2a05UbGhkTXNGQ0VMdnlDWDVqTVd1UTFxZWhOTS1pRmRSTGhYRUYxYWMzdDFfQ04tTF9hMTVIYVpqbzdYRHlZNXlWUkRNdGZORDlyR044ZnNnc3FSM3ZUNmZZWlJqMGx6X1FsYTBuNDFZNUJp?oc=5",
+      "source": "The American Conservative",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T00:56:00Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-a82fe60a9214",
+      "title": "Israel anticipating retaliatory attack from Iran",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcWZOVzJ6c1ZnRkE0SlZJci11XzRQdGxIOWJqM0RvSDFXUU9pTkR2dkZ1NjFqZEM1V2RTUEVqbklhWTBzbW9NUjE5ajdvWEZuX0FmR3g5bE9RNGpoUmt2eVVNWmdkX0NLYmo4eFJnODVVTkdTVlMxaGtaeDR2NHdRTkgtUWx3dElXejlPYm1GSmsyYVdjQjRzZnFQbklGMFU?oc=5",
+      "source": "NBC News",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T00:41:56Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-385203addaf5",
+      "title": "Ukraine war briefing: Kyiv and Moscow accuse each other of multiple ceasefire violations as New Year’s truce ends",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaTFKdHN4NjlMbmNscE5xTjZKVEhuWGJiZWNqTU4xOTFwd1MxNGZZNEMxR05MdWJuT3ZVU0lkOVFDT1NpV1hjUnFMZ3d2Ui1ndXhsRERrb1VFcXpQa21ieUNPQUFTR1BaaGp1SFZNOGFEWVM0S0tkN3BocVM2d2RFV1lR?oc=5",
+      "source": "AOL.com",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T00:39:00Z",
+      "category": "diplomatic",
+      "location_name": "Kyiv, Ukraine",
+      "coordinates": [
+        30.5234,
+        50.4501
+      ],
+      "theater": "ukraine"
+    },
+    {
+      "id": "rss-bb018b4637e5",
+      "title": "The Iran War Reignites. Markets Face a Rocky Start to 2027.",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OZXl2dDZ6YmxGTHBIZHFqTXZucFdPUXFMWk15LVVFdnlpZ1BjdE5VRDM4T0xqRjJZVEJSQUZsQXhIeVU3eGp3T3l4WW1RVmVjaVB2V1VTM1BDdHlaRHdmUFVzREl0djVNTDduRG9MWE0?oc=5",
+      "source": "Barron's",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T00:38:00Z",
+      "category": "posture",
+      "location_name": "Tehran, Iran",
+      "coordinates": [
+        51.389,
+        35.6892
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-4ddfdddab9a1",
+      "title": "US and Israel carry out fresh strikes against Iranian commanders, missile sites, and air defenses",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVGxMTmNLQW5laFR0MFRKc3A5SkNuNG41VXVlWkFYX0lZZDY3Ti0zVG9HOUNtaVd1YXJVVzFQNXVyT0tkbmxUZnBEZDBIcm9EQ2tDQlVDQjFsdFVUZWtVaGI0WFlfaUxPMHNLamV0VDJQM0pHdENlelh5ZXJobUVGT3k5dkpIdElWNE9mdWlKdUVESUh0YTRGd0FDXzJ6U2xBUjl4a2JVUHM?oc=5",
+      "source": "Business Insider",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T00:37:00Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-ac45acdada5a",
+      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRWNEanhnLUlVcnRmcTFsclM2VHlQOWhXMDh2SDlxNU15QU13VTFKNklEYm5lV3dWWVk4enU1ZDVHRjJDUkJqbGlDQzl1bXN2ZmdDUkhkaldsLUpDSl9Jd29ZMFJzVmRmd3pkTzdhY1IwaHJ0eV9xdGh4aXBXMG9mNjU4WEZ5YklzT1E2QXVJNUtHVW94?oc=5",
+      "source": "The Detroit News",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T00:28:00Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-e71aae6062d9",
+      "title": "From Iran to Cuba: How Trump expanded U.S. military interventions in 2026",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTlA5cTFMNlkwcXdxZ1BIRnB5aEI1N3RYWWtBcmFxaGhWekczaTAzTjk1UTZLQjNXRWlhaVhMQml0dXFzUGY1VzlvN1RIY0tYWERkclloYlltaG1XUE05aHc2Y21HaXRLcFNiYzRnRWtoYUlqeW0tSnlwYkt0MmpVajBZZTVvQlJGZHBXMUxUZ09oWWY3STQ3OE9XWDQxTnRYS2xjbU5B?oc=5",
+      "source": "NBC News",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T00:28:00Z",
+      "category": "posture",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-f1f95f4ff193",
+      "title": "Inside the Cuban military drone facility hit by US airstrikes",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRUxTdGpLOXlRTUdYZUltWEp5SmhBNFJGbFI4Q1lOZndKanFOcXBiaXdJa3RSQnRoVmRQQVdySU56RU1qX0VRc1Q0NDdldGw4LXdtTnFnLU9pUXM4M2ozcDJVWE9XTnRseWlGNmx6Mkh5YjdFZGpjTEsydURfSW9Bbml3N3ViblpWZld3ZldUNC1RejdoYnc0?oc=5",
+      "source": "CNN",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T00:27:00Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-4fe8715569b7",
+      "title": "Ukraine Reports Ballistic Missile, Drones as New Year Truce With Russia Expires",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNcUktZXNJNFQ0NFgwU0tJaFFOeFRJT3NldWc1UXpfT1YyTVI2SXBSMjNWVDB0UUt4THNEU0xkdzg0a2Z1YlBhc3czVGhQWEMyTlYyZllPWHhKZ2VFLUJGTC1FX1JUM1hRYl9qYnJSdWpNNGR2RWM5ajlwS0VxZFU2VlFndkd3WmFfTlNLaFgza3JaZzdyQzRMYlIxbTZZVGFjMmpnMHc4eWQ1cDdheGFpQmVCdDRxZ3hW?oc=5",
+      "source": "The Defense Post",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T00:16:02Z",
+      "category": "strike",
+      "location_name": "Ukraine (National)",
+      "coordinates": [
+        31.1656,
+        48.3794
+      ],
+      "theater": "ukraine"
+    },
+    {
+      "id": "rss-bff45650e970",
+      "title": "Trump says more strikes on Cuba are possible as Cuban officials acknowledge producing military drones",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSWFaSm16d0NoRHJnNDVaeGFhODYwU0Nsbjd6cmhwWkkzdUtNTlhHbGtKZE5ZUk9XQkdMdndSb21LOGVQdXhvMXQxNldxRWZpWFB3VUJXVUZMNjlqVmFpb2J1U1lzMV83aU5naERRR0xWQ2dSRXFIbjJKTEkzRjZ2WmpYMnpKc0xYejF5MzJmYzNleHg2cml1d2VVMmpXUkVrcURhWDNB0gGuAUFVX3lxTE1tVUhPSGpDSkdmTTQyWmF2RURnSXNfUDEybU5aRVJRaU91MGdVY3hvR0gzYmRLLVJWeVhJMEhzR21tWDJlWmxtbjcwb0ZPZjhOWldScTRDSzJ2RmZJWjk1MzlJTFNjcHFRQmQ3ZnhCMUhSMlBuc2ttNThWaGt1T1FuMDkyTFJqWnBHY3VnWTJLbGlrTko1SldIVDcwZEEyOWY3V0lsVDF5azQ2ZkJZUQ?oc=5",
+      "source": "NBC 6 South Florida",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T00:13:19Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-24541870576a",
+      "title": "Cuba confirms drone production at strike site",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZGZtRmNYMUJTanFiTEdjVzc5THJybzc5QWk4TUMtRFFFUW5mcUhrWDNBdEg3dG4tVW9WWm92SjBIMlZyM1dxVW1VQUFHQlh6MVRmdHVZaGQzZDFYQ2VNcXJ0eERYVWV2aUtWRDUxMjlWTVBsYjdYZGJYVE8yY00zc0ZjelA0bVdIUVZTYVloYjROMkxaUTRwWHYzcVfSAaQBQVVfeXFMTjBjX2JhaDJYNHhPZXhiRjZDT3B0N25yUWx4elp1Sm15N3JlcXM5Wmc1QlZpcHN1WjA0OXgtRWNkTnhlU0pEazdsMVlaQk1UdmhQLXJEdzByZUs1bHE5anpPdWdlNkpkSDFkWW9Ka2NuaHgyREZYZml2bkphMnlZUVF1WThhMDY0cmhGTFNDSDBza1VwS2VVTDd4eUtNNEg0NlpZV1k?oc=5",
+      "source": "NBC 6 South Florida",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T00:13:19Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-2896b06c03d1",
+      "title": "Democrats denounce latest US attack on Iran: ‘a pathetic exercise in political distraction’",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPd2QtcjM2eXNvWWtPNktJTmRuSDdTQjhTVmhTSHRoRVVnSURVdS1JZGpROGIzTlZkSXlvOWlCNEVPSWJKbzR6dkRMcWpUa1J0MnVJMHFpT25CZEJHZm1xaTdiMFBfSjhUYWhtclNYdXlZWE00YkI4MDEtaXdJclVQQ1hn?oc=5",
+      "source": "The Guardian",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T00:13:00Z",
+      "category": "strike",
+      "location_name": "Tehran, Iran",
+      "coordinates": [
+        51.389,
+        35.6892
+      ],
+      "theater": "mideast"
+    },
     {
       "id": "rss-045086db02a0",
       "title": "NBC 6. . Reports of widespread U.S.-Israeli airstrikes across Iran.\n\nIranian media report widespread air and missile strikes targeting several cities, including Tehran and Mashhad. Air defense systems have reportedly been activated, while unconfirmed reports suggest targeted killings. Iranian retaliation is anticipated.\n\n#Iran #EEUU #Israel",
@@ -33,11 +513,26 @@
       "theater": "mideast"
     },
     {
-      "id": "rss-db68ff56fcce",
-      "title": "US and Israel strike Iran, target Mojtaba Khamenei in escalation after 10 months of fighting",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcS1sREFySS1SanZzNjZrNi1ySTZ3bWo2V1RPZU1mY1VUVVRVb1JaU1dremVyTVlpRUVwMV92c0lGeGVaQlJCUFp3cEFBZFZlQVhGMUNBSy01eXZTMXY2SHNIV1JoSEIyV0FBNVc4RVVXcThLYk5ONHhjamNwY1RMV3RWeFR1M2lxSXpvckdsRGNHNF9ZZTdjYkhmODZRbWxSZUItMUdFYzQtalZjdkpzeHA0UUZCVUlm?oc=5",
-      "source": "New York Post",
+      "id": "rss-a95cdaaa44b6",
+      "title": "Cuba’s Drone Program Reflects Its Rulers’ Evolving Guerrilla Mindset",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOZkZ1VTBVQzBUcnJ1bUE5OVZkR3IzSmpPbXozWmZFdlg1STFJaWozMFRMR1NTOXNJNXk2LTliT0hDSWdXR0hUTk5VeVpTWEliQXZROWIyLVZjdVctSEJHN1M4S0tac09kbnE4cWtsM0dJRGE2T1Q1TFJxaXRGMC1fMUJ5VE13MmRZbEV3azRFMjRBOVNDM1k5VGQ1XzQtVWtKRHZPRWNRN3BfZXFKcVBJ?oc=5",
+      "source": "WSJ",
       "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-02T00:03:19Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-4ad80db130fa",
+      "title": "Iran war live: US, Israel launch air strikes as blasts rock Iran",
+      "url": "https://www.aljazeera.com/news/liveblog/2027/1/2/iran-war-live-us-israel-launch-fresh-air-strikes-as-blasts-rock-iran?traffic_source=rss",
+      "source": "Al Jazeera",
+      "feed": "Al Jazeera RSS",
       "timestamp_utc": "2027-01-02T00:00:00Z",
       "category": "strike",
       "location_name": "Tel Aviv / Central Israel",
@@ -61,6 +556,21 @@
         32.0853
       ],
       "theater": "mideast"
+    },
+    {
+      "id": "rss-11e837f2aa12",
+      "title": "Authorities issue, then lift missile alerts in Kyiv after New Year ceasefire expires - 95.7 KELO-FM",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOazJLMEtobW1xTkxRc3d2MVpOTi1SNXU0TWItb29CQ2JDcm5wWEs0OUg0dDYtYnQ1N2V1QjRqTlR0UGFrZXNXQzU4aGc4RlFhWHRQeEl5a1EybmE2enRkbGMwemgzcVh2S2Vjd29kZ2pjeXZqWnJKVnNNa3hjdUhFd2tFT0MyRnBNMjhtZ3ZYTzdWelFVYUVJMFBBaENITkFKVlkxenpjVmpNenhPbE9RRXp2cUo?oc=5",
+      "source": "95.7 KELO-FM",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T23:58:23Z",
+      "category": "strike",
+      "location_name": "Kyiv, Ukraine",
+      "coordinates": [
+        30.5234,
+        50.4501
+      ],
+      "theater": "ukraine"
     },
     {
       "id": "rss-b74b752181fc",
@@ -99,21 +609,6 @@
       "source": "Haaretz",
       "feed": "Google News RSS",
       "timestamp_utc": "2027-01-01T23:53:00Z",
-      "category": "strike",
-      "location_name": "Tel Aviv / Central Israel",
-      "coordinates": [
-        34.7818,
-        32.0853
-      ],
-      "theater": "mideast"
-    },
-    {
-      "id": "rss-ac45acdada5a",
-      "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-      "source": "Reuters",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T23:51:43Z",
       "category": "strike",
       "location_name": "Tel Aviv / Central Israel",
       "coordinates": [
@@ -198,21 +693,6 @@
       "theater": "mideast"
     },
     {
-      "id": "rss-28c39555c9c5",
-      "title": "Trump says US struck Iran in missile, aerial and drone attack",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd0NvZW00RnZfQUswMktZLUZBcnNGdFJIckYzbEJsWlViZHdoSkJOZzBfYk5iSkZxc01lSjRtQXU0NG04R240T1pLZ1pHYXhObXkxOVRCd3phSHFaTHA5SjdqQ21QaUVPVm1WeGdENFJpc2dzNFo2WmJ5WHE2bU15NDlBZ01vZzlzenBQTGxRQzZfN0hFTExzZ0dPWHptbFlxQ3pfRmV0b1I5Ujg1a1lYWENINUY?oc=5",
-      "source": "Middle East Eye",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T23:43:00Z",
-      "category": "strike",
-      "location_name": "Tehran, Iran",
-      "coordinates": [
-        51.389,
-        35.6892
-      ],
-      "theater": "mideast"
-    },
-    {
       "id": "rss-070ca5addec1",
       "title": "Emergency Cuba Forum: U.S. Attack on Cuba | IBW21/PAUD",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5aTjBlMWRQNU96ZV9QZkpQUjFwTXFBY0J2Y041Tlo2UFM2ZkNCSU1aZUR4U2V1OG0wRnFlc016Nmdieks5eDZISDd2WUJUdUE3N2JyVnE4dlpJRmZKai1SYWJiZ1NwUGFuZ0RaR2xiWm9XVXhY?oc=5",
@@ -228,27 +708,42 @@
       "theater": "americas"
     },
     {
-      "id": "rss-f8f2054338e4",
-      "title": "US, Israel launch joint attack on Iran",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRGhHanlMSEFHeHFWODhxVzZFY2ltRWp5bGl5MVFLNUh3SHMwTncwMTl2bkttLVpwelJ5eDFqUzJBR2tvdmd2cHg5MW9HWWgwSmpsVDFidlJWYWNuNm44T084bjdreG5JWmlRMnRlbTZqLWFaLS02bkVvRG1GamdBZw?oc=5",
-      "source": "Jewish Telegraphic Agency",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T23:39:51Z",
-      "category": "strike",
-      "location_name": "Tel Aviv / Central Israel",
-      "coordinates": [
-        34.7818,
-        32.0853
-      ],
-      "theater": "mideast"
-    },
-    {
       "id": "rss-bcbc169c283f",
       "title": "Trump Claims Iran Planned Fentanyl Attack on Population Centers",
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQmdmcW80RXdsamF6QmV6ZUppcGNOc2FUcnAwMmdXZUJVSHdJbTFsZWlDcnEwU0E5VlZ4bXNxbHo0RURtOWpRZG1UM3hyRkVBeUJIVnRtQ0lFMWVtdWh3dmV6NW1WTnBjTkJuQVhoLUlKeVdjZFhMMEhMRkNwUkUyNnYxRmlvMV8yWl9BXzFrTlpJMFpZcUJPQmQ5ekRObUNYT2V4Rm5oeDhGeVMxakNQV2FJVG40SmtM?oc=5",
       "source": "ClashReport",
       "feed": "Google News RSS",
       "timestamp_utc": "2027-01-01T23:36:00Z",
+      "category": "strike",
+      "location_name": "Tehran, Iran",
+      "coordinates": [
+        51.389,
+        35.6892
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-28c39555c9c5",
+      "title": "Trump says US struck Iran in missile, aerial and drone attack",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
+      "source": "Reuters",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T23:31:43Z",
+      "category": "strike",
+      "location_name": "Tehran, Iran",
+      "coordinates": [
+        51.389,
+        35.6892
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-e15bf5434bef",
+      "title": "Trump says US struck Iran in missile, aerial and drone attack - Al-Monitor",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNR2VnTDd5elZpeUw4bmpkNGozb3BwWm9fYjlTTWJDNFJYX0xCSUlmUk1ENS1Ba1ZoQ29vcU9rWndPaU53YUJGa083NlRxekFhQS00c2dIaWotWE1fczliamJidHhiekRQbGNrVE1fQzlXazQyWng2X3V4aWRhWjBuRkJUYVdFWWh2Mkcyd3NmRVNKaVBQWmJxR0NrcVQ1UkxzUVd1bQ?oc=5",
+      "source": "Al-Monitor",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T23:31:12Z",
       "category": "strike",
       "location_name": "Tehran, Iran",
       "coordinates": [
@@ -273,6 +768,36 @@
       "theater": "mideast"
     },
     {
+      "id": "rss-e836e368ce9a",
+      "title": "US Launches Missile and Drone Strikes in Iran, Trump Says",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNa3dSM3ZjQnZ1TV9pZFZtNW9sV3pBYzFIZ1BjUkJubWxGWnpiVy05N1NMSEFwWnZzbUhnVFB4YWVtUFloSGpvTEF5OFZUUlI2Q0lfZ0RrZ2EtWmU4d2FGeU8wMkZ4a0dpSTZrZEM3Z3FSMnRub3NlX01Rbkk4VHRvVk9yRHRiVzBHX2tmbndEbGJvUTNqTnVsQW0wdGFoQ0Z3UEE?oc=5",
+      "source": "Bloomberg.com",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T23:25:48Z",
+      "category": "strike",
+      "location_name": "Tehran, Iran",
+      "coordinates": [
+        51.389,
+        35.6892
+      ],
+      "theater": "mideast"
+    },
+    {
+      "id": "rss-490d328e0cd1",
+      "title": "Iran is preparing the \"largest ever\" hypersonic missile attack in response to US and Israeli strikes – media reports",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNRUVWXzhHckV0X0RxZkNxX3pva0VuZmRaVm4yRlFpUlBxRjlDblRXcEVHd01oc2pHbVZ6OWVwN1daeXJMRkY4TjNsaU1RQnJMcnBQZDZ6NFVaOFhWdU5xWFVXUm1BbnY1WFFBTG9fdkpYUTRDcWpIVWZIY3o2dlpKSGxaVVJxV0hocW9mUGxjVW1YTDRxR0JPOHNhYXdKVlZNMTdBdU5jc2xCeHhCOHNJaENnbGtrZmgyNFRjNXZBMTRFcnRycnFFU21Ea1pVb1lZ0gHPAUFVX3lxTE1kTkVPempLOUVycEtwUzZpNVVsbG0wSGR2NnVoXzI0Nm1rNU9hWlBDN3pxRXd2dlhhek90Q2hLSG5MMEd6OFJ2ay1xVU5vQnY1clltS242VkptYzdhRWdEalFqTW9GajVNWC1DX1F6dnd5Q1gzcHUzOHdyd0xvR1k1RGMxNW8xUGtQLTlZRHpKclNTWU1heFpLbURkazlMS19KRVpQUkdMZFJZZjViSlBRNGUyNVVvZk03cURuTGFtdDRNVVUxdHpZQ1J2R0hMOA?oc=5",
+      "source": "Українські Національні Новини (УНН)",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T23:15:12Z",
+      "category": "strike",
+      "location_name": "Tel Aviv / Central Israel",
+      "coordinates": [
+        34.7818,
+        32.0853
+      ],
+      "theater": "mideast"
+    },
+    {
       "id": "rss-e563e8411f72",
       "title": "Iran Begins Firing Missiles as Israel Closes Airspace to Flights",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVUVQVXNEenBkN3R1MWpMcm1YOXVvYnlXcjYyczJjZFROT3FyZEQxRHdoV0lmYmp5UzV2UmZmTDJHNU9obzdyLXZpcnpXX0ZiRHJEbTdPQ0VkSTRnMC0wWkZpQl94bGRka0F6aHpJY3VZbGhZbWEwUlpYWGdyUTFrcUt5R2Z1c1Rxa2RZU0JvaktrUWRZVlA3TEsxdTR2SUhZLTBHdXE0ZHVrTmpFZnZsUElYSUs2cHVkaVE?oc=5",
@@ -286,21 +811,6 @@
         32.0853
       ],
       "theater": "mideast"
-    },
-    {
-      "id": "rss-85abdaa4499e",
-      "title": "Americans seek opportunities in a free Cuba after US attack",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYVZlMU5UeDhKYkZodkhodjZIUVBuMlMwdE4zV0hSSEZsZnpHSHBsN1lIbUVsRmU5M184UWluTzQwSy13blFTMWY1T014dU53dzg0bDZhWjdBMUR2NHk5TmNsMVNZVkxmang3VFEyd0lGNzBaWjdaV2lRMmFtSmxScG16UzZJRGJtZkltSmdXYlVaLWNEUDJ4d0tOVWNRbFlURjYzRm93?oc=5",
-      "source": "USA Today",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T23:08:00Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
     },
     {
       "id": "rss-93ed9c90426c",
@@ -378,6 +888,21 @@
       "theater": "americas"
     },
     {
+      "id": "rss-e2faa93a04be",
+      "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
+      "source": "Reuters",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T22:12:26Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
       "id": "rss-3ee901f01347",
       "title": "Cuba expanded drone program after Venezuela raid, spy chiefs tell Congress",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOT3dvdVZJLUNvdEhkZ3NBYllna01jenA5T3gwRlRHRXNRY3U2OFlGWTF2SlRUX2dpWTBVb1NJeWhYazVSUXM2My1ocUdDSXY1Vk1iVTNEZmtXVllVaE1CSE9uUG5Fa3dIWjBVTEZSVGcteXdhTlllNk9ERm5QcDRId3B5RWNmdkdralVEU2pPTGNEY21rWEpSb01fMlg0T3RMQ0N1V1ByamJkeVd2X25sMW5BelNwd1NrZkxycjNHVGM4bW5MT3c?oc=5",
@@ -438,8 +963,38 @@
       "theater": "ukraine"
     },
     {
+      "id": "rss-85abdaa4499e",
+      "title": "Americans seek opportunities in a free Cuba after US attack",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1HbVZwMjhxc1pKMTRoTkJlVkdLX3VWRXJKZ3RKMm9tbk82cGVIdzF5Tmw3QVZ6ZDkySmI0ako1TW9rTVRzVl8tTWJhV2hXNHFuWmlkcW9ZT3k1QllidWZ1QkF1QWhMbDdwd1d3M1ZB?oc=5",
+      "source": "Durham Herald Sun",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T21:58:00Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
       "id": "rss-73aca15b2411",
       "title": "Trump Moving Equipment for Potential Second Cuba Strike",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzdEZWxwbDR1d1NaUXRiZlNpMXZmenR2ekhuZ1VpNjhiY0R3VXBhQW9DVkFGaVpSNFhVZGxMSVFtQlZTTC1aWnd1MHJwVnUzWGY4U090T3A0ZDdYdm0tczlkZ1RPMHJnS3F1SWhhMmtmNDhaajh5X0xwZ2ZNbVBRVFRlWjFsdzdQancwZXBOTWJEdG5xRFR0UW9GdS15ZjVBbGRnSGZSSnhsczZqVE93cldYeGltOHhIcmZ0MlV0NU5qY3YxaWpr?oc=5",
+      "source": "Mediaite",
+      "feed": "Google News RSS",
+      "timestamp_utc": "2027-01-01T21:52:00Z",
+      "category": "strike",
+      "location_name": "Havana, Cuba",
+      "coordinates": [
+        -82.3666,
+        23.1136
+      ],
+      "theater": "americas"
+    },
+    {
+      "id": "rss-554b929e43f2",
+      "title": "JUST IN: U.S. Reportedly ‘Moving’ Military Equipment for Potential Round Two of Strikes on Cuba",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQXzdEZWxwbDR1d1NaUXRiZlNpMXZmenR2ekhuZ1VpNjhiY0R3VXBhQW9DVkFGaVpSNFhVZGxMSVFtQlZTTC1aWnd1MHJwVnUzWGY4U090T3A0ZDdYdm0tczlkZ1RPMHJnS3F1SWhhMmtmNDhaajh5X0xwZ2ZNbVBRVFRlWjFsdzdQancwZXBOTWJEdG5xRFR0UW9GdS15ZjVBbGRnSGZSSnhsczZqVE93cldYeGltOHhIcmZ0MlV0NU5qY3YxaWpr?oc=5",
       "source": "Mediaite",
       "feed": "Google News RSS",
@@ -468,36 +1023,6 @@
       "theater": "ukraine"
     },
     {
-      "id": "rss-2e9a2d01663f",
-      "title": "U.S. intel chiefs defend Cuba strike but don’t cite imminent threat",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOU1JaenN1d3RHckZkQVNLTlhVSHA1blM2UlFhUUhwNUVTNllFX19yLU04QWNlUWhUTlhEZnNoWGhlNkxtWHI4VW9TZkcwamtteTZSLXloR3FhejJwR2xERF9xSjlNeWI4NmRValhnaFdwQWdfYjhWa2pEV01oQWVWaTktUE9SVHRNeVl6UXFxbUkwdXJpSzVKQW9xYkRLdWxuQ3BOVUxIRQ?oc=5",
-      "source": "Gephardt Daily",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T21:40:52Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-2514be17366e",
-      "title": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent drone attack",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPenA2ZWFpbl9CdGVVMmwtRThvWHFvamxySTB1aExOZVBqVXFvakx3Rk1fN2dNaHVIM21pMzlDanZjNWhhM3MzdFlFU0s4MFZQeUVkc1RDdEEtbUMwaTV1Vm1CNmtfZ21BamxQcjRJSXVvRU44Q1U1OElYVmN1ZEFMSWZUUklZU3lSX0hGYg?oc=5",
-      "source": "AP News",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T21:24:00Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
       "id": "rss-5014586cf522",
       "title": "Cuba Said It Will Not Acquire Weapons to Attack the US. Is That a Binding Promise?",
       "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNYkZseUhwaUdLQlJJZUhpMjFHdWxjYTZmMTFiMFVock1hUUVWaVFobm5yaURFT0U0TVBJZkJoTmJlSmIzaVJOcWJMaEVTbUI0ZjFRSm41SkFkVFAtT1NvcXVwMFNYaHVPMG5sblBfVGpzTnRNWDBCcGxWUjEzdmFFQ0s0VXNrQXpNSl8zV2w1c3NVOG5WWloyQTN1bjhhV2N5alo0WE9VS0JxdV9qbFhfLWxvN3VuQng3MU54MVgyd2c?oc=5",
@@ -513,12 +1038,12 @@
       "theater": "americas"
     },
     {
-      "id": "rss-e2faa93a04be",
-      "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNQ2tWeVpuNFNWWm5DdkFfcVZ3SmFQenNIdlZCSUlXUHY2Ml84VGJhc0FQRUtwaHlnbnZCM1lEVlJkMTNMQ0JaOUg3bG1pZ1BOWUdncUVKSUxsSDY0RjFjSFpyY3d5a2NXS1lBbXEzemRQTjNNbURKX1gxOThuVzF0ZWdkSnVTTUJIWXpSb0FCRlJpbmljVDI4bVhqb0kyX1FlZ3BuSTBpRko3M0htWkVWZXlvdw?oc=5",
-      "source": "Reuters",
+      "id": "rss-862636ebe04c",
+      "title": "U.S. intel chiefs defend Cuba strike but don't cite imminent threat",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZmJlMFZkY2toOGlvTllvdW5KOUZKZlRZeVVCSGM5cHE5bGl5clRGb1pPT0R2OGg0OGNPUk92Uk5KX1JjVDdqQmxTa3VHNWpGd3M5bkJsMGhUVDBHS0NxaUZGa3lDZWdvSXVXdloyQV9OVHNfSndtUW9BVFhsREV5Rm8tb0pVV1g1djFBajV2U3JyV2kxdzJNbXVmS1ZCaGxPNHQ1ZU5nNnVMOU9ieWlsQk9PUmVCd9IBuwFBVV95cUxNZ3NsNkZkZE9WOFpyb1lncW9rdGo1Ni00Tk56Yi1xN3hLVkJQNGlzYU1Vd1l2VjdqMDZCbm11b3VJYVMwXzR0blRuZUV3OV82U3Rfc3M1VllaUXNERkVsbmhzX0tDOFEzRWRUOXFJLXYyTXJTNXRCRU9TOTR3VGl1WnRVU2xQV0J5dE5BLTVlRGhNRTVibFdWYnVybjBuLUsyMkZOeXA4M2xpWjRpc1NsUC1GUGNpSVN4U09z?oc=5",
+      "source": "upi",
       "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T21:17:09Z",
+      "timestamp_utc": "2027-01-01T21:21:25Z",
       "category": "strike",
       "location_name": "Havana, Cuba",
       "coordinates": [
@@ -676,531 +1201,6 @@
         48.3794
       ],
       "theater": "ukraine"
-    },
-    {
-      "id": "rss-c717386877c6",
-      "title": "Ethiopia’s PM accuses unnamed ‘external parties’ of exploiting Sudan war",
-      "url": "https://www.aljazeera.com/news/2027/1/1/ethiopias-pm-accuses-unnamed-external-parties-of-exploiting-sudan-war?traffic_source=rss",
-      "source": "Al Jazeera",
-      "feed": "Al Jazeera RSS",
-      "timestamp_utc": "2027-01-01T19:59:05Z",
-      "category": "posture",
-      "location_name": "Khartoum / Omdurman, Sudan",
-      "coordinates": [
-        32.5599,
-        15.5007
-      ],
-      "theater": "africa"
-    },
-    {
-      "id": "rss-3a2b7b11847e",
-      "title": "A $300 million loss: Dramatic footage emerges of Iran's strike on America's 'eyes' in the Gulf",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5hRGlUU292Vmw4Qm52YWtrWmpFMFY5Sy0taTlCdXQwOEN2UjVFcWhLenpkMzdfaEZqMi13MURPWWtsNUdTSzNCN2xia3phRndjYTBSTWxn?oc=5",
-      "source": "Ynetnews",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T19:53:29Z",
-      "category": "strike",
-      "location_name": "Tehran, Iran",
-      "coordinates": [
-        51.389,
-        35.6892
-      ],
-      "theater": "mideast"
-    },
-    {
-      "id": "rss-671ced3313cf",
-      "title": "UPDATES: US War on Iran, Day 308 — Israel Kills 18 in Gaza on New Year’s Day",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBCejBLY3FqMDFiZnF6VUZ1MkRxLTFvTnZfbmYyNjEzdW5RVGt2ejRXcFNTV2dtbk1rcXlrS05fMXlXYVNYQi11VUxsQkJPbERuRm9udmhwdlNfMjA0X2RDR2luekcwSmpkMEpteEsxSk4tNmdzUjhsZg?oc=5",
-      "source": "EA WorldView",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T19:45:15Z",
-      "category": "posture",
-      "location_name": "Gaza Strip",
-      "coordinates": [
-        34.4668,
-        31.5017
-      ],
-      "theater": "mideast"
-    },
-    {
-      "id": "rss-40ce3b4fe93a",
-      "title": "Two-day Russia-Ukraine ceasefire largely holds despite frontline attacks",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPRnNOb3BDMXZEQU96V3VoSXdLU01CQkpnb3JTRm1US25zTERLOUgxMDdaZXFrOURDeFZwZUJKanFoak1IaklNd1k4dDFXaEZveTRMMWlROVlJVFVVOHprQ0JTWDdmMnItSlE1TmRYMkU1NVc1S0tBSlI0YUQxVFA1dUY5b3BRV0JZR0FHLWxBVTJMMFRVbVdLbENFY3BvckdDZWRLeEV1U1BrRUQtTE1heg?oc=5",
-      "source": "CNN",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T19:28:04Z",
-      "category": "diplomatic",
-      "location_name": "Ukraine (National)",
-      "coordinates": [
-        31.1656,
-        48.3794
-      ],
-      "theater": "ukraine"
-    },
-    {
-      "id": "rss-6095a4f9e534",
-      "title": "Five Revelations From US Intel Chiefs’ Cuba Drone Letter",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOM0FpRWFQb2ZkZnh5cGozQ0JRLUVNaEVva1hkQzNINEc0SldvLXBta2oxcERELWl1UkkyY2R3SHFpU196dWVTdmN2OXpRVXNsNkNnRGpMZE9PUGl1dkJZQnVWaXMzMlRvcGNnQUhpSmF6V2lfSWFIRlI3Q3JaSlNyVmpoQlhleDdmQl9PNnl3R3RoZ1U?oc=5",
-      "source": "Newsweek",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T19:26:00Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-f07c9e7dc06b",
-      "title": "Jerusalem Daily: Israeli army vehicle tries to run over journalists",
-      "url": "https://www.aljazeera.com/video/newsfeed/2027/1/1/jerusalem-daily-israeli-army-vehicle-tries-to-run-over-journalists?traffic_source=rss",
-      "source": "Al Jazeera",
-      "feed": "Al Jazeera RSS",
-      "timestamp_utc": "2027-01-01T19:23:44Z",
-      "category": "posture",
-      "location_name": "West Bank / Jerusalem",
-      "coordinates": [
-        35.2137,
-        31.7683
-      ],
-      "theater": "mideast"
-    },
-    {
-      "id": "rss-3916d653f98c",
-      "title": "Cuba Has Been Increasing Drone Development, U.S. Spy Agencies Assert",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1jZHFKLVlNcUVJa3BPckFzVXZiSEJzVjctUFdKaDBmd2VBYXBDbU1kVjgyUnVMbzVnMGt5V0NVREg3cjJMNFJpSVU2MXBBN1AwdzNTbkczZWR4MDBNU2tucHIydHJTdmlHX2U2cjN4V0I?oc=5",
-      "source": "The New York Times",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T19:12:22Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-aa49f2e311bb",
-      "title": "After attack on Cuba, the Santa rally skips town",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOUS1fMlJwQUNzNnRMWG9ENTlUcFRrSXVjRG8yZUMwc0dBdm1rZ1lnTlhlVFpOOUZXRkNWUjg5UFVVNUtJZEE3NTZFYW9KdmFUNW1mSGo0SUl0a3RncVN3X3pqUkxuTlZOREZHU082Y0RsX3VFSVBmUEd5aEEzWk42S1FuY0xFMU9iSThvZktsWXpGMWpQUnZVWGhWS3NacmhFU2hOWWxRTQ?oc=5",
-      "source": "Berkshire Eagle",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T19:11:22Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-847359478d3f",
-      "title": "Israel’s military action against Iran hinges on US decision: Report",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTHRUQnJ5NWhzZVdYb2VwTk9ITUNBdmtIcTlfUlV4WGkwZmZSVjVXVnFfWTJXQU4zS2toWnAwa2VUdUttLWNyeVMybjl4WktkRHVsdC1ueG5PODlraE1wWk9NQzJDclZGcVdobFhIcnVBMURWQmFXYzI2TDJwYmFjNkk4Ti1zZkdhaGJqNG1pQkhiemdjTTFrMFl0RmJzejZMME9JRFo1c3lHb0RFbU9mQg?oc=5",
-      "source": "Anadolu Ajansı",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T18:59:46Z",
-      "category": "posture",
-      "location_name": "Tel Aviv / Central Israel",
-      "coordinates": [
-        34.7818,
-        32.0853
-      ],
-      "theater": "mideast"
-    },
-    {
-      "id": "rss-9d0f68d8b82e",
-      "title": "Intelligence letter details Cuba's drone push, ties to US adversaries",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN1o0NzVjeHZFSDFveXNYRzhZZ3NXekhVRmRCY3FnRS1tR3l4TlBjMVBUaExvTzhCcy1WbE96QzQ3MXJYZ3NSd0ZKVTRvZ2Y0R1pjd21FOE83YmQ0X1kxTVZBc0JkeTNWQndXXzU4a1lqdDhTZDMxNElNeks5X2Vxcl9BT0NuRnplV0NrcEdGMl8tNVpZTnFWNzlMLTB6RkZubEJDZU8xd182SC1EWlNwdQ?oc=5",
-      "source": "KPTH",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T18:59:42Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-4d2c505191a8",
-      "title": "Declassified US Intelligence Links China and Possibly Russia to Cuba’s Drone Program",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNUi1JUU9GVk5TdWJpejVJWUhoX1FjMTlJZFpLOHgycFUzTnNOSjE5dXVnblA3MmVpT19IbThsU2N1VUpFeXZCTDJoM2ZETWNVREg3SWVjWTdMOVlqQXZ0WDNSTVFUaW14amRORWhIU2lIRVVPT1kwUXFNS1l0VUk2LVBqNE5ucjVnQzJ0NmZ0TDRLRnRrV2UxTERzQzlFdDJONV9QNlA3Tk1IVDhhaWFJTFZQN215SC0tV1pfTUZB?oc=5",
-      "source": "UNITED24 Media",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T18:59:41Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-859b5b4bf183",
-      "title": "Officials: Israel cannot strike Iran alone if US opts against military action",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA4dElXOTlFcEcxRlhmU0NIN3ZoN0RsNUplR3R0MnFCaXpPbUVBS3FjdmdGTzBqMWdHX01lcFNDd1dRek1KazJKLW1hTGJ6YUtiVEhVUWpPQkEybjhwd0RmWUFKMms5Z0tDWlpEUFBB?oc=5",
-      "source": "The Jerusalem Post",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T18:52:14Z",
-      "category": "strike",
-      "location_name": "Tel Aviv / Central Israel",
-      "coordinates": [
-        34.7818,
-        32.0853
-      ],
-      "theater": "mideast"
-    },
-    {
-      "id": "rss-5e02882e01d3",
-      "title": "Cuba ramped up drone program after US captured Maduro, rely on China for parts: intel report",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQcWVYTkpOWDA3MXE3RGFnXzdUbnFjcXVqd2NkNjJQV0M2Z1p2aTVYTzY0LVhyZHBNdHJ5dGZBajVUd21XaXZIVFhaZVhyVjBJRmZHV21pR3VxcVJPSUdfM28tYWdxaUxqSENDd2RTWVV2S2JYYTBCamZzbjRqd0txTmJkb2hCVDhOd3haM1RRTU1WOS1wemZlMndGRWZ3bUc0UEJTNGZSUFQwbkIzUXRwQ1B4ZkNGTzhNV1k4UGliZ0d5WHpmb3gzQQ?oc=5",
-      "source": "New York Post",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T18:28:07Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-a2dfa4fed91d",
-      "title": "Russia violated new year ceasefire killing six people, says Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeHo2MG1QazdsWnhhbjhfU2w1LTFTNmxieGVIdjNYMTNBZEtHcTliSzJGNEpKTlFlRnNYR21ULWwyVGRLa2t0Rzk3aUtxV3AwckJlTWMzRDRIUU5IcnNYeE1VRk0yZG5ycmJxa05GUlIwSXNXUzFnMWdacTNZMDF0VmhLOGxRVmx0US1JZmdKaE44NXlDbkk4WGpEczlNcFNpY1lUc2FpemNxeWx6Tld1UGlB?oc=5",
-      "source": "The Guardian",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T18:26:00Z",
-      "category": "diplomatic",
-      "location_name": "Ukraine (National)",
-      "coordinates": [
-        31.1656,
-        48.3794
-      ],
-      "theater": "ukraine"
-    },
-    {
-      "id": "rss-9ac4732a6164",
-      "title": "Government accuses Houthis of shelling mosque in Yemen’s Taiz",
-      "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz?traffic_source=rss",
-      "source": "Al Jazeera",
-      "feed": "Al Jazeera RSS",
-      "timestamp_utc": "2027-01-01T18:19:04Z",
-      "category": "strike",
-      "location_name": "Sana'a / Al Hudaydah, Yemen",
-      "coordinates": [
-        44.191,
-        15.3694
-      ],
-      "theater": "mideast"
-    },
-    {
-      "id": "rss-e20ac04df1b6",
-      "title": "Cuba ramped up efforts to develop drone systems, U.S. intel says",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNZXhiOGhKNm9oaDVfT21XUE1BMUdWYkhac2xyZzQxbVh2djdESHptSEtMWjZnV0huTFBrV0Itd1VrQV9OQVcwdmNMWWhTWFVZdzZ0TEYyOVNUSm42ZHJ3djRBMnB6YzJxWjBtR1hEMmpNUF9BQnU3ZnhTeE9Kd0VOckt4WFJqNTlzOGRWWU9YTFB4YkR2cDJVYW1aRU9na0pFV1E?oc=5",
-      "source": "USA Today",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T18:14:00Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-79886e4db78c",
-      "title": "Cuba says drones made at military site bombed by U.S. were \"purely defensive\"",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQczVwTDFEOE0teTdkaWsxRGNNVWZ4eXIwUUUzN2NURW5pN1ZEWWpVOGpKMHVMbmh0NWxEdHJwSnBvYzJiSUNIS3RpUHBZc0pRWmhOR21NZ1Y3bzJsYzlYekp4WnAyc3RyRDI2WjZad1MyaDBwZnRtc0Uyak15ckJwekZBRQ?oc=5",
-      "source": "CBS News",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T18:11:32Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-80f07531e1a2",
-      "title": "Intel Chiefs Share What's Known of Cuba's Drone Program",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQanZ5RGthWFRxNmJZazRBcnRZdzZDeV9TS19HSHFIcmVlVWx6cUw3VWU3MnFvWFlWQ043MlBibVBFckV4aXBwMXNZbUFpNS1ITk5fR3VpOWJlR19NakU4M1pPZGJBd25qUURyTzBsb2hONFBkZVBaME5MWXh1b1Q3dVF4WE9JUFBqZGU2TmRoelhyMlgzYlZvSjNlWWtDZGV6N1FEaw?oc=5",
-      "source": "Newser",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T18:04:00Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-c02f595b5931",
-      "title": "Cuba started drone development as early as 2022, intel officials tell lawmakers",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMGlwUFNGZHh3UkdxMGE3RGdMUWc4eUltQnJ3cm9wem9iSXpHbFNoQk9adTRRUnFZaWRKYjZxRllvZkdfcHJsbS12ZHgyUEVNcTFzeF9DVTJxQl84UFFJdi1VY21qcldaUkp3THQ3Vm9Jdy1rYXFsRlpXdkV2dHN1bjBld0hHUdIBiwFBVV95cUxOMDlZd2ExNllmVU9RekNGVnI0TGNDS1dqQWdlamV4VkVOU3hpOFBoWFQzTGtwNjZKVEF6U0dwMzJ4cGJmRjBZMXRBSVJSbUdqVTZ1MmJGX3hzRGNsZUJNWGpyRlVETzlVWkxLZlh5UUJvQzR2MFR1TTB2ZWxQcG40MjY3UnFycmt3TDJN?oc=5",
-      "source": "The Hill",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T17:58:00Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-f83b523b83ef",
-      "title": "Cuba Says Drones Built at Bombed Military Site Were Strictly for Defense - ASHARQ AL-AWSAT English",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWEN4LXBiNHhKR0p3UDZITFdmd2VtQWtSR096NGpxTTd4VGtNNWJ3OVNZb3lpaFVkSG1xWVNlSTZVdXM1TjYzUS04UE9mMjZOcDVuVGZhMVZSYmFrYWVmdkxqNHFMZnJxY1pVcTRDUDJub2wtcG1uNWdYMmVjdlhGbTRuYlhHbzgwR05vUmFsbHdSdHVEZ2JwdzJxLVdVQmE2TGxDSFhCQ05IUQ?oc=5",
-      "source": "ASHARQ AL-AWSAT English",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T17:57:17Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-8d9d166bbb4a",
-      "title": "US intelligence letter stops short of calling Cuba’s drone program a direct threat to the homeland",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMHgxamhvVThfLTdoSmNQMWFfU2J4UlRFT0Y5YWc5Y1ZvNkJ2LWJuaXMtUmk0R0FDRV96NDNPMEpWd09UdFNBbWdaYkluZnA4U08weDJjcHpROTVLZkZsYkhnVFdNM2RId29MLUs1WnB3QVVMeHFKZ3VOcXowWHNSWkZHak52TEVkTld5MWs5OEtCSE1vWkhBelFR?oc=5",
-      "source": "CNN",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T17:45:54Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-d3ecb9a41e8e",
-      "title": "Poland Confronts Moscow With Photographic Evidence After Russian Drone Crashes on NATO Territory",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOZGo3Y3NESHVNUGlaM0JxMkFzSVlHeXU3VjVqeXd2VTVZdmFiWDU1bmU4ZGkxbW5QY1pNdXI0VGFtVFZRaE0zOUhwOGJTTzJnajAtWjVoUlN1dVo0dHRodG5HODVBaWFRc3BHNGNOTHFlb2RoVF94dkJGNDcwZnBjUHd1b2pIdktLRkFxQmlrbXh3ZlJuSmUxU09jcHVoYmwtQ1BraldEZ1JxNUJFUTRSVV9UQnk4TXQzUlZBbm13ZWNpOWxWMFFFNklEZHh2Smc?oc=5",
-      "source": "UNITED24 Media",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T17:33:18Z",
-      "category": "strike",
-      "location_name": "Moscow, Russia",
-      "coordinates": [
-        37.6173,
-        55.7558
-      ],
-      "theater": "ukraine"
-    },
-    {
-      "id": "rss-0d6a7651ff01",
-      "title": "Ukraine says Russian attacks kill 6 as both sides trade accusations of ceasefire violations",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZFlGenhzS0taT25HMl9yeDJxT1U0RjRhemF1RHdtbi1yQlptX1FUOGQ1N0JCSEF5QTVsSXBGa2g3dFUzRkxZMDlaRzN3NGNSZnlWa19ScHlTU3NmeTUtWVBGc1FVNmVPNW1NNFRUamJPRVhXSnBiQmtDMFdmUk56Z1BlZWRTTHJ2NkVVMFhuX2xDeVFXcWRXbkFidGxoRUd3blZBaS1nRDFXNF9SQ0gxTS1fWXA1alAtZTF6UzhBTmpqeVZv?oc=5",
-      "source": "PBS",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T17:15:55Z",
-      "category": "diplomatic",
-      "location_name": "Ukraine (National)",
-      "coordinates": [
-        31.1656,
-        48.3794
-      ],
-      "theater": "ukraine"
-    },
-    {
-      "id": "rss-7fdd855f24c8",
-      "title": "Two Palestinian children injured during Israeli settler attack in West Bank",
-      "url": "https://www.aljazeera.com/news/2027/1/1/two-palestinian-children-injured-during-israeli-settler-attack-in-west-bank?traffic_source=rss",
-      "source": "Al Jazeera",
-      "feed": "Al Jazeera RSS",
-      "timestamp_utc": "2027-01-01T17:06:40Z",
-      "category": "strike",
-      "location_name": "West Bank / Jerusalem",
-      "coordinates": [
-        35.2137,
-        31.7683
-      ],
-      "theater": "mideast"
-    },
-    {
-      "id": "rss-cf88fb80b2ab",
-      "title": "As missile deliveries are delayed, Ukraine reaches new agreements to strengthen its air defense",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVVI2MXNjcU5FUzhkOXJ4WmZZN0xTNlJpcjRpTDhfM0NucktRUUVrNVFHVjhRRDNKZGNjWXpWQ19Rd09jbDlVVkhIYVZueWJvdlhLUzJyRXhXZm51LVlnOTBFcjJ5c0tOdV9PZ01tQ3FNOURsU0Nmdk5GNVJIV1hNZUd6RVZOSlNCWGJZdTNMZ0xsUVlhakxNdjdvQjFkQnQ5N3FYQm1iN2VFM2t2VXZaLXhwY28wSTBORk1ZV21GTUlqVDNOTEJuVzEwMElQR19pcEV0NQ?oc=5",
-      "source": "Zona Militar",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T17:05:00Z",
-      "category": "strike",
-      "location_name": "Ukraine (National)",
-      "coordinates": [
-        31.1656,
-        48.3794
-      ],
-      "theater": "ukraine"
-    },
-    {
-      "id": "rss-d482f76c9219",
-      "title": "U.S. intelligence chiefs warn of Cuba's growing drone capabilities",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTVNXU3ZZWVpyWVRoNnd3SkI5d1RYNEJadW5BOTJTOGdUektzVUNGRWlNU09laS1oYXh4OTB3ZDE0YzI2SE5jWUwtd2x0aUxvNDhqSkJkbVc0TG9meEhTNXVzNnJLYjUtdVdTWF9kaC1jeWR0YVZEd1A4eHQ2ZHRhWV83WEU5Vl9qNnRvSkln?oc=5",
-      "source": "Axios",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T16:44:22Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-13c5bf2ce636",
-      "title": "U.S. Intelligence Chiefs Warn Congress of Cuba’s ‘Growing Drone Capabilities’ In New Letter",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNU1RZX3ZucEI3elBrYzZQWE5HSmRORkxEd2l5TVdGWXRzN1gtOEwyR1FGc2FCeEJ4Q1hsenQySjlidkd5eWllTHJicElhdHlmeDdkYURhNHZWcHd1NWQ0bWtTRVdoTTFaZzBOUm9VdEFrWHczeU9ndWhHOU44M3ZJRXc2c0pjaFBCenRtdGdUdVlkNXpWVUkySDJocmpaMHVsUHlDaHRNdGIwNTVsYlhrMGVwRng2aTZ3T3FLTnU1c2RCUQ?oc=5",
-      "source": "Mediaite",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T16:37:00Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-a4e68305c9f4",
-      "title": "Intel agencies brief Congress on Cuba drone program but didn't assess imminent threat before strike",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxORDJhU0pTWFVLX2lqOHZuRzY1M2oxVHVJb09waUxOTGVUbzFCUXotRW5qQzR4SjZjV2tad1dUekJUZFVUamwxa2d3MWlXOER5MGRMc1FFemw2VnpqcHZnRUFsUXpISXRSSGRKNEQ3VTdXaUJIb184N1VkR2FGQ3ZodTBsQlltckhYRWN0bVh2TERQVlBWSEZqTmEweFVIbWxGXzJOaVZvNUlvVEJtSENkRGpOaGxDdFZXc1E4SER4SWZ5QjlvOXR2UmkzVjJweXNNLVE?oc=5",
-      "source": "PBS",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T16:31:27Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-8984c72bc332",
-      "title": "Trump cited Cuba’s drone programme to justify strike, but US intelligence saw no imminent threat",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOdUliRVJfbTA5Tk5TYndLWE40ZTh2SGRZSnFFdkp2LVNaQ1Yya09HWlEwRHZ4YUNRWmNHaE50dVg5aFo2MlVVUFA0V29YdGVUUW9BX3UxdFZOSExCc0d4d2c5aHNiSlY4M0VxNGpTQWtkckV3M01hWno5bkxYbVJUcFVheFJScDBKTkJNdENwVUMwTVJ5TE4zZ1VjR2JBc29zLTFVSzdBSE5LdF9COHFwaGtaM0ppN1Vjd1NTVkVtZ3gyRGxZLUE5SWNSWk1yeDFFNnR6M1FPb2N3eC1hQi02cnVlUFJhY0liYXfSAe8BQVVfeXFMT0xDMEJzakYyVkV3VnJWLTBKSkpJeFdObjA2NkxGZVFxSExqbFUzWXlYanUtTHlqRUh6QU9ZZlB1Y1RPdHlXcVdVMElYMXZQb3RxZFR2Nk9oTHNVcTBZbWdtaDlQSDN4WGQ5OTg5NHR2X3ZyR2VXZ0oxX25NWXlhaXJ0MjVLSmtRT0VrWktMUm9RODZkTlNzc2N5dFdjNkRoTzI1dm5PWWFMRFd3eE1kMW9NZUlaTElBeExZMDhjb1hjZ3o2MzR6dzkzRFl3MzlYQlFlVzA3UHotdVA2SDVBcWh6UXJRTC02c01CdmlDcHc?oc=5",
-      "source": "Firstpost",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T16:29:59Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-0f54991bc8c1",
-      "title": "Cuba Analysis: Is a second airstrike on the horizon?",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPdy1zNTdTRktNSm1zWXQ0aTQxbl9TME00WUdqMFM2a05BZFQ4WDNFU0l5MUZwNlFsWUtiemVUV2JoalAwcTlxbURMTnoxd1N4bzctcUlsbFdXdk5feFZZbGVoUGhJM0lzMU1IZHpRVncwZHpzQl80ZnEwXy1lMXJld3ZFWnluVldIRFBRZTdIaEVnbnpZd0E2clhiTE5HUQ?oc=5",
-      "source": "WPLG Local 10",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T16:22:12Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-e64c437c8f83",
-      "title": "Cuba Drone Program: What Declassified U.S. Intelligence Says About China and Russia",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVGVIWVNIVDhwNk9VbmR6RUVQV0VXZXRQVHo5VFVoZ3FwN3ZoTzRwbGJlUTBGSG9tbnB5UDlGNWxXNDNQNnBBTkc4NFlsTHhZT04zMnJtOU9ScHpCTlozUk9oVmc3VVVvLVhhcU1jTzQ0M2RPSm5NTnVHdnEzODcwdlBuZzhLd2xBMWpEeW9DYVp4cXBzdEJScUdfa25tUHdhTk1HT2hSSnkweTFPaEE?oc=5",
-      "source": "Around Prague",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T16:21:10Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-4652d4f43dbe",
-      "title": "U.S. intelligence officials declassify details about Cuba drone program",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQam80Y3RkQ0gzRFNaMEtmSENxQ0g3UV9LODRyTEVZQWhPclVPalhWMG9jeC1ickVSelNfM282SFdHMld4UURIdTA2dUNzVThFVEtlcWs4NGtyZS1IclVKc2NLXzVSdFY2TWtfVWV5djk4MWJfaXRsU3hfQjFpWmVXbDE4dm9OU1JJbmR0dnRocEtxX0lLeUQ3YzdTRktnenlt?oc=5",
-      "source": "CBS News",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T16:03:00Z",
-      "category": "strike",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-a366180a9744",
-      "title": "Trump: No ‘imminent’ plans to strike Iran, but ‘they’re misbehaving’",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbUNVeUlYcmdJS3NxNkt2VVQ0aDU4YzgyOXVzTzhfNG1EZW9najJDZnZSNlB2QnJ4dWZCQk5ZcF9fN3pBWG1CaVQ4dXlIekVXTTFMYzZGRVJzQ3hEbC1FY0xVc25wREdwNW52N1lLbVNXbVF0U1VLdHhlSEd0aW1aSnUzdk1vZVhlbnBYYlFnQ3NjM2dma3l5OFc3MTBKSEdPdUM0U2R4Qk9oTV9iOHJ0MzZuS3VZckJBWERDRjk4Nm1nNGk3Zm9QYnZ3?oc=5",
-      "source": "CNN",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T16:02:00Z",
-      "category": "strike",
-      "location_name": "Tehran, Iran",
-      "coordinates": [
-        51.389,
-        35.6892
-      ],
-      "theater": "mideast"
-    },
-    {
-      "id": "rss-37343ad5ca87",
-      "title": "Declassified intelligence reveals Cuba's aerial and maritime drone buildup before US strikes",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPSFVCZ1d4U3R3VG1uUXJPbFItZmdDWkVtX2dBR2ZWVHVnUUp4OVltU2QyRF80WjNqeFdldkt6V1hMSHJaazI0TGRvTGlnZEY0NkpMclJzOFlmcjJxWUF1N0M1WVZxcWo1ZHEzLTlMT29seGlYb1U2U0Q0Vlp4Q2ptQ1VGQmM4c2pMazA3eUI0NVM2NVp5Vlh3Rkhtb1BQXzM0X0gzY2ozWHI4b0g1QVNF0gG0AUFVX3lxTE9OcFF4ckpjZ05HbzJDWGQxM3A3V1FFcjEwY2JVYm5CdWpNdjlTZHBCdENTaHdZMTRWZW1PenktQklaVC1fdk5kZDE3QzRZWGoxSnZyQlRXNTlmazliSnZmTHJyOVFqSHdQMG9oZm1NbXpicHRwRGRsNkdYMHF5ekVPVEpPNlNZcll1NnJ1MWVpZ3RLZHhrb2dtX2p6M05KMFNmRlpJWk1zaEFKeWFnWVJkSkRFQw?oc=5",
-      "source": "Fox News",
-      "feed": "Google News RSS",
-      "timestamp_utc": "2027-01-01T15:53:18Z",
-      "category": "naval",
-      "location_name": "Havana, Cuba",
-      "coordinates": [
-        -82.3666,
-        23.1136
-      ],
-      "theater": "americas"
-    },
-    {
-      "id": "rss-9a7ea0eb2679",
-      "title": "DR Congo agrees one-month ‘humanitarian’ ceasefire with rebel groups",
-      "url": "https://www.theguardian.com/world/2027/jan/01/dr-congo-ceasefire-rebel-groups",
-      "source": "The Guardian",
-      "feed": "The Guardian RSS",
-      "timestamp_utc": "2027-01-01T15:49:49Z",
-      "category": "diplomatic",
-      "location_name": "Goma / Eastern DR Congo",
-      "coordinates": [
-        29.2285,
-        -1.6585
-      ],
-      "theater": "africa"
     }
   ]
 }
