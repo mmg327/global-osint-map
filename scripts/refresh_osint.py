@@ -97,6 +97,13 @@ GAZETTEER: list[dict[str, Any]] = [
     {"name": "Tel Aviv / Central Israel", "theater": "mideast", "coords": [34.7818, 32.0853], "patterns": [r"\btel aviv\b", r"\bhaifa\b", r"\bisrael\b", r"\bisraeli\b"]},
     {"name": "Beirut / Southern Lebanon", "theater": "mideast", "coords": [35.5018, 33.8938], "patterns": [r"\blebanon\b", r"\bbeirut\b", r"\bhezbollah\b", r"\blitani\b"]},
     {"name": "Damascus / Syria", "theater": "mideast", "coords": [36.2765, 33.5138], "patterns": [r"\bsyria\b", r"\bdamascus\b", r"\baleppo\b", r"\bidlib\b"]},
+    {"name": "Mashhad, Iran", "theater": "mideast", "coords": [59.6067, 36.2972], "patterns": [r"\bmashhad\b"]},
+    {"name": "Isfahan / Natanz, Iran", "theater": "mideast", "coords": [51.6660, 32.6546], "patterns": [r"\bisfahan\b", r"\besfahan\b", r"\bnatanz\b"]},
+    {"name": "Qom / Fordow, Iran", "theater": "mideast", "coords": [50.8764, 34.6416], "patterns": [r"\bfordow\b", r"\bqom\b"]},
+    {"name": "Qazvin / Karaj, Iran", "theater": "mideast", "coords": [50.0041, 36.2688], "patterns": [r"\bqazvin\b", r"\bkaraj\b"]},
+    {"name": "Marivan / Ilam / Kermanshah, Iran", "theater": "mideast", "coords": [46.4227, 33.6374], "patterns": [r"\bmarivan\b", r"\bilam\b", r"\bkermanshah\b"]},
+    {"name": "Tabriz, Iran", "theater": "mideast", "coords": [46.2919, 38.0962], "patterns": [r"\btabriz\b"]},
+    {"name": "Shiraz / Bushehr, Iran", "theater": "mideast", "coords": [52.5311, 29.5918], "patterns": [r"\bshiraz\b", r"\bbushehr\b"]},
     {"name": "Tehran, Iran", "theater": "mideast", "coords": [51.3890, 35.6892], "patterns": [r"\btehran\b", r"\biran\b", r"\biranian\b", r"\birgc\b"]},
     {"name": "Strait of Hormuz / Persian Gulf", "theater": "mideast", "coords": [56.2500, 26.5667], "patterns": [r"\bhormuz\b", r"\bpersian gulf\b", r"\bbandar abbas\b"]},
     {"name": "Baghdad / Iraq", "theater": "mideast", "coords": [44.3661, 33.3152], "patterns": [r"\biraq\b", r"\bbaghdad\b", r"\berbil\b"]},
@@ -296,22 +303,18 @@ def fetch_gdelt_doc() -> tuple[list[dict[str, Any]], dict[str, Any]]:
 
 
 def fetch_global_rss() -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    def gnews(q: str) -> str:
+        return "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+            {"q": q, "hl": "en-US", "gl": "US", "ceid": "US:en"}
+        )
+
     rss_feeds: list[tuple[str, str]] = [
         ("BBC World RSS", "https://feeds.bbci.co.uk/news/world/rss.xml"),
         ("Al Jazeera RSS", "https://www.aljazeera.com/xml/rss/all.xml"),
         ("The Guardian RSS", "https://www.theguardian.com/world/rss"),
-        (
-            "Google News RSS",
-            "https://news.google.com/rss/search?"
-            + urllib.parse.urlencode(
-                {
-                    "q": '(Ukraine OR Iran OR Yemen OR Sudan OR Myanmar OR "DR Congo" OR Cuba) (airstrike OR missile OR drone OR fighting OR military OR clashes) when:2d',
-                    "hl": "en-US",
-                    "gl": "US",
-                    "ceid": "US:en",
-                }
-            ),
-        ),
+        ("Google News RSS", gnews('(Iran OR Tehran OR Mashhad OR Israel OR Lebanon OR Yemen OR Hormuz) (strike OR airstrike OR explosion OR missile OR attack) when:1d')),
+        ("Google News RSS", gnews('(Ukraine OR Russia OR Crimea OR Kyiv OR Odesa) (strike OR missile OR drone OR frontline OR attack) when:1d')),
+        ("Google News RSS", gnews('(Sudan OR Darfur OR "DR Congo" OR M23 OR Sahel OR Myanmar OR Rakhine OR Cuba) (strike OR airstrike OR clashes OR military OR attack) when:2d')),
     ]
     items: list[dict[str, Any]] = []
     seen_links: set[str] = set()
@@ -848,20 +851,25 @@ def main() -> int:
         reverse=True,
     )[:80]
 
-    # Build events GeoJSON: curated verified conflicts + up to 45 auto-geolocated global reports
+    # Build events GeoJSON: curated verified conflicts + balanced auto-geolocated global reports
     features: list[dict[str, Any]] = [curated_to_feature(ev) for ev in curated_events]
     seen_auto_keys: set[str] = set()
+    auto_by_theater: dict[str, int] = {}
     auto_count = 0
 
     for item in wire_list:
-        if auto_count >= 45:
+        if auto_count >= 55:
             break
         if not item.get("coordinates") or not item.get("location_name"):
+            continue
+        th = item.get("theater", "global")
+        if auto_by_theater.get(th, 0) >= 14:
             continue
         dedup = re.sub(r"[^a-z0-9]+", "", item["title"].lower())[:60]
         if dedup in seen_auto_keys:
             continue
         seen_auto_keys.add(dedup)
+        auto_by_theater[th] = auto_by_theater.get(th, 0) + 1
         coords = deterministic_offset(item["coordinates"], item["id"], radius_deg=0.14)
         features.append(
             {

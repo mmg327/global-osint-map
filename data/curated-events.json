@@ -1,6 +1,67 @@
 {
-  "curated_updated_utc": "2026-12-31T03:55:00Z",
+  "curated_updated_utc": "2027-01-02T00:05:00Z",
   "events": [
+    {
+      "id": "cur-me-iran-tehran-jan01",
+      "theater": "mideast",
+      "title": "U.S. & Israel Resume Major Strikes on Iran — Explosions in Tehran",
+      "category": "strike",
+      "verification": "geolocated",
+      "timestamp_utc": "2027-01-01T23:00:00Z",
+      "local_time_note": "Late Jan 1 / early Jan 2, 2027 (IRST)",
+      "location_name": "Tehran, Iran",
+      "coordinates": [51.3890, 35.6892],
+      "precision": "city",
+      "actors": ["United States Military", "Israel Defense Forces (IDF)", "Iran (IRGC)"],
+      "summary": "The United States and Israel resumed major joint combat strikes against Iran—reportedly dubbed 'Operation True Alliance' by an Israeli official—targeting commanders, missile sites, air defenses, and military/nuclear facilities. Iranian state media confirmed multiple explosions in Tehran as President Trump confirmed renewed U.S. strikes.",
+      "counter_claim": "U.S. and Israeli officials state the campaign targets Iranian military, missile, and nuclear capabilities; Iranian officials condemned the attacks and warned of immediate regional retaliation.",
+      "casualties": "Casualty and damage assessments in Tehran remain underway.",
+      "sources": [
+        { "name": "Axios — U.S. & Israel Launch Major Strikes Against Iran (Jan 1, 2027)", "url": "https://www.axios.com/2027/01/01/us-strikes-iran-major-combat" },
+        { "name": "The Guardian — Middle East Crisis Live (Jan 1, 2027)", "url": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations" },
+        { "name": "AP / PBS — Explosions in Tehran & Other Cities (Jan 1, 2027)", "url": "https://www.pbs.org/newshour/world/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-u-s-iran-tensions-ratchet-up" }
+      ]
+    },
+    {
+      "id": "cur-me-iran-mashhad-jan01",
+      "theater": "mideast",
+      "title": "Explosions Reported in Mashhad, Qazvin, Marivan & Ilam",
+      "category": "strike",
+      "verification": "official_claim",
+      "timestamp_utc": "2027-01-01T23:10:00Z",
+      "local_time_note": "Late Jan 1 / early Jan 2, 2027 (IRST)",
+      "location_name": "Mashhad (Khorasan) & Western Iran (Qazvin, Marivan, Ilam)",
+      "coordinates": [59.6067, 36.2972],
+      "precision": "city",
+      "actors": ["United States Military", "Israel Defense Forces (IDF)", "Iran"],
+      "summary": "Iran's Fars News Agency and state media reported three explosions in the northeastern city of Mashhad alongside blasts reported in Qazvin, Marivan, and Ilam as U.S. and Israeli aircraft expanded strikes across multiple Iranian provinces.",
+      "counter_claim": "Full extent of damage and specific facilities targeted across Mashhad and western provinces has not yet been independently geolocated.",
+      "casualties": null,
+      "sources": [
+        { "name": "Al Jazeera — Blasts Heard in Tehran, Mashhad & Other Cities (Jan 1, 2027)", "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities" },
+        { "name": "The Independent — Live Updates (Jan 1, 2027)", "url": "https://www.the-independent.com/news/world/middle-east/iran-us-war-trump-israel-live-updates-strikes-middle-east-b3111181.html" }
+      ]
+    },
+    {
+      "id": "cur-me-israel-sirens-jan01",
+      "theater": "mideast",
+      "title": "Air-Raid Sirens Across Israel Amid Reported Iranian Missile Launches",
+      "category": "airspace",
+      "verification": "official_claim",
+      "timestamp_utc": "2027-01-01T23:30:00Z",
+      "local_time_note": "Early Jan 2, 2027 (IST)",
+      "location_name": "Jerusalem & Nationwide, Israel",
+      "coordinates": [35.2137, 31.7683],
+      "precision": "countrywide",
+      "actors": ["Israel Defense Forces (IDF)", "Iran (IRGC)"],
+      "summary": "Proactive air-raid sirens sounded in Jerusalem and across Israel as the Israeli military reported retaliatory missile launches from Iran following the resumption of joint U.S.–Israeli strikes.",
+      "counter_claim": "Impact and interception figures are still developing.",
+      "casualties": null,
+      "sources": [
+        { "name": "Times of Israel — Liveblog (Jan 2, 2027)", "url": "https://www.timesofisrael.com/liveblog-january-2-2027/" },
+        { "name": "Al Jazeera — Live Updates (Jan 1, 2027)", "url": "https://www.aljazeera.com/news/2027/1/1/explosions-heard-in-tehran-mashhad-and-other-iranian-cities" }
+      ]
+    },
     {
       "id": "cur-ukr-mass-strike-dec30",
       "theater": "ukraine",
