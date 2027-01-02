@@ -1,6 +1,6 @@
 {
   "project": "Global Conflict & OSINT Map",
-  "last_refresh_utc": "2027-01-02T00:03:23Z",
+  "last_refresh_utc": "2027-01-02T00:16:38Z",
   "curated_updated_utc": "2027-01-02T00:05:00Z",
   "refresh_interval_minutes": 30,
   "counts": {
@@ -8,7 +8,7 @@
     "curated_features": 22,
     "automated_features": 43,
     "live_wire_items": 80,
-    "military_aircraft": 25,
+    "military_aircraft": 23,
     "faa_tfrs": 45,
     "gpsjam_hexes": 550,
     "seismic_events": 43,
@@ -31,12 +31,12 @@
     },
     "global_rss": {
       "status": "ok",
-      "count": 87,
+      "count": 91,
       "error": null
     },
     "adsb_mil": {
       "status": "ok",
-      "count": 25,
+      "count": 23,
       "error": null
     },
     "faa_tfr": {

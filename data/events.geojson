@@ -1,7 +1,112 @@
 {
   "type": "FeatureCollection",
-  "generated_utc": "2027-01-02T00:03:23Z",
+  "generated_utc": "2027-01-02T00:16:38Z",
   "features": [
+    {
+      "type": "Feature",
+      "id": "rss-045086db02a0",
+      "properties": {
+        "id": "rss-045086db02a0",
+        "theater": "mideast",
+        "title": "NBC 6. . Reports of widespread U.S.-Israeli airstrikes across Iran.\n\nIranian media report widespread air and missile strikes targeting several cities, including Tehran and Mashhad. Air defense systems have reportedly been activated, while unconfirmed reports suggest targeted killings. Iranian retaliation is anticipated.\n\n#Iran #EEUU #Israel",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T00:10:25Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Tel Aviv / Central Israel",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Facebook matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Facebook",
+            "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNMXpOSFQtaXViWlYweTlleWpvOFo4bWFqRDZrYklfTVFuVjY0X0lldDZzWmltaVhzQ3hQekhNR1lIOEdpdEtYcklqX3VJeUJQT3ctWmpZRzgtV2tObUlTekFjbm9VWkFhb25HR2d3YU56c1hZNVVQeEhoRkZDTlFnMm0wbUVsdDExLVQ0YlpSQS1YNGJxUjVtZ0hlLUwzNHhBU0ptRFdvQlpPQTdJUTJkR0JHUnNUWkxRUFdkYU5MQmRTb213MkEweW9sVjIyRUN1aXBxUzdPdkNZcGVvQ3dzQg?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8135,
+          32.0112
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-22dd7005dfdc",
+      "properties": {
+        "id": "rss-22dd7005dfdc",
+        "theater": "mideast",
+        "title": "Here's where things stand as US and Israel attack Iran again and Tehran responds",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T00:05:58Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Tel Aviv / Central Israel",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Jacksonville Daily Progress matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Jacksonville Daily Progress",
+            "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNb3NBT3E4b3Z2ZTktcWVNZkxpNlZ4azhCODZ1dVBQdXozOUFVZkE5X1hhUkwyei1yMjZxNVRsT0RMWk5BSTBtbW50bDEyNjJzYzJscktGRXhudnBTNjcybU9mSnNuSWRqNW1PUUlNbWZuOEI2cGdRdTE0SWJBeVgtelctTXp6U2M0OUZSNzZJSV9oNlRSdXhCajlsS3pEazFTWFVyUV9pTldtM29kbG5uUU1YV28wTUNzQ2ZoLThLaDdVS01RaFJXU3NZTXBfRFp3dzFlVHdPQTlaYThZYTEyRGVnQjNQemhla2lsS2tqaUp0SWE3dnBIWURlRnVUUlhTRDctZnl3?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.699,
+          32.1042
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-db68ff56fcce",
+      "properties": {
+        "id": "rss-db68ff56fcce",
+        "theater": "mideast",
+        "title": "US and Israel strike Iran, target Mojtaba Khamenei in escalation after 10 months of fighting",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-02T00:00:00Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Tel Aviv / Central Israel",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from New York Post matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "New York Post",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcS1sREFySS1SanZzNjZrNi1ySTZ3bWo2V1RPZU1mY1VUVVRVb1JaU1dremVyTVlpRUVwMV92c0lGeGVaQlJCUFp3cEFBZFZlQVhGMUNBSy01eXZTMXY2SHNIV1JoSEIyV0FBNVc4RVVXcThLYk5ONHhjamNwY1RMV3RWeFR1M2lxSXpvckdsRGNHNF9ZZTdjYkhmODZRbWxSZUItMUdFYzQtalZjdkpzeHA0UUZCVUlm?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8227,
+          32.017
+        ]
+      }
+    },
     {
       "type": "Feature",
       "id": "rss-4de386900b7e",
@@ -69,6 +174,41 @@
         "coordinates": [
           34.8348,
           32.0549
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "rss-be693fef08a1",
+      "properties": {
+        "id": "rss-be693fef08a1",
+        "theater": "mideast",
+        "title": "Tel Aviv under attack after joint US-Israel strikes on Iran",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-01T23:55:06Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Tel Aviv / Central Israel",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Fox News matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Fox News",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RbWJNM0VlNjVVNzhYQ0huVFBScDNielNVRUNaZkoxQW1nMGExMjViWE9sQU85UUczNmFEZjdwbU8tXzNkSUVjcXpNM1pjUkpDS2hOaWdB?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8171,
+          32.1974
         ]
       }
     },
@@ -284,6 +424,41 @@
     },
     {
       "type": "Feature",
+      "id": "rss-a9cef64f2966",
+      "properties": {
+        "id": "rss-a9cef64f2966",
+        "theater": "mideast",
+        "title": "On the first day of 2027, Trump and Israel gift the American people more war with Iran",
+        "category": "posture",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-01T23:43:26Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Tel Aviv / Central Israel",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from Trita Parsi | Substack matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "Trita Parsi | Substack",
+            "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1oaV9mWUUta0dGN05FX1dPMVM3aWRNeVZiRlVPNkJ6MVlyVzFrSGo0Q3lLVm85bGltYTIxTV9HMGZPeFl3Sy03V3N1bHNBbVAyMmtnU0NtWmhfdDE4bjk5Z0p3OFYwME1Vdm80SUd6M2h5M1hpR0ZZ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          34.8182,
+          31.9773
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "rss-28c39555c9c5",
       "properties": {
         "id": "rss-28c39555c9c5",
@@ -389,76 +564,6 @@
     },
     {
       "type": "Feature",
-      "id": "rss-db68ff56fcce",
-      "properties": {
-        "id": "rss-db68ff56fcce",
-        "theater": "mideast",
-        "title": "US and Israel strike Iran, target Mojtaba Khamenei in escalation after 10 months of fighting",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T23:37:30Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Tel Aviv / Central Israel",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from New York Post matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "New York Post",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcS1sREFySS1SanZzNjZrNi1ySTZ3bWo2V1RPZU1mY1VUVVRVb1JaU1dremVyTVlpRUVwMV92c0lGeGVaQlJCUFp3cEFBZFZlQVhGMUNBSy01eXZTMXY2SHNIV1JoSEIyV0FBNVc4RVVXcThLYk5ONHhjamNwY1RMV3RWeFR1M2lxSXpvckdsRGNHNF9ZZTdjYkhmODZRbWxSZUItMUdFYzQtalZjdkpzeHA0UUZCVUlm?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.8227,
-          32.017
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-bcbc169c283f",
-      "properties": {
-        "id": "rss-bcbc169c283f",
-        "theater": "mideast",
-        "title": "Trump Claims Iran Planned Fentanyl Attack on Population Centers",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T23:36:00Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Tehran, Iran",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from ClashReport matched to Tehran, Iran. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "ClashReport",
-            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQmdmcW80RXdsamF6QmV6ZUppcGNOc2FUcnAwMmdXZUJVSHdJbTFsZWlDcnEwU0E5VlZ4bXNxbHo0RURtOWpRZG1UM3hyRkVBeUJIVnRtQ0lFMWVtdWh3dmV6NW1WTnBjTkJuQVhoLUlKeVdjZFhMMEhMRkNwUkUyNnYxRmlvMV8yWl9BXzFrTlpJMFpZcUJPQmQ5ekRObUNYT2V4Rm5oeDhGeVMxakNQV2FJVG40SmtM?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          51.3208,
-          35.6557
-        ]
-      }
-    },
-    {
-      "type": "Feature",
       "id": "cur-me-israel-sirens-jan01",
       "properties": {
         "id": "cur-me-israel-sirens-jan01",
@@ -494,76 +599,6 @@
         "coordinates": [
           35.2137,
           31.7683
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-653cb55003b8",
-      "properties": {
-        "id": "rss-653cb55003b8",
-        "theater": "mideast",
-        "title": "Sirens sound in central Israel amid Iranian missile attack",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T23:26:39Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Tel Aviv / Central Israel",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from The Times of Israel matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "The Times of Israel",
-            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOGhTWTBvbVJVeThhMFl6RnpBR2xVMDRrTkJwbGN6RHdHcXFXRzVSMnVPNGlLeGdnX20tVkVLc2NSb2t4RE9oTjlhREtHbEhkY1RsTnp4LVpyc0hwa3BzUGNvakZXampXV1lYNzU0eGpTYk1rSTBkZzVyZDI3OVkxemJmNW04Q1N1S0dLbFZzNy1zdHVMcWp5Z0pRajFxS0haV1N5Q1ItSQ?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.731,
-          32.1701
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-e563e8411f72",
-      "properties": {
-        "id": "rss-e563e8411f72",
-        "theater": "mideast",
-        "title": "Iran Begins Firing Missiles as Israel Closes Airspace to Flights",
-        "category": "airspace",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T23:15:00Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Tel Aviv / Central Israel",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from ClashReport matched to Tel Aviv / Central Israel. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "ClashReport",
-            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVUVQVXNEenBkN3R1MWpMcm1YOXVvYnlXcjYyczJjZFROT3FyZEQxRHdoV0lmYmp5UzV2UmZmTDJHNU9obzdyLXZpcnpXX0ZiRHJEbTdPQ0VkSTRnMC0wWkZpQl94bGRka0F6aHpJY3VZbGhZbWEwUlpYWGdyUTFrcUt5R2Z1c1Rxa2RZU0JvaktrUWRZVlA3TEsxdTR2SUhZLTBHdXE0ZHVrTmpFZnZsUElYSUs2cHVkaVE?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          34.8319,
-          32.1688
         ]
       }
     },
@@ -685,41 +720,6 @@
         "coordinates": [
           51.389,
           35.6892
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-93ed9c90426c",
-      "properties": {
-        "id": "rss-93ed9c90426c",
-        "theater": "mideast",
-        "title": "Trump confirms US launched attack on Iran to the 'likes of which has rarely been seen'",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T22:59:10Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Tehran, Iran",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from FOX 13 News Utah matched to Tehran, Iran. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "FOX 13 News Utah",
-            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPbWFBa3B5S19HdG1Ka2dxNmI4MFE5Z29IVE1rV0VHZ0tVdkp3UDM4RTdZZ2pGblNla3F5TGxyaE54bTFxd1czUU5lUjMtU1NrZnZaZ2k5d0RpOFVDOU54bUZ6WEluVU5mTV81VFNvNzB4QTNvRDdabzNXcng3TUxuQTZ1bTBDY3BlbVpGQjJIX295ME1HRHNwcXc4My1sdUozak9jcDAtV1NWbXhsN1E?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          51.4605,
-          35.5956
         ]
       }
     },
@@ -1250,6 +1250,41 @@
     },
     {
       "type": "Feature",
+      "id": "rss-0d7aeacd6054",
+      "properties": {
+        "id": "rss-0d7aeacd6054",
+        "theater": "americas",
+        "title": "Trump Calls Cuba Strike “Phase One” as Officials Question the Drone Rationale",
+        "category": "strike",
+        "verification": "automated_osint",
+        "is_curated": false,
+        "timestamp_utc": "2027-01-01T20:37:46Z",
+        "local_time_note": "Auto-ingested via Google News RSS",
+        "location_name": "Havana, Cuba",
+        "precision": "gazetteer_match",
+        "actors": [
+          "Automated OSINT Ingestion (Unverified)"
+        ],
+        "summary": "Automated news/OSINT dispatch from WSJ matched to Havana, Cuba. Verify independently via the linked primary source.",
+        "counter_claim": "Automated feed item — independent geolocation pending.",
+        "casualties": null,
+        "sources": [
+          {
+            "name": "WSJ",
+            "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRDBPYWFIbUpseHNZdWhrbHZkUktISjJ1TVdtVktORzdWTExOOElITk16djlhWWcyWU1aZnJGZ0lpaGNYdlhjcUo2TGdJa3ZwNGNtREpKd1hRMEdCXy1HX1BNeUlEdmpDVHRBTlVYWG5yR1hjZEdwRTMzQ0VLVEFlZ3Mtcl9Kcl9tUW1PMnF6QlF5U1ptNVVudWN2Sm14RkVSNlo1bkhvZVBpbHNiMWJZ?oc=5"
+          }
+        ]
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          -82.3699,
+          23.0326
+        ]
+      }
+    },
+    {
+      "type": "Feature",
       "id": "rss-3261f519bdc5",
       "properties": {
         "id": "rss-3261f519bdc5",
@@ -1315,41 +1350,6 @@
         "coordinates": [
           -82.3244,
           23.2239
-        ]
-      }
-    },
-    {
-      "type": "Feature",
-      "id": "rss-5e147d028f30",
-      "properties": {
-        "id": "rss-5e147d028f30",
-        "theater": "americas",
-        "title": "Cuba says drones built at bombed military site were strictly for defense",
-        "category": "strike",
-        "verification": "automated_osint",
-        "is_curated": false,
-        "timestamp_utc": "2027-01-01T20:16:02Z",
-        "local_time_note": "Auto-ingested via Google News RSS",
-        "location_name": "Havana, Cuba",
-        "precision": "gazetteer_match",
-        "actors": [
-          "Automated OSINT Ingestion (Unverified)"
-        ],
-        "summary": "Automated news/OSINT dispatch from Reuters matched to Havana, Cuba. Verify independently via the linked primary source.",
-        "counter_claim": "Automated feed item — independent geolocation pending.",
-        "casualties": null,
-        "sources": [
-          {
-            "name": "Reuters",
-            "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNYUg0MmlMWjBLY0MtRDhvOG0zd3pCMy1kN2Ita0dEQjRsZ3k2M3VEd2VSTkFGeXhQZE1mcjZVX1J5aXlzbkw4UGw0ekJNOS1NQW0tUXZ6eUFwRU1XeWNMLWVWODRYOVBZbzJ4cFIxUndlRGtKaFQ2eFhBNmdjNE1lMlhURHk4UGRRYmlFWWprY2dLTTBXd052R093OWxBM2l0RWg3cFZZWEtGS0hpdVZ3Vk9pZzQyX3QzNWgzVkVGNWZ0UlRBSG5v?oc=5"
-          }
-        ]
-      },
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -82.4004,
-          23.202
         ]
       }
     },
